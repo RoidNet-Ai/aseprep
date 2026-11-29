@@ -311,6 +311,32 @@
    "answer": 2,
    "explanation": "White smoke suggests coolant, and black smoke a rich mixture.",
    "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-025",
+   "q": "What is the firing order purpose in a multi-cylinder engine?",
+   "choices": [
+    "Balances power strokes and reduces vibration",
+    "Increases compression",
+    "Cools oil",
+    "Raises octane"
+   ],
+   "answer": 0,
+   "explanation": "Spacing power strokes evenly smooths the engine.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-026",
+   "q": "Which measurement shows crankshaft bearing wear?",
+   "choices": [
+    "Valve lift",
+    "Ring gap",
+    "Oil clearance",
+    "Piston weight"
+   ],
+   "answer": 2,
+   "explanation": "Plastigage or micrometer and bore gauge measure it.",
+   "source": "Halderman, Automotive Technology, 6th ed."
   }
  ]
 }

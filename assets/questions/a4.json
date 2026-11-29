@@ -285,6 +285,32 @@
    "answer": 3,
    "explanation": "Sidewall shows max pressure, not recommended.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-023",
+   "q": "What is the purpose of a tie rod?",
+   "choices": [
+    "Absorbs shock",
+    "Supports weight",
+    "Transfers steering motion to the steering knuckle",
+    "Stores energy"
+   ],
+   "answer": 2,
+   "explanation": "Inner and outer tie rods connect the rack to the knuckles.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-024",
+   "q": "What does a TPMS warn about?",
+   "choices": [
+    "Low tire pressure",
+    "Brake wear",
+    "Engine misfire",
+    "Low coolant"
+   ],
+   "answer": 0,
+   "explanation": "Sensors monitor each tire.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
   }
  ]
 }

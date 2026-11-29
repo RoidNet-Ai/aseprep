@@ -298,6 +298,32 @@
    "answer": 0,
    "explanation": "Also called sprag.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-024",
+   "q": "What does the TCM control?",
+   "choices": [
+    "Shift timing and torque converter lockup",
+    "Fuel injection",
+    "Brake pressure",
+    "Cooling fan"
+   ],
+   "answer": 0,
+   "explanation": "It uses sensor inputs and solenoids.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-025",
+   "q": "What is the purpose of the transmission cooler?",
+   "choices": [
+    "Removes heat from ATF",
+    "Heats fluid",
+    "Filters fluid",
+    "Adds pressure"
+   ],
+   "answer": 0,
+   "explanation": "Heat is the main enemy of ATF and clutches.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
   }
  ]
 }

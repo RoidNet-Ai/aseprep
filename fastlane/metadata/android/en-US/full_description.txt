@@ -1,7 +1,7 @@
 ASE Prep helps you pass the ASE A-series certification tests with original practice questions written by RoidNet from public, verifiable sources: widely used automotive service textbooks and industry references.
 
 What you get:
-• 188 original practice questions across all eight A-series areas: A1 Engine Repair; A2 Automatic Transmission/Transaxle; A3 Manual Drive Train and Axles; A4 Suspension and Steering; A5 Brakes; A6 Electrical/Electronic Systems; A7 Heating and Air Conditioning; A8 Engine Performance
+• 202 original practice questions across all eight A-series areas: A1 Engine Repair; A2 Automatic Transmission/Transaxle; A3 Manual Drive Train and Axles; A4 Suspension and Steering; A5 Brakes; A6 Electrical/Electronic Systems; A7 Heating and Air Conditioning; A8 Engine Performance
 • Diagnostic, scenario-style questions like the real ASE test: symptom first, then the best next step
 • A timed mock exam at a realistic pace
 • Rationales and a cited source on every question so you can verify each answer yourself

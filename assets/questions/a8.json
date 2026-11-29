@@ -311,6 +311,19 @@
    "answer": 2,
    "explanation": "Compare to specification at the fuel rail.",
    "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-025",
+   "q": "What does a crankshaft position sensor tell the PCM?",
+   "choices": [
+    "Engine speed and crank position",
+    "Coolant temp",
+    "Fuel level",
+    "Air flow"
+   ],
+   "answer": 0,
+   "explanation": "The PCM uses it to time spark and injection.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
   }
  ]
 }

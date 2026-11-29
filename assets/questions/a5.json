@@ -298,6 +298,45 @@
    "answer": 0,
    "explanation": "Loss of assist makes the pedal hard.",
    "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-024",
+   "q": "What is brake fade?",
+   "choices": [
+    "Loss of braking from overheating",
+    "Squeal",
+    "Pulsation",
+    "Air"
+   ],
+   "answer": 0,
+   "explanation": "Heat reduces friction.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-025",
+   "q": "What is the purpose of the brake caliper?",
+   "choices": [
+    "Squeezes the pads against the rotor",
+    "Stores fluid",
+    "Cools rotor",
+    "Senses speed"
+   ],
+   "answer": 0,
+   "explanation": "Hydraulic pressure moves the caliper piston.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-026",
+   "q": "Which brake type is common on rear axles of older cars?",
+   "choices": [
+    "Disc only",
+    "Band",
+    "Drum brakes",
+    "Air"
+   ],
+   "answer": 2,
+   "explanation": "Shoes press outward against a drum.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
   }
  ]
 }

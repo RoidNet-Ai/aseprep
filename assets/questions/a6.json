@@ -311,6 +311,19 @@
    "answer": 2,
    "explanation": "It is an electrically operated switch.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-025",
+   "q": "What is the purpose of a fuse?",
+   "choices": [
+    "Protects a circuit from overcurrent",
+    "Boosts voltage",
+    "Stores charge",
+    "Sends signals"
+   ],
+   "answer": 0,
+   "explanation": "It opens when current exceeds its rating.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
   }
  ]
 }

@@ -311,6 +311,32 @@
    "answer": 2,
    "explanation": "Used in 4WD vehicles.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-025",
+   "q": "What is the purpose of a flywheel?",
+   "choices": [
+    "Provides inertia and a friction surface for the clutch",
+    "Cools engine",
+    "Adds fuel",
+    "Controls timing"
+   ],
+   "answer": 0,
+   "explanation": "It also carries the ring gear for the starter.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-026",
+   "q": "What does a rear-wheel-drive pinion gear mesh with?",
+   "choices": [
+    "Sun gear",
+    "Transfer case",
+    "Ring gear",
+    "Flywheel"
+   ],
+   "answer": 2,
+   "explanation": "The ring and pinion set changes power direction and ratio.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
   }
  ]
 }

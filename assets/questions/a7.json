@@ -311,6 +311,19 @@
    "answer": 2,
    "explanation": "Replace per schedule.",
    "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-025",
+   "q": "What does the expansion valve or orifice tube do?",
+   "choices": [
+    "Meters refrigerant into the evaporator and drops pressure",
+    "Compresses",
+    "Cools condenser",
+    "Stores oil"
+   ],
+   "answer": 0,
+   "explanation": "The pressure drop lets the refrigerant boil and absorb heat.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
   }
  ]
 }
