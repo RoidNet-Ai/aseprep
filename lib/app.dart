@@ -28,19 +28,19 @@ final _router = GoRouter(
       builder: (context, state, shell) => _Shell(shell: shell),
       branches: [
         StatefulShellBranch(routes: [
-          GoRoute(path: '/home', builder: (_, _) => const HomePage()),
+          GoRoute(path: '/home', builder: (_, _) => HomePage()),
         ]),
         StatefulShellBranch(routes: [
-          GoRoute(path: '/practice', builder: (_, _) => const PracticePage()),
+          GoRoute(path: '/practice', builder: (_, _) => PracticePage()),
         ]),
         StatefulShellBranch(routes: [
-          GoRoute(path: '/exam', builder: (_, _) => const ExamPage()),
+          GoRoute(path: '/exam', builder: (_, _) => ExamPage()),
         ]),
         StatefulShellBranch(routes: [
-          GoRoute(path: '/review', builder: (_, _) => const ReviewPage()),
+          GoRoute(path: '/review', builder: (_, _) => ReviewPage()),
         ]),
         StatefulShellBranch(routes: [
-          GoRoute(path: '/settings', builder: (_, _) => const SettingsPage()),
+          GoRoute(path: '/settings', builder: (_, _) => SettingsPage()),
         ]),
       ],
     ),
@@ -114,7 +114,8 @@ class _FirstRunGate extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final router = GoRouter.of(context);
+      final router = GoRouter.maybeOf(context);
+      if (router == null) return;
       final loc =
           router.routeInformationProvider.value.uri.path;
       if (!progress.onboarded && loc != '/onboarding') {

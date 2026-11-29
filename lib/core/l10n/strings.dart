@@ -15,6 +15,8 @@ class Strings {
     return value;
   }
 
+  static Map<String, Map<String, String>> get debugTable => _table;
+
   static const Map<String, Map<String, String>> _table = {
     'en': {
       'appName': 'ASE Prep',
