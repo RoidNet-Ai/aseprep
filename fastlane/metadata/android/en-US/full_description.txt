@@ -13,4 +13,4 @@ These are NOT official ASE questions. No one outside ASE knows the exact questio
 
 ASE Prep is an independent study app. It is not affiliated with or endorsed by the National Institute for Automotive Service Excellence (ASE).
 
-Free tier with ads; Pro (weekly, monthly, yearly or lifetime) removes ads and unlocks unlimited mock exams.
+Free tier with ads; Pro (weekly, monthly, yearly or lifetime) unlocks unlimited mock exams and supports ongoing development.
