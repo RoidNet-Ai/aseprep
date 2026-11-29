@@ -76,8 +76,8 @@ final _router = GoRouter(
   ],
 );
 
-class CdlPrepApp extends ConsumerWidget {
-  const CdlPrepApp({super.key});
+class AsePrepApp extends ConsumerWidget {
+  const AsePrepApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

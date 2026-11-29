@@ -28,7 +28,7 @@ void main() {
         overrides: [prefsProvider.overrideWithValue(prefs)]);
     addTearDown(container.dispose);
     await tester.pumpWidget(UncontrolledProviderScope(
-        container: container, child: const CdlPrepApp()));
+        container: container, child: const AsePrepApp()));
     await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 500)));
     await tester.pump(const Duration(milliseconds: 200));
@@ -54,7 +54,7 @@ void main() {
         overrides: [prefsProvider.overrideWithValue(prefs)]);
     addTearDown(container.dispose);
     await tester.pumpWidget(UncontrolledProviderScope(
-        container: container, child: const CdlPrepApp()));
+        container: container, child: const AsePrepApp()));
     await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 500)));
     await tester.pump(const Duration(milliseconds: 300));

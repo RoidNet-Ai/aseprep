@@ -77,8 +77,8 @@ class QuizCategory {
   /// Material icon name, mapped in the UI layer.
   final String icon;
 
-  /// True for endorsement categories (Air Brakes is a restriction removal,
-  /// the rest are endorsements); false for the core required tests.
+  /// True for optional add-on categories;
+  /// false for the core categories.
   final bool endorsement;
 
   factory QuizCategory.fromJson(Map<String, dynamic> json) {
