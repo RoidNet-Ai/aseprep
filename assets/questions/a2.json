@@ -17,27 +17,27 @@
    "id": "a2-002",
    "q": "What is the purpose of the torque converter's stator?",
    "choices": [
-    "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
-    "Lock the turbine to the impeller at cruise",
     "Cool the transmission fluid",
+    "Lock the turbine to the impeller at cruise",
+    "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
     "Drive the transmission oil pump directly"
    ],
    "explanation": "The stator, mounted on a one-way clutch, redirects fluid leaving the turbine so it strikes the impeller blades in the helpful direction, multiplying torque at low speed.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a2-003",
    "q": "Transmission fluid that is dark brown or black and smells burnt indicates:",
    "choices": [
-    "Overheating or slipping clutches, requiring further diagnosis",
-    "Normal fluid condition",
     "Water contamination",
+    "Normal fluid condition",
+    "Overheating or slipping clutches, requiring further diagnosis",
     "The wrong fluid type"
    ],
    "explanation": "Burnt-smelling dark fluid signals excessive heat, usually from slipping clutch packs or a restricted cooler flow. Simply changing the fluid without finding the cause invites a repeat failure.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a2-004",
@@ -56,27 +56,27 @@
    "id": "a2-005",
    "q": "What does a stall test measure?",
    "choices": [
-    "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open",
+    "Line pressure at cruise",
     "Idle speed in park",
     "Converter lockup engagement speed",
-    "Line pressure at cruise"
+    "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open"
    ],
    "explanation": "A stall test checks the converter, engine power and holding ability of the clutches. Stall speed far below specification suggests a slipping converter one-way clutch or low engine power; far above suggests slipping transmission clutches.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a2-006",
    "q": "Delayed or harsh engagement when shifting from park into drive, with normal operation otherwise, is most often caused by:",
    "choices": [
-    "Incorrect line pressure or worn forward clutch seals",
     "A misadjusted parking pawl",
+    "Incorrect line pressure or worn forward clutch seals",
     "A failing torque converter clutch",
     "Low differential fluid"
    ],
    "explanation": "Engagement quality is controlled by line pressure and the sealing of the applying clutch. Harsh engagement can come from excessive pressure; delayed, soft engagement from low pressure or leaking seals.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a2-007",
@@ -95,66 +95,66 @@
    "id": "a2-008",
    "q": "A transmission shudders only during torque converter clutch (TCC) lockup. The fluid is correct and clean. Which repair is most likely?",
    "choices": [
-    "Replace or service the torque converter clutch friction material / converter",
-    "Overhaul the entire transmission",
     "Replace the output speed sensor",
+    "Overhaul the entire transmission",
+    "Replace or service the torque converter clutch friction material / converter",
     "Adjust the throttle position sensor"
    ],
    "explanation": "Shudder isolated to lockup is a classic TCC problem: glazed or worn converter clutch friction material, or degraded fluid friction characteristics, causes the clutch to grab and release.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a2-009",
    "q": "Before replacing an electronically shifted transmission for no movement, which electrical check is most important?",
    "choices": [
-    "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
     "Check the alternator output ripple",
+    "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
     "Test the ignition coil resistance",
     "Verify brake light switch operation only"
    ],
    "explanation": "A dead TCM or a stored code putting the transmission in fail-safe (limp) mode can mimic total mechanical failure. Always scan for codes and verify power and grounds first.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a2-010",
    "q": "What is the function of a band in an automatic transmission?",
    "choices": [
-    "Hold a rotating drum stationary when applied by a servo",
+    "Vent the case",
     "Connect the pump to the converter",
     "Control governor pressure",
-    "Vent the case"
+    "Hold a rotating drum stationary when applied by a servo"
    ],
    "explanation": "A band is a friction-lined strap tightened around a drum by a servo to hold a planetary member stationary. Band adjustment or servo sealing affects the shifts that use it.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a2-011",
    "q": "Which planetary gearset condition produces a reduction (low) gear?",
    "choices": [
-    "One member is held and the gearset multiplies torque through a large speed difference",
     "All members rotate together as a unit",
+    "One member is held and the gearset multiplies torque through a large speed difference",
     "The sun gear is driven at engine speed with no member held",
     "The ring gear is disconnected from the output"
    ],
    "explanation": "Holding one member while driving another forces the third member to rotate more slowly with multiplied torque, giving reduction. When two members are locked together the set rotates 1:1 (direct drive).",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a2-012",
    "q": "Foamy, aerated transmission fluid on the dipstick most often results from:",
    "choices": [
-    "Fluid level too high or too low, drawing air into the pump",
+    "A plugged vent only in cold weather",
     "Normal warm-up",
     "Using a fluid with friction modifiers",
-    "A plugged vent only in cold weather"
+    "Fluid level too high or too low, drawing air into the pump"
    ],
    "explanation": "Overfilling lets rotating parts whip air into the fluid; low fluid lets the pickup suck air. Aerated fluid cannot hold line pressure and causes slipping and erratic shifting.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a2-013",
@@ -173,14 +173,14 @@
    "id": "a2-014",
    "q": "After a transmission overhaul, what is the correct procedure before road testing?",
    "choices": [
-    "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
-    "Immediately perform repeated wide-open-throttle runs",
     "Disable the TCM to protect new clutches",
+    "Immediately perform repeated wide-open-throttle runs",
+    "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
     "Fill with any universal ATF"
    ],
    "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
+   "answer": 2
   }
  ]
 }

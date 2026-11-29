@@ -17,66 +17,66 @@
    "id": "a5-002",
    "q": "A spongy brake pedal with excessive travel that improves when pumped most likely indicates:",
    "choices": [
-    "Air in the hydraulic system",
-    "A glazed rotor",
     "Worn wheel bearings",
+    "A glazed rotor",
+    "Air in the hydraulic system",
     "A weak vacuum booster"
    ],
    "explanation": "Air compresses, giving a springy, low pedal that firms up with pumping as the air is compressed into a smaller volume. Bleeding the system in the correct sequence restores a firm pedal.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a5-003",
    "q": "A hard brake pedal with poor stopping power, with the engine running, most likely indicates:",
    "choices": [
-    "A failed vacuum booster or its vacuum supply",
     "Worn pads",
+    "A failed vacuum booster or its vacuum supply",
     "A master cylinder leak",
     "Contaminated fluid"
    ],
    "explanation": "A hard pedal means the driver is supplying all the force: the booster is not assisting. Check engine vacuum, the booster check valve and hose before condemning the booster.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a5-004",
    "q": "What is the purpose of the brake proportioning valve?",
    "choices": [
-    "Reduce rear brake hydraulic pressure during hard stops to help prevent rear wheel lockup",
+    "Operate the parking brake",
     "Boost pedal effort",
     "Hold pressure after a leak",
-    "Operate the parking brake"
+    "Reduce rear brake hydraulic pressure during hard stops to help prevent rear wheel lockup"
    ],
    "explanation": "Under hard braking weight transfers forward, unloading the rear tires. The proportioning valve limits rear pressure rise so the rear wheels do not lock before the fronts.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a5-005",
    "q": "Brake pedal pulsation during moderate stops, with no ABS activation, most commonly results from:",
    "choices": [
-    "Disc thickness variation (rotor thickness unevenness) causing the pads to move in and out",
     "Air in the lines",
+    "Disc thickness variation (rotor thickness unevenness) causing the pads to move in and out",
     "Worn drum hardware",
     "A weak booster"
    ],
    "explanation": "Lateral runout worn into uneven rotor thickness pushes the pistons in and out each revolution, pulsing the pedal. Measuring thickness at several points confirms it; machining or replacement corrects it.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a5-006",
    "q": "What does the ABS do during a panic stop on a slippery surface?",
    "choices": [
-    "Cycles hydraulic pressure at a locking wheel so the tire keeps rolling and steering control is retained",
+    "Disables the base brakes",
     "Increases pedal force",
     "Locks all four wheels evenly",
-    "Disables the base brakes"
+    "Cycles hydraulic pressure at a locking wheel so the tire keeps rolling and steering control is retained"
    ],
    "explanation": "ABS monitors wheel speeds and holds, releases and reapplies pressure at any wheel about to lock. Rolling tires retain lateral grip, so the driver can steer during maximum braking.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a5-007",
@@ -95,27 +95,27 @@
    "id": "a5-008",
    "q": "A wheel speed sensor code is set. The sensor reads open circuit on an ohmmeter. This indicates:",
    "choices": [
-    "A failed sensor requiring replacement",
-    "A tone ring problem",
     "A module failure",
+    "A tone ring problem",
+    "A failed sensor requiring replacement",
     "Normal sensor condition"
    ],
    "explanation": "A passive wheel speed sensor is a coil; an open circuit reading means the winding is broken, so the sensor cannot generate its signal. Also inspect the wiring and connector before replacing.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a5-009",
    "q": "Front brakes that drag and get hot on both sides after a short drive, with a pedal that gets higher and harder, most likely result from:",
    "choices": [
-    "A blocked compensating/vent port in the master cylinder trapping pressure",
-    "Collapsed flex hoses to both calipers",
     "Worn rotors",
+    "Collapsed flex hoses to both calipers",
+    "A blocked compensating/vent port in the master cylinder trapping pressure",
     "A weak booster"
    ],
    "explanation": "If the vent port is blocked (often by swollen seals from petroleum-contaminated fluid), heat-expanded fluid cannot return to the reservoir, building pressure that applies the brakes by itself.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a5-010",
@@ -134,27 +134,27 @@
    "id": "a5-011",
    "q": "A grinding metal-on-metal noise when braking most likely indicates:",
    "choices": [
-    "Pads worn to the backing plates contacting the rotor",
+    "Normal pad break-in",
     "Glazed pads",
     "A stone trapped in the splash shield",
-    "Normal pad break-in"
+    "Pads worn to the backing plates contacting the rotor"
    ],
    "explanation": "Continuous grinding means the friction material is gone and the steel backing plate is cutting into the rotor. The rotors usually need machining or replacement along with the pads.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a5-012",
    "q": "Rear drum brakes with a low pedal that firms up after adjusting the star wheel indicate the cause was:",
    "choices": [
-    "Excessive shoe-to-drum clearance from worn shoes and failed self-adjusters",
     "A leaking wheel cylinder",
+    "Excessive shoe-to-drum clearance from worn shoes and failed self-adjusters",
     "Air in the front circuit",
     "A faulty metering valve"
    ],
    "explanation": "Worn rear shoes increase clearance, so more pedal travel is needed before the shoes touch the drums. Adjusting restores pedal height; the self-adjusters must then be serviced so they keep the adjustment.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a5-013",
@@ -173,14 +173,14 @@
    "id": "a5-014",
    "q": "A vehicle pulls left when braking after a new right-front flex hose was installed. The hose was twisted during installation. The pull indicates:",
    "choices": [
-    "The twisted hose restricts pressure to the right caliper, so the left brake does more work",
-    "The left caliper is seized",
     "The new hose is the wrong length only",
+    "The left caliper is seized",
+    "The twisted hose restricts pressure to the right caliper, so the left brake does more work",
     "Air entered only the left circuit"
    ],
    "explanation": "A kinked or internally collapsed hose acts like a restriction, reducing pressure on that side. The opposite side brakes harder and the car pulls toward the working side.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
+   "answer": 2
   }
  ]
 }

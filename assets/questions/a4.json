@@ -4,27 +4,27 @@
    "id": "a4-001",
    "q": "A vehicle pulls to one side during braking only. Tire pressures and alignment are correct. What is the most likely cause?",
    "choices": [
-    "A sticking caliper or contaminated pad on one side",
+    "A weak rear spring",
     "Worn strut mounts",
     "Low power steering fluid",
-    "A weak rear spring"
+    "A sticking caliper or contaminated pad on one side"
    ],
    "explanation": "A pull only under braking comes from unequal braking force side to side: a seized or sticking caliper, a restricted flex hose, or oil-contaminated pads on one side.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a4-002",
    "q": "Excessive free play in the steering wheel with the engine running, checked by rocking the wheel with the wheels straight ahead, most directly indicates:",
    "choices": [
-    "Worn steering linkage joints or steering gear adjustment",
     "Low tire pressure",
+    "Worn steering linkage joints or steering gear adjustment",
     "Worn ball joints only",
     "Incorrect caster"
    ],
    "explanation": "Steering free play is lost motion in the linkage: tie rod ends, idler/pitman arms, rack bushings or steering gear mesh. Excess free play causes wander and poor straight-line stability.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a4-003",
@@ -43,66 +43,66 @@
    "id": "a4-004",
    "q": "Feathered wear across the tread of both front tires indicates:",
    "choices": [
-    "Incorrect toe setting",
-    "Excessive negative camber",
     "Underinflation",
+    "Excessive negative camber",
+    "Incorrect toe setting",
     "Worn shocks only"
    ],
    "explanation": "Feathering, where each tread block is worn smooth one way and sharp the other, is the classic sign of a toe problem. Camber wears one shoulder; underinflation wears both shoulders.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a4-005",
    "q": "A vehicle wanders and needs constant steering correction at highway speed, with alignment angles in specification. Which component should be checked?",
    "choices": [
-    "Steering gear mesh preload and linkage joint wear",
     "Shock absorber gas charge",
+    "Steering gear mesh preload and linkage joint wear",
     "Wheel balance",
     "Brake rotor runout"
    ],
    "explanation": "Wander with correct alignment angles points to looseness: steering gear preload, worn tie rods, idler arm or rack mounts. The car follows road irregularities because the wheels are not held firmly.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a4-006",
    "q": "What is the main purpose of camber?",
    "choices": [
-    "Position the tire contact patch for load and cornering by tilting the wheel in or out at the top",
+    "Control ride height",
     "Set the steering returnability",
     "Center the steering wheel",
-    "Control ride height"
+    "Position the tire contact patch for load and cornering by tilting the wheel in or out at the top"
    ],
    "explanation": "Camber is the inward or outward tilt of the wheel viewed from the front. It is set to keep the tread flat under load and in corners; excess camber wears one shoulder of the tire.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a4-007",
    "q": "Excessive positive caster most commonly causes:",
    "choices": [
-    "Hard steering and strong return to center",
     "Steering wheel shimmy",
+    "Hard steering and strong return to center",
     "Inside shoulder tire wear",
     "Brake pull"
    ],
    "explanation": "Positive caster improves straight-line stability and wheel returnability but adds steering effort. Too little positive caster causes wander; unequal caster side to side causes a pull toward the lower side.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a4-008",
    "q": "A clunking noise from the front suspension over bumps, with no play found in ball joints, most often comes from:",
    "choices": [
-    "Worn sway bar links or bushings, or strut mounts",
+    "Loose lug nuts",
     "Worn wheel bearings",
     "A broken coil spring insulator only",
-    "Loose lug nuts"
+    "Worn sway bar links or bushings, or strut mounts"
    ],
    "explanation": "Sway bar end links, frame bushings and strut mounts are the most common bump-clunk sources. They are checked by loading and unloading the bar and by prying each joint while listening.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a4-009",
@@ -121,27 +121,27 @@
    "id": "a4-010",
    "q": "When inspecting a ball joint with a follower-type (loaded by spring on the control arm) design, what is the correct procedure?",
    "choices": [
-    "Raise and support the vehicle so the joint is unloaded as the manufacturer specifies, then check for play with a pry bar",
-    "Always jack under the bumper regardless of design",
     "Check play only with the wheels on the ground",
+    "Always jack under the bumper regardless of design",
+    "Raise and support the vehicle so the joint is unloaded as the manufacturer specifies, then check for play with a pry bar",
     "Bounce the vehicle and listen"
    ],
    "explanation": "The checking method depends on whether the joint is load-carrying or unloaded with the wheels hanging; jacking in the wrong place masks play. Follow the service information for that suspension design.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a4-011",
    "q": "A vehicle sags on one rear corner. Measurements show one side rides lower. What is the most likely cause?",
    "choices": [
-    "A weak or broken rear spring on the low side",
-    "A worn front strut",
     "Incorrect toe",
+    "A worn front strut",
+    "A weak or broken rear spring on the low side",
     "A dragging brake caliper"
    ],
    "explanation": "Unequal ride height points to a weak, sagged or broken spring (coil or leaf) on the low side. Ride height also affects alignment angles, so the cause must be fixed before aligning.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a4-012",
@@ -160,27 +160,27 @@
    "id": "a4-013",
    "q": "During a dry park steering test (engine running, wheels on the ground, assistant rocks the wheel), you are checking for:",
    "choices": [
-    "Free play in linkage joints and the steering gear under load",
+    "Strut condition",
     "Pump pressure",
     "Caster angle",
-    "Strut condition"
+    "Free play in linkage joints and the steering gear under load"
    ],
    "explanation": "A dry park test loads the linkage so any joint play shows up as visible or felt movement while the wheel is rocked. It isolates steering linkage wear from suspension play.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a4-014",
    "q": "An electric power steering (EPS) system stores a code for the steering torque sensor. The most likely symptom reported by the driver is:",
    "choices": [
-    "Heavier steering or no assist, often with a warning lamp",
     "Brake pull",
+    "Heavier steering or no assist, often with a warning lamp",
     "Squealing on cold starts",
     "Vibration at highway speed"
    ],
    "explanation": "When EPS detects a fault it defaults to reduced or no assist and turns on a warning light. Steering stays mechanically connected, so the car still steers, just with much higher effort.",
    "source": "Halderman, Suspension and Steering (A4) ASE Series",
-   "answer": 0
+   "answer": 1
   }
  ]
 }

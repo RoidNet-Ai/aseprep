@@ -4,14 +4,14 @@
    "id": "a3-001",
    "q": "A manual transmission jumps out of gear under load. What is the most likely internal cause?",
    "choices": [
-    "Worn synchronizer hub splines, shift fork or gear engagement teeth",
-    "Low transmission oil",
     "A worn clutch disc",
+    "Low transmission oil",
+    "Worn synchronizer hub splines, shift fork or gear engagement teeth",
     "A faulty speedometer gear"
    ],
    "explanation": "Jumping out of gear points to worn engagement teeth, a bent or worn shift fork, or worn bearings letting the mainshaft move. Low oil causes noise and hard shifting, not gear pop-out.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a3-002",
@@ -30,27 +30,27 @@
    "id": "a3-003",
    "q": "What is the purpose of the clutch pilot bearing or bushing?",
    "choices": [
-    "Support the front of the transmission input shaft in the end of the crankshaft",
+    "Dampen torsional vibration",
     "Hold the clutch disc against the flywheel",
     "Release the clutch when the pedal is pressed",
-    "Dampen torsional vibration"
+    "Support the front of the transmission input shaft in the end of the crankshaft"
    ],
    "explanation": "The pilot bearing centers and supports the tip of the input shaft in the crankshaft. A failed pilot bearing causes noise when the clutch is disengaged and can cause hard shifting.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a3-004",
    "q": "Clutch chatter (shudder) on engagement is most commonly caused by:",
    "choices": [
-    "Oil or grease on the disc facings, or a warped pressure plate",
     "A worn pilot bearing only",
+    "Oil or grease on the disc facings, or a warped pressure plate",
     "Too much pedal free play",
     "A weak clutch return spring"
    ],
    "explanation": "Contaminated facings, a warped or hot-spotted pressure plate or flywheel, or loose engine/transmission mounts let the clutch grab and release alternately, producing chatter.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a3-005",
@@ -69,66 +69,66 @@
    "id": "a3-006",
    "q": "A growling or rumbling noise from a rear-wheel-drive vehicle that changes pitch between acceleration and deceleration at steady speeds most likely comes from:",
    "choices": [
-    "Ring and pinion gear wear or incorrect setup in the differential",
-    "A worn clutch release bearing",
     "Universal joint binding",
+    "A worn clutch release bearing",
+    "Ring and pinion gear wear or incorrect setup in the differential",
     "Worn wheel bearings only"
    ],
    "explanation": "Ring and pinion noise changes with torque direction: louder on acceleration (drive side of the teeth) versus coast (coast side). Wheel bearing noise changes with vehicle speed and cornering load instead.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a3-007",
    "q": "A clunk heard when shifting from drive to reverse on a rear-wheel-drive vehicle most often indicates:",
    "choices": [
-    "Worn universal joints or excessive differential backlash",
     "A cracked flexplate",
+    "Worn universal joints or excessive differential backlash",
     "Worn sway bar bushings",
     "A slipping torque converter"
    ],
    "explanation": "A clunk on engagement or on throttle tip-in comes from slack in the driveline: worn U-joints, excessive ring and pinion backlash or worn axle splines.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a3-008",
    "q": "What does a double-cardan (constant velocity) U-joint arrangement reduce?",
    "choices": [
-    "Speed fluctuation and vibration caused by operating angles",
+    "Driveline weight",
     "The need for a center support bearing",
     "Differential backlash",
-    "Driveline weight"
+    "Speed fluctuation and vibration caused by operating angles"
    ],
    "explanation": "A single U-joint operating at an angle speeds up and slows down twice per revolution. Pairing two joints in a double-cardan arrangement cancels the fluctuation, smoothing the driveshaft.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a3-009",
    "q": "Vibration that is speed-related and disappears when the vehicle is run in neutral at the same engine RPM most likely comes from:",
    "choices": [
-    "The driveshaft, tires or axle components, not the engine",
     "The engine harmonic balancer",
+    "The driveshaft, tires or axle components, not the engine",
     "The clutch disc",
     "Engine misfire"
    ],
    "explanation": "If the vibration follows road speed but not engine speed, the source is in the driveline downstream of the transmission: driveshaft balance or angles, tires, or axle parts.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a3-010",
    "q": "A humming noise from the front of a front-wheel-drive car that gets louder when turning left most likely indicates:",
    "choices": [
-    "A worn right-front wheel bearing",
+    "Tire cupping",
     "A worn left-front wheel bearing",
     "A bad inner CV joint",
-    "Tire cupping"
+    "A worn right-front wheel bearing"
    ],
    "explanation": "Turning left loads the right side, so a right-side bearing gets louder. CV joints click or clunk on turns rather than hum.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a3-011",
@@ -147,27 +147,27 @@
    "id": "a3-012",
    "q": "A hydraulic clutch system with a pedal that slowly sinks to the floor while held, with no external leak, most likely has:",
    "choices": [
-    "An internal leak past the master cylinder seals",
-    "A worn clutch fork",
     "A broken diaphragm spring",
+    "A worn clutch fork",
+    "An internal leak past the master cylinder seals",
     "A slipping disc"
    ],
    "explanation": "Pedal fade under steady pressure with no fluid loss outside means fluid is bypassing the master cylinder piston seals internally. Replace or rebuild the master cylinder.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a3-013",
    "q": "What is the correct method to check manual transmission oil level on most vehicles?",
    "choices": [
-    "Remove the side filler plug; oil should be at or just below the bottom of the filler hole",
-    "Read the dipstick with the engine running",
     "Check the overflow bottle level",
+    "Read the dipstick with the engine running",
+    "Remove the side filler plug; oil should be at or just below the bottom of the filler hole",
     "Drain and measure the oil"
    ],
    "explanation": "Manual transmissions are checked through the filler plug with the vehicle level; correct level is at the bottom edge of the filler hole. Overfilling can cause foaming and leaks.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a3-014",

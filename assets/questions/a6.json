@@ -4,53 +4,53 @@
    "id": "a6-001",
    "q": "A battery measures 12.4 volts with the engine off. During cranking the voltage drops to 8.2 volts. What does this indicate?",
    "choices": [
-    "The battery cannot deliver current under load and needs further capacity testing or replacement",
     "The battery is fully charged and healthy",
+    "The battery cannot deliver current under load and needs further capacity testing or replacement",
     "The starter is drawing too little current",
     "The alternator is faulty"
    ],
    "explanation": "A healthy battery stays above roughly 9.6 V while cranking. A big drop under load means low capacity or high internal resistance, so perform a load or capacitance test.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a6-002",
    "q": "According to Ohm's law, if voltage stays the same and resistance doubles, current will:",
    "choices": [
-    "Be cut in half",
+    "Drop to zero",
     "Double",
     "Stay the same",
-    "Drop to zero"
+    "Be cut in half"
    ],
    "explanation": "Current equals voltage divided by resistance (I = V/R). Doubling R with the same V halves the current. This is why a corroded connection dims a lamp instead of just warming the wire.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a6-003",
    "q": "A voltage drop test across a headlight's ground wire reads 1.8 volts with the light on. What does this tell you?",
    "choices": [
-    "The ground path has excessive resistance and must be cleaned or repaired",
     "The ground is good",
+    "The ground path has excessive resistance and must be cleaned or repaired",
     "The bulb is drawing too much current",
     "The battery is weak"
    ],
    "explanation": "A good ground drops only a few tenths of a volt. A 1.8 V drop means much of the system voltage is being lost in the ground path, so the lamp gets less voltage and runs dim.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a6-004",
    "q": "Why is a voltage drop test preferred over a resistance check on a high-current cable?",
    "choices": [
-    "It measures resistance under actual operating current, revealing problems an ohmmeter misses",
+    "It tests the insulation only",
     "It is faster to hook up",
     "It requires no meter",
-    "It tests the insulation only"
+    "It measures resistance under actual operating current, revealing problems an ohmmeter misses"
    ],
    "explanation": "An ohmmeter uses a tiny test current, so a cable with one good strand can read fine yet fail under load. Voltage drop testing with the circuit working shows the real-world loss.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a6-005",
@@ -69,27 +69,27 @@
    "id": "a6-006",
    "q": "A slow-crank condition with normal battery and starter tests leads you to check the positive battery cable. What test confirms a bad cable?",
    "choices": [
-    "Voltage drop across the cable while cranking",
-    "Cable insulation color",
     "Cold resistance with the battery disconnected only",
+    "Cable insulation color",
+    "Voltage drop across the cable while cranking",
     "Ammeter clamp at rest"
    ],
    "explanation": "Measure the voltage drop from the battery post to the starter terminal while cranking; more than about 0.5 V across the positive side (including connections) means excessive resistance in that path.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a6-007",
    "q": "A starter clicks once but does not crank, and battery and cable tests are good. What is the most likely cause?",
    "choices": [
-    "A failed starter solenoid contact or worn starter",
-    "A bad ignition coil",
     "A blown headlamp fuse",
+    "A bad ignition coil",
+    "A failed starter solenoid contact or worn starter",
     "A faulty fuel pump relay"
    ],
    "explanation": "A single loud click means the solenoid pulls in but the main contacts cannot pass current to the motor, or the motor itself has failed. Verify full battery voltage at the starter main terminal before condemning it.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a6-008",
@@ -108,27 +108,27 @@
    "id": "a6-009",
    "q": "A parasitic draw test shows 350 milliamps with everything off and the vehicle asleep. This reading is:",
    "choices": [
-    "Excessive; locate the draw by pulling fuses one at a time while watching the meter",
+    "A sign of low battery voltage",
     "Normal for any vehicle",
     "Proof the alternator is bad",
-    "A sign of low battery voltage"
+    "Excessive; locate the draw by pulling fuses one at a time while watching the meter"
    ],
    "explanation": "Most vehicles should settle below roughly 50 milliamps after modules go to sleep. A higher draw kills the battery overnight; pull fuses one at a time until the draw drops to find the circuit.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a6-010",
    "q": "A blower motor works on high speed only. The most likely cause is:",
    "choices": [
-    "A failed blower motor resistor block (or blower control module)",
     "A bad blower motor",
+    "A failed blower motor resistor block (or blower control module)",
     "A blown main fuse",
     "A faulty ignition switch"
    ],
    "explanation": "High speed usually bypasses the resistor block with its own circuit, so the motor runs. Lower speeds route through the resistors; when the block fails, only high works.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a6-011",
@@ -147,40 +147,40 @@
    "id": "a6-012",
    "q": "When testing a suspected open in a wire with a multimeter, the preferred method is to:",
    "choices": [
-    "Backprobe each end of the circuit and check for continuity or voltage drop with the circuit loaded",
-    "Cut the wire and check each piece",
     "Replace the harness",
+    "Cut the wire and check each piece",
+    "Backprobe each end of the circuit and check for continuity or voltage drop with the circuit loaded",
     "Spray contact cleaner and retest only"
    ],
    "explanation": "Load the circuit and measure voltage drop section by section, or check continuity with power off. Piercing insulation creates future corrosion points; backprobe connectors instead.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a6-013",
    "q": "The battery warning lamp stays on with the engine running and system voltage measures 12.1 volts at the battery. This means:",
    "choices": [
-    "The alternator is not charging; test its output, belt and control circuit",
     "The battery is overcharged",
+    "The alternator is not charging; test its output, belt and control circuit",
     "The system is normal",
     "The starter is drawing current"
    ],
    "explanation": "A running engine should show 13.5-14.8 V at the battery. 12.1 V means the vehicle is running off the battery alone: check the belt, alternator output wire, fusible link and regulator control.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a6-014",
    "q": "A customer complains the battery goes dead after two days parked. After confirming a draw, the draw disappears when the trunk light fuse is pulled. The next step is to:",
    "choices": [
-    "Inspect the trunk lamp switch and circuit for a switch that keeps the lamp on",
+    "Reprogram the body module",
     "Replace the alternator",
     "Install a larger battery",
-    "Reprogram the body module"
+    "Inspect the trunk lamp switch and circuit for a switch that keeps the lamp on"
    ],
    "explanation": "Fuse isolation found the circuit; now find the cause within it, commonly a lamp switch stuck on. Classic examples are trunk or glovebox lamps that stay lit with the lid closed.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
+   "answer": 3
   }
  ]
 }

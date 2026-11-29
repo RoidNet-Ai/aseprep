@@ -4,27 +4,27 @@
    "id": "a1-001",
    "q": "A compression test shows one cylinder reading much lower than the others. Adding a small amount of oil to that cylinder raises the reading sharply. What is the most likely cause?",
    "choices": [
-    "Worn piston rings or cylinder wall",
     "A leaking intake valve",
+    "Worn piston rings or cylinder wall",
     "A blown head gasket between cylinders",
     "A leaking head gasket to the water jacket"
    ],
    "explanation": "Oil that temporarily seals the rings raises compression, pointing to ring or cylinder wear. If a valve were leaking, the oil would not seal it and the reading would stay low.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a1-002",
    "q": "Which symptom most directly indicates a failed head gasket leaking into the cooling system?",
    "choices": [
-    "White exhaust smoke with coolant loss and no external leak",
+    "Slow warm-up in cold weather",
     "Oil pressure fluctuation at idle",
     "A rough idle that smooths out at cruise",
-    "Slow warm-up in cold weather"
+    "White exhaust smoke with coolant loss and no external leak"
    ],
    "explanation": "Coolant entering a combustion chamber burns as white, sweet-smelling steam with unexplained coolant loss. A combustion-gas (block) test of the coolant confirms it.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a1-003",
@@ -43,27 +43,27 @@
    "id": "a1-004",
    "q": "What does a vacuum gauge needle that stays steady but well below normal at idle (for example, 10 inHg) most often indicate on a warmed-up engine at sea level?",
    "choices": [
-    "Late ignition or valve timing",
-    "A small vacuum leak",
     "Burned exhaust valves",
+    "A small vacuum leak",
+    "Late ignition or valve timing",
     "Normal operation"
    ],
    "explanation": "A steady low reading points to a timing problem such as a stretched timing chain or retarded timing. A vacuum leak causes a low, slightly drifting needle; burned valves cause a regular dip.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a1-005",
    "q": "A cylinder leakage (leak-down) test shows air escaping from the throttle body with the piston at TDC on the compression stroke. Which component is leaking?",
    "choices": [
-    "Intake valve",
-    "Exhaust valve",
     "Piston rings",
+    "Exhaust valve",
+    "Intake valve",
     "Head gasket"
    ],
    "explanation": "At TDC compression both valves should be closed. Air heard at the throttle body means the intake valve is not sealing; air at the tailpipe means the exhaust valve; bubbles in the radiator mean the head gasket.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a1-006",
@@ -82,27 +82,27 @@
    "id": "a1-007",
    "q": "A rhythmic knocking noise from the lower engine that is loudest under acceleration and fades at steady cruise most likely indicates:",
    "choices": [
-    "Worn rod or main bearings",
+    "A loose heat shield",
     "A collapsed piston skirt",
     "Worn valve lifters",
-    "A loose heat shield"
+    "Worn rod or main bearings"
    ],
    "explanation": "Bearing knock is a deep lower-engine knock that worsens with load. Piston slap is worst cold and at idle; lifter noise is a lighter top-end tick.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a1-008",
    "q": "When measuring crankshaft end play, which tool is correct?",
    "choices": [
-    "Dial indicator against the crankshaft snout or flange while prying the crankshaft back and forth",
     "Micrometer across the journals",
+    "Dial indicator against the crankshaft snout or flange while prying the crankshaft back and forth",
     "Feeler gauge between the rod and cap",
     "Torque wrench on the damper bolt"
    ],
    "explanation": "End play is axial movement, so a dial indicator measuring fore-aft movement is used. Excessive end play points to worn thrust bearings.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a1-009",
@@ -121,66 +121,66 @@
    "id": "a1-010",
    "q": "A timing chain with excessive slack most commonly causes:",
    "choices": [
-    "Retarded valve and ignition timing that worsens with mileage",
-    "Advanced valve timing",
     "A no-start condition immediately after installation",
+    "Advanced valve timing",
+    "Retarded valve and ignition timing that worsens with mileage",
     "Excessive crankcase pressure"
    ],
    "explanation": "Chain stretch retards camshaft timing relative to the crankshaft, which also retards ignition timing on engines with cam-driven distributors, hurting power and emissions.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 2
   },
   {
    "id": "a1-011",
    "q": "What does the term 'lifter bleed-down rate' describe?",
    "choices": [
-    "How quickly a hydraulic lifter leaks down its internal oil charge",
     "The rate at which the oil pump loses prime",
+    "How quickly a hydraulic lifter leaks down its internal oil charge",
     "How fast the valves close at high RPM",
     "The oil drain-back rate from the cylinder head"
    ],
    "explanation": "Hydraulic lifters hold an internal oil charge; a controlled leak-down rate keeps valve lash at zero. A lifter that bleeds down too fast causes a cold-start clatter; one that will not bleed down can hold valves open.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a1-012",
    "q": "During engine disassembly, which measurement checks cylinder wall taper?",
    "choices": [
-    "Bore diameter at the top of ring travel minus bore diameter at the bottom of ring travel",
+    "Deck height minus piston height",
     "Bore diameter front-to-back only",
     "Piston skirt diameter plus ring end gap",
-    "Deck height minus piston height"
+    "Bore diameter at the top of ring travel minus bore diameter at the bottom of ring travel"
    ],
    "explanation": "Taper is the difference between the bore at the top of ring travel (usually unworn) and the bottom. Excessive taper means the cylinder needs boring or honing oversize.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 3
   },
   {
    "id": "a1-013",
    "q": "Milky, tan-colored oil on the dipstick most likely indicates:",
    "choices": [
-    "Coolant contamination of the oil",
     "Normal condensation in humid weather",
+    "Coolant contamination of the oil",
     "Overheated oil",
     "Fuel dilution from a rich condition"
    ],
    "explanation": "Coolant mixing with oil creates a milky emulsion, usually from a leaking head gasket, cracked head or block, or a leaking oil cooler. Fuel dilution thins the oil and smells of gasoline instead.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "a1-014",
    "q": "What is the correct first step when checking for piston ring end gap?",
    "choices": [
-    "Square the ring in the cylinder bore with an inverted piston, then measure the gap with a feeler gauge",
+    "Install the ring and check with a bore gauge",
     "Measure the gap with the ring on the piston",
     "Measure the gap with the ring held flat on a bench",
-    "Install the ring and check with a bore gauge"
+    "Square the ring in the cylinder bore with an inverted piston, then measure the gap with a feeler gauge"
    ],
    "explanation": "The ring must be square in the bore (pushed down with an inverted piston) at its actual operating position before measuring end gap with a feeler gauge; too little gap risks the ends butting when hot.",
    "source": "Halderman, Automotive Technology, 6th ed.",
-   "answer": 0
+   "answer": 3
   }
  ]
 }
