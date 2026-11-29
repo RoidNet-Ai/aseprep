@@ -5,7 +5,7 @@
       "q": "A battery measures 12.4 volts with the engine off. During cranking the voltage drops to 8.2 volts. What does this indicate?",
       "choices": [
         "The battery cannot deliver current under load and needs further capacity testing or replacement",
-        "The battery is fully charged and healthy",
+        "The battery is fully charged and healthy, so the cranking drop is normal and not a concern",
         "The starter is drawing too little current",
         "The alternator is faulty"
       ],
@@ -17,7 +17,7 @@
       "id": "a6-002",
       "q": "According to Ohm's law, if voltage stays the same and resistance doubles, current will:",
       "choices": [
-        "Drop to zero",
+        "Drop to zero because the circuit becomes open at twice the resistance",
         "Be cut in half",
         "Stay the same",
         "Double"
@@ -31,7 +31,7 @@
       "q": "A voltage drop test across a headlight's ground wire reads 1.8 volts with the light on. What does this tell you?",
       "choices": [
         "The ground is good",
-        "The bulb is drawing too much current",
+        "The bulb is drawing too much current and the ground wire is still healthy and clean",
         "The ground path has excessive resistance and must be cleaned or repaired",
         "The battery is weak"
       ],
@@ -43,7 +43,7 @@
       "id": "a6-004",
       "q": "Why is a voltage drop test preferred over a resistance check on a high-current cable?",
       "choices": [
-        "It tests the insulation only",
+        "It tests the insulation only, which does not require any load on the circuit",
         "It is faster to hook up",
         "It requires no meter",
         "It measures resistance under actual operating current, revealing problems an ohmmeter misses"
@@ -57,7 +57,7 @@
       "q": "Charging voltage at the battery is 16.2 volts with the engine running. The most likely cause is:",
       "choices": [
         "A faulty voltage regulator (often built into the alternator or PCM-controlled circuit)",
-        "A slipping drive belt",
+        "A slipping drive belt, which would lower the charging voltage and not raise it",
         "A weak battery",
         "A corroded negative battery terminal"
       ],
@@ -82,7 +82,7 @@
       "id": "a6-007",
       "q": "A starter clicks once but does not crank, and battery and cable tests are good. What is the most likely cause?",
       "choices": [
-        "A blown headlamp fuse",
+        "A blown headlamp fuse, which would also stop the starter relay from clicking",
         "A bad ignition coil",
         "A failed starter solenoid contact or worn starter",
         "A faulty fuel pump relay"
@@ -95,7 +95,7 @@
       "id": "a6-008",
       "q": "What does a diode inside an alternator do?",
       "choices": [
-        "Stores charge for starting",
+        "Stores charge for starting and releases it into the field coil at idle speed",
         "Regulates fuel pressure",
         "Amplifies the field current",
         "Converts AC produced by the stator into DC for the vehicle"
@@ -109,7 +109,7 @@
       "q": "A parasitic draw test shows 350 milliamps with everything off and the vehicle asleep. This reading is:",
       "choices": [
         "Excessive; locate the draw by pulling fuses one at a time while watching the meter",
-        "Normal for any vehicle",
+        "Normal for any vehicle, since modules always draw a few hundred milliamps while asleep",
         "Proof the alternator is bad",
         "A sign of low battery voltage"
       ],
@@ -121,7 +121,7 @@
       "id": "a6-010",
       "q": "A blower motor works on high speed only. The most likely cause is:",
       "choices": [
-        "A bad blower motor",
+        "A bad blower motor, which would not run on any of the speeds at all",
         "A failed blower motor resistor block (or blower control module)",
         "A blown main fuse",
         "A faulty ignition switch"
@@ -135,7 +135,7 @@
       "q": "A turn signal blinks much faster than normal on one side. This most often indicates:",
       "choices": [
         "A short to power",
-        "A failing flasher module",
+        "A failing flasher module on the side that blinks faster, which would affect both sides",
         "A burned-out bulb on that side reducing circuit load",
         "Low battery voltage"
       ],
@@ -148,7 +148,7 @@
       "q": "When testing a suspected open in a wire with a multimeter, the preferred method is to:",
       "choices": [
         "Replace the harness",
-        "Cut the wire and check each piece",
+        "Cut the wire and check each piece with an ohmmeter, then splice the harness back together",
         "Spray contact cleaner and retest only",
         "Backprobe each end of the circuit and check for continuity or voltage drop with the circuit loaded"
       ],

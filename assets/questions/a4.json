@@ -5,7 +5,7 @@
       "q": "A vehicle pulls to one side during braking only. Tire pressures and alignment are correct. What is the most likely cause?",
       "choices": [
         "A sticking caliper or contaminated pad on one side",
-        "Worn strut mounts",
+        "Worn strut mounts that allow the wheel to shift forward under hard braking",
         "Low power steering fluid",
         "A weak rear spring"
       ],
@@ -17,7 +17,7 @@
       "id": "a4-002",
       "q": "Excessive free play in the steering wheel with the engine running, checked by rocking the wheel with the wheels straight ahead, most directly indicates:",
       "choices": [
-        "Low tire pressure",
+        "Low tire pressure on the front tires, which would also make the car pull",
         "Worn steering linkage joints or steering gear adjustment",
         "Worn ball joints only",
         "Incorrect caster"
@@ -32,7 +32,7 @@
       "choices": [
         "The steering axis tilt front to rear",
         "The inward tilt of the top of the tire",
-        "The difference in distance between the front and rear of the tires on the same axle",
+        "The difference in distance between the front and rear of the tires on the same axle, measured at spindle height only",
         "The height difference side to side"
       ],
       "explanation": "Toe is whether the fronts of the tires point toward each other (toe-in) or apart (toe-out). Incorrect toe is the biggest tire-wear alignment angle, causing feathered edges.",
@@ -57,7 +57,7 @@
       "q": "A vehicle wanders and needs constant steering correction at highway speed, with alignment angles in specification. Which component should be checked?",
       "choices": [
         "Steering gear mesh preload and linkage joint wear",
-        "Shock absorber gas charge",
+        "Shock absorber gas charge that has fully leaked out and reduced damping",
         "Wheel balance",
         "Brake rotor runout"
       ],
@@ -69,7 +69,7 @@
       "id": "a4-006",
       "q": "What is the main purpose of camber?",
       "choices": [
-        "Control ride height",
+        "Control ride height by setting the spring preload and the control arm angle",
         "Position the tire contact patch for load and cornering by tilting the wheel in or out at the top",
         "Center the steering wheel",
         "Set the steering returnability"
@@ -83,7 +83,7 @@
       "q": "Excessive positive caster most commonly causes:",
       "choices": [
         "Steering wheel shimmy",
-        "Inside shoulder tire wear",
+        "Inside shoulder tire wear caused by the wheel leaning too far in at the top",
         "Hard steering and strong return to center",
         "Brake pull"
       ],
@@ -95,7 +95,7 @@
       "id": "a4-008",
       "q": "A clunking noise from the front suspension over bumps, with no play found in ball joints, most often comes from:",
       "choices": [
-        "Loose lug nuts",
+        "Loose lug nuts on one wheel, which can also be felt as vibration through the seat",
         "Worn wheel bearings",
         "A broken coil spring insulator only",
         "Worn sway bar links or bushings, or strut mounts"
@@ -109,7 +109,7 @@
       "q": "A power steering system that is noisy and has foamy fluid most likely has:",
       "choices": [
         "Air entering the system, often from a low fluid level or suction-side leak",
-        "A worn rack piston",
+        "A worn rack piston seal that leaks internally and makes the pump work harder",
         "An overfilled reservoir",
         "A failed pressure switch"
       ],
@@ -123,7 +123,7 @@
       "choices": [
         "Check play only with the wheels on the ground",
         "Raise and support the vehicle so the joint is unloaded as the manufacturer specifies, then check for play with a pry bar",
-        "Always jack under the bumper regardless of design",
+        "Always jack under the bumper regardless of the design, so that the suspension hangs freely during the check",
         "Bounce the vehicle and listen"
       ],
       "explanation": "The checking method depends on whether the joint is load-carrying or unloaded with the wheels hanging; jacking in the wrong place masks play. Follow the service information for that suspension design.",
@@ -134,7 +134,7 @@
       "id": "a4-011",
       "q": "A vehicle sags on one rear corner. Measurements show one side rides lower. What is the most likely cause?",
       "choices": [
-        "Incorrect toe",
+        "Incorrect toe, which would cause tire wear but would not change the ride height",
         "A worn front strut",
         "A weak or broken rear spring on the low side",
         "A dragging brake caliper"
@@ -149,7 +149,7 @@
       "choices": [
         "Axle torque",
         "Ride height",
-        "Wheel alignment angles",
+        "Wheel alignment angles during cornering and the static camber at the front",
         "Spring oscillation rate, damping bounce and keeping the tire in contact with the road"
       ],
       "explanation": "Springs carry the weight; shocks damp the spring oscillations. Worn shocks cause bouncing after bumps, cupped tires and longer stopping distances on rough roads.",
@@ -161,7 +161,7 @@
       "q": "During a dry park steering test (engine running, wheels on the ground, assistant rocks the wheel), you are checking for:",
       "choices": [
         "Free play in linkage joints and the steering gear under load",
-        "Pump pressure",
+        "Pump pressure and the fluid level in the reservoir while the engine runs at idle",
         "Caster angle",
         "Strut condition"
       ],
@@ -173,7 +173,7 @@
       "id": "a4-014",
       "q": "An electric power steering (EPS) system stores a code for the steering torque sensor. The most likely symptom reported by the driver is:",
       "choices": [
-        "Brake pull",
+        "Brake pull toward the side with the failed sensor on the front axle",
         "Heavier steering or no assist, often with a warning lamp",
         "Squealing on cold starts",
         "Vibration at highway speed"
@@ -213,7 +213,7 @@
       "q": "Excess toe causes which tire wear pattern?",
       "choices": [
         "Feathered edge wear",
-        "Cupping",
+        "Cupping around the full circumference of the tire tread",
         "Center wear",
         "Edge wear on both"
       ],
@@ -225,7 +225,7 @@
       "id": "a4-018",
       "q": "Which component absorbs road shock in a MacPherson strut?",
       "choices": [
-        "Tie rod",
+        "Tie rod and tie rod end assembly at the steering rack",
         "Strut cartridge and spring",
         "Pitman arm",
         "Idler arm"
@@ -238,7 +238,7 @@
       "id": "a4-019",
       "q": "What does cupped tire wear usually indicate?",
       "choices": [
-        "Over-inflation",
+        "Over-inflation of all four tires beyond the placard pressure value",
         "Toe",
         "Worn shocks or struts, or imbalance",
         "Under-inflation"
@@ -252,7 +252,7 @@
       "q": "What is the purpose of a sway bar?",
       "choices": [
         "Increases lift",
-        "Steers",
+        "Steers the front wheels through the pitman arm and idler arm",
         "Absorbs bumps",
         "Reduces body roll in turns"
       ],
@@ -265,7 +265,7 @@
       "q": "What type of steering uses a rack and pinion?",
       "choices": [
         "Most modern passenger cars",
-        "Heavy trucks only",
+        "Heavy trucks only, since cars use recirculating ball gears",
         "Trains",
         "None"
       ],
@@ -277,7 +277,7 @@
       "id": "a4-022",
       "q": "Which is the correct tire pressure source?",
       "choices": [
-        "Sidewall maximum",
+        "Sidewall maximum pressure molded into the tire for cold use",
         "Vehicle placard on the door jamb",
         "Average",
         "Any"
@@ -290,7 +290,7 @@
       "id": "a4-023",
       "q": "What is the purpose of a tie rod?",
       "choices": [
-        "Absorbs shock",
+        "Absorbs shock from road bumps before it reaches the steering wheel",
         "Supports weight",
         "Transfers steering motion to the steering knuckle",
         "Stores energy"
@@ -303,7 +303,7 @@
       "id": "a4-024",
       "q": "What does a TPMS warn about?",
       "choices": [
-        "Low coolant",
+        "Low coolant level in the radiator overflow bottle",
         "Brake wear",
         "Engine misfire",
         "Low tire pressure"

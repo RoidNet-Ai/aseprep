@@ -5,7 +5,7 @@
       "q": "A manual transmission jumps out of gear under load. What is the most likely internal cause?",
       "choices": [
         "Worn synchronizer hub splines, shift fork or gear engagement teeth",
-        "Low transmission oil",
+        "Low transmission oil, a worn clutch disc and a damaged input shaft pilot bearing",
         "A worn clutch disc",
         "A faulty speedometer gear"
       ],
@@ -19,7 +19,7 @@
       "choices": [
         "A slipping clutch",
         "A worn synchronizer for that gear",
-        "A broken motor mount",
+        "A broken motor mount that lets the engine shift when the clutch is released",
         "Low hydraulic clutch fluid"
       ],
       "explanation": "A worn synchronizer blocker ring cannot match gear speeds quickly, so a fast shift grinds while a slow shift lets speeds equalize. A dragging clutch would grind in all gears, especially reverse.",
@@ -33,7 +33,7 @@
         "Dampen torsional vibration",
         "Hold the clutch disc against the flywheel",
         "Support the front of the transmission input shaft in the end of the crankshaft",
-        "Release the clutch when the pedal is pressed"
+        "Release the clutch when the pedal is pressed by pushing on the pressure plate fingers"
       ],
       "explanation": "The pilot bearing centers and supports the tip of the input shaft in the crankshaft. A failed pilot bearing causes noise when the clutch is disengaged and can cause hard shifting.",
       "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
@@ -43,7 +43,7 @@
       "id": "a3-004",
       "q": "Clutch chatter (shudder) on engagement is most commonly caused by:",
       "choices": [
-        "A worn pilot bearing only",
+        "A worn pilot bearing only, with no oil on the disc and a flat pressure plate",
         "A weak clutch return spring",
         "Too much pedal free play",
         "Oil or grease on the disc facings, or a warped pressure plate"
@@ -57,7 +57,7 @@
       "q": "A clutch that slips under load, with correct pedal free play, most likely has:",
       "choices": [
         "Worn disc facings or a weak pressure plate",
-        "A stretched clutch cable",
+        "A stretched clutch cable that leaves the release bearing pushing on the fingers",
         "A misadjusted pedal stop",
         "Air in the hydraulic release system"
       ],
@@ -69,7 +69,7 @@
       "id": "a3-006",
       "q": "A growling or rumbling noise from a rear-wheel-drive vehicle that changes pitch between acceleration and deceleration at steady speeds most likely comes from:",
       "choices": [
-        "Universal joint binding",
+        "Universal joint binding that only shows up on very tight, slow turns",
         "Ring and pinion gear wear or incorrect setup in the differential",
         "A worn clutch release bearing",
         "Worn wheel bearings only"
@@ -82,7 +82,7 @@
       "id": "a3-007",
       "q": "A clunk heard when shifting from drive to reverse on a rear-wheel-drive vehicle most often indicates:",
       "choices": [
-        "A cracked flexplate",
+        "A cracked flexplate on an automatic that rattles when the engine is cold",
         "Worn sway bar bushings",
         "Worn universal joints or excessive differential backlash",
         "A slipping torque converter"
@@ -97,7 +97,7 @@
       "choices": [
         "Driveline weight",
         "The need for a center support bearing",
-        "Differential backlash",
+        "Differential backlash, by making the ring and pinion mesh more tightly",
         "Speed fluctuation and vibration caused by operating angles"
       ],
       "explanation": "A single U-joint operating at an angle speeds up and slows down twice per revolution. Pairing two joints in a double-cardan arrangement cancels the fluctuation, smoothing the driveshaft.",
@@ -109,7 +109,7 @@
       "q": "Vibration that is speed-related and disappears when the vehicle is run in neutral at the same engine RPM most likely comes from:",
       "choices": [
         "The driveshaft, tires or axle components, not the engine",
-        "The engine harmonic balancer",
+        "The engine harmonic balancer, which would still vibrate in neutral at the same RPM",
         "The clutch disc",
         "Engine misfire"
       ],
@@ -121,7 +121,7 @@
       "id": "a3-010",
       "q": "A humming noise from the front of a front-wheel-drive car that gets louder when turning left most likely indicates:",
       "choices": [
-        "Tire cupping",
+        "Tire cupping on the front tires, which is louder turning left and is rhythmic",
         "A worn right-front wheel bearing",
         "A bad inner CV joint",
         "A worn left-front wheel bearing"
@@ -134,7 +134,7 @@
       "id": "a3-011",
       "q": "Clicking or popping from the front of a front-wheel-drive car during tight, slow turns most often indicates:",
       "choices": [
-        "Brake pad wear indicators",
+        "Brake pad wear indicators that scrape the rotors during slow tight turns",
         "Worn strut bearings",
         "Worn outer CV (constant velocity) joints",
         "Loose lug nuts"
@@ -147,7 +147,7 @@
       "id": "a3-012",
       "q": "A hydraulic clutch system with a pedal that slowly sinks to the floor while held, with no external leak, most likely has:",
       "choices": [
-        "A broken diaphragm spring",
+        "A broken diaphragm spring in the pressure plate, which would also cause slipping",
         "A worn clutch fork",
         "A slipping disc",
         "An internal leak past the master cylinder seals"
@@ -161,7 +161,7 @@
       "q": "What is the correct method to check manual transmission oil level on most vehicles?",
       "choices": [
         "Remove the side filler plug; oil should be at or just below the bottom of the filler hole",
-        "Read the dipstick with the engine running",
+        "Read the dipstick with the engine running and the vehicle level on a lift, wiping the stick first for accuracy",
         "Check the overflow bottle level",
         "Drain and measure the oil"
       ],
@@ -173,7 +173,7 @@
       "id": "a3-014",
       "q": "Hard shifting into ALL forward gears with the engine running, while the transmission shifts easily with the engine off, most likely indicates:",
       "choices": [
-        "Worn synchronizers in every gear",
+        "Worn synchronizers in every gear at the same time, which is very unlikely to occur",
         "The clutch is not releasing fully",
         "Low transmission oil",
         "A bent shift rail"
@@ -186,7 +186,7 @@
       "id": "a3-015",
       "q": "What is the purpose of the clutch?",
       "choices": [
-        "Cools engine",
+        "Cools the engine by moving air through the bell housing and over the flywheel",
         "Increases torque",
         "Connects and disconnects engine power to the transmission",
         "Stores fluid"
@@ -199,7 +199,7 @@
       "id": "a3-016",
       "q": "A clutch that slips under load most likely has:",
       "choices": [
-        "A bad release bearing noise only",
+        "A bad release bearing, which only makes noise and never causes the disc to slip",
         "Low tire pressure",
         "A bad axle",
         "A worn disc or weak pressure plate"
@@ -213,7 +213,7 @@
       "q": "What is the function of the differential?",
       "choices": [
         "Allows drive wheels to rotate at different speeds in turns",
-        "Brakes",
+        "Brakes the wheels evenly during stops and prevents the vehicle from skidding on ice",
         "Adds gears",
         "Cools"
       ],
@@ -225,7 +225,7 @@
       "id": "a3-018",
       "q": "A clicking noise in turns from a front-wheel-drive car usually indicates:",
       "choices": [
-        "Bad strut",
+        "A bad strut mount that clicks when turning the wheel at slow speed on dry pavement",
         "A worn outer CV joint",
         "Bad tire",
         "Worn brakes"
@@ -238,7 +238,7 @@
       "id": "a3-019",
       "q": "What does a limited-slip differential do?",
       "choices": [
-        "Locks the brakes",
+        "Locks the brakes on the wheel that is slipping so the car can pull ahead",
         "Increases rpm",
         "Sends torque to the wheel with traction",
         "Disconnects wheels"
@@ -252,7 +252,7 @@
       "q": "What fluid is typically used in a manual transmission?",
       "choices": [
         "Brake fluid",
-        "Power steering fluid only",
+        "Power steering fluid only, because the gear case shares its sump with the steering rack",
         "Coolant",
         "Gear oil or manual transmission fluid per specification"
       ],
@@ -265,7 +265,7 @@
       "q": "Which tool is used to measure ring gear backlash?",
       "choices": [
         "Dial indicator",
-        "Feeler gauge",
+        "Feeler gauge placed between the ring gear and pinion at each of the four points",
         "Torque wrench",
         "Micrometer"
       ],
@@ -277,7 +277,7 @@
       "id": "a3-022",
       "q": "Hard shifting into gear when cold may indicate:",
       "choices": [
-        "Bad spark plug",
+        "A bad spark plug that misfires while the engine is warming up after startup",
         "Wrong or low fluid or a worn synchronizer",
         "Worn tire",
         "Bad coolant"
@@ -290,7 +290,7 @@
       "id": "a3-023",
       "q": "What is the purpose of a synchronizer?",
       "choices": [
-        "Cools",
+        "Cools the gears and the shaft by spraying oil across the case",
         "Increases torque",
         "Matches gear speeds for smooth shifts",
         "Locks"
@@ -303,7 +303,7 @@
       "id": "a3-024",
       "q": "What does a transfer case do?",
       "choices": [
-        "Cools",
+        "Cools the transmission fluid during towing and while crawling off road",
         "Brakes",
         "Stores",
         "Splits power between front and rear axles"
@@ -317,7 +317,7 @@
       "q": "What is the purpose of a flywheel?",
       "choices": [
         "Provides inertia and a friction surface for the clutch",
-        "Cools engine",
+        "Cools the engine through the ring gear teeth and the housing vents",
         "Adds fuel",
         "Controls timing"
       ],

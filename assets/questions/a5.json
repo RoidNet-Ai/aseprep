@@ -5,7 +5,7 @@
       "q": "A brake pedal that sinks slowly to the floor while held at a stop, with no external leaks found, most likely indicates:",
       "choices": [
         "An internal leak past the master cylinder primary seals",
-        "Air in the lines",
+        "Air in the lines that compresses and lets the pedal slowly fall at a stop",
         "A leaking caliper piston seal",
         "A faulty proportioning valve"
       ],
@@ -17,7 +17,7 @@
       "id": "a5-002",
       "q": "A spongy brake pedal with excessive travel that improves when pumped most likely indicates:",
       "choices": [
-        "Worn wheel bearings",
+        "Worn wheel bearings that allow the rotor to push the pads back each time",
         "Air in the hydraulic system",
         "A glazed rotor",
         "A weak vacuum booster"
@@ -30,7 +30,7 @@
       "id": "a5-003",
       "q": "A hard brake pedal with poor stopping power, with the engine running, most likely indicates:",
       "choices": [
-        "Worn pads",
+        "Worn pads that make the pedal travel farther and feel soft at the top",
         "A master cylinder leak",
         "A failed vacuum booster or its vacuum supply",
         "Contaminated fluid"
@@ -45,7 +45,7 @@
       "choices": [
         "Operate the parking brake",
         "Boost pedal effort",
-        "Hold pressure after a leak",
+        "Hold pressure after a leak so the car can still stop with one circuit and a failed hose",
         "Reduce rear brake hydraulic pressure during hard stops to help prevent rear wheel lockup"
       ],
       "explanation": "Under hard braking weight transfers forward, unloading the rear tires. The proportioning valve limits rear pressure rise so the rear wheels do not lock before the fronts.",
@@ -57,7 +57,7 @@
       "q": "Brake pedal pulsation during moderate stops, with no ABS activation, most commonly results from:",
       "choices": [
         "Disc thickness variation (rotor thickness unevenness) causing the pads to move in and out",
-        "Air in the lines",
+        "Air in the lines that makes the pedal pulse and drop with each stop",
         "Worn drum hardware",
         "A weak booster"
       ],
@@ -69,7 +69,7 @@
       "id": "a5-006",
       "q": "What does the ABS do during a panic stop on a slippery surface?",
       "choices": [
-        "Disables the base brakes",
+        "Disables the base brakes whenever it detects that a wheel is slipping on the surface",
         "Cycles hydraulic pressure at a locking wheel so the tire keeps rolling and steering control is retained",
         "Locks all four wheels evenly",
         "Increases pedal force"
@@ -82,7 +82,7 @@
       "id": "a5-007",
       "q": "An ABS warning lamp is on and base braking is normal. The first diagnostic step is to:",
       "choices": [
-        "Bleed the brakes",
+        "Bleed the brakes at all four wheels before reading any codes from the module",
         "Replace the ABS hydraulic unit",
         "Retrieve ABS diagnostic trouble codes with a scan tool",
         "Replace all four wheel speed sensors"
@@ -95,7 +95,7 @@
       "id": "a5-008",
       "q": "A wheel speed sensor code is set. The sensor reads open circuit on an ohmmeter. This indicates:",
       "choices": [
-        "A module failure",
+        "A module failure, because the ECU has lost contact with the sensor wiring",
         "A tone ring problem",
         "Normal sensor condition",
         "A failed sensor requiring replacement"
@@ -109,7 +109,7 @@
       "q": "Front brakes that drag and get hot on both sides after a short drive, with a pedal that gets higher and harder, most likely result from:",
       "choices": [
         "A blocked compensating/vent port in the master cylinder trapping pressure",
-        "Collapsed flex hoses to both calipers",
+        "Collapsed flex hoses to both calipers, which would not release pressure on both sides",
         "Worn rotors",
         "A weak booster"
       ],
@@ -121,7 +121,7 @@
       "id": "a5-010",
       "q": "When measuring a brake rotor, the specification that determines whether it can be machined is:",
       "choices": [
-        "Runout only",
+        "Runout only, measured with a dial indicator at the rotor outer edge",
         "Minimum thickness after machining, which must be above the discard specification stamped on the rotor",
         "Surface finish only",
         "Vent width"
@@ -134,7 +134,7 @@
       "id": "a5-011",
       "q": "A grinding metal-on-metal noise when braking most likely indicates:",
       "choices": [
-        "Normal pad break-in",
+        "Normal pad break-in that goes away after the first few hundred stops",
         "Glazed pads",
         "Pads worn to the backing plates contacting the rotor",
         "A stone trapped in the splash shield"
@@ -147,7 +147,7 @@
       "id": "a5-012",
       "q": "Rear drum brakes with a low pedal that firms up after adjusting the star wheel indicate the cause was:",
       "choices": [
-        "A leaking wheel cylinder",
+        "A leaking wheel cylinder that lets fluid out onto the shoes and the drum surface",
         "A faulty metering valve",
         "Air in the front circuit",
         "Excessive shoe-to-drum clearance from worn shoes and failed self-adjusters"
@@ -161,7 +161,7 @@
       "q": "Why must brake fluid be kept sealed and fresh when bleeding brakes?",
       "choices": [
         "Brake fluid is hygroscopic and absorbs moisture, lowering its boiling point and promoting corrosion",
-        "It evaporates quickly",
+        "It evaporates quickly when exposed to air, which leaves the system low on fluid",
         "It loses its color",
         "It becomes too thick"
       ],
@@ -173,7 +173,7 @@
       "id": "a5-014",
       "q": "A vehicle pulls left when braking after a new right-front flex hose was installed. The hose was twisted during installation. The pull indicates:",
       "choices": [
-        "The new hose is the wrong length only",
+        "The new hose is the wrong length only, which has no effect on pressure delivery",
         "The twisted hose restricts pressure to the right caliper, so the left brake does more work",
         "The left caliper is seized",
         "Air entered only the left circuit"
@@ -186,7 +186,7 @@
       "id": "a5-015",
       "q": "What causes a spongy brake pedal?",
       "choices": [
-        "Bad alternator",
+        "A bad alternator that drains the system voltage during every stop",
         "Worn tires",
         "Air in the hydraulic system",
         "Low coolant"
@@ -200,7 +200,7 @@
       "q": "What is the correct brake bleeding order for most vehicles?",
       "choices": [
         "Closest first",
-        "Random",
+        "Random order, because the sequence has no effect on bleeding the hydraulic circuit",
         "Front first always",
         "Farthest wheel from the master cylinder first, per manufacturer"
       ],
@@ -213,7 +213,7 @@
       "q": "What fluid type is typical for most vehicles?",
       "choices": [
         "DOT 3 or DOT 4 as specified",
-        "ATF",
+        "ATF from the transmission, because it is a petroleum-based hydraulic fluid",
         "Engine oil",
         "Water"
       ],
@@ -225,7 +225,7 @@
       "id": "a5-018",
       "q": "What does a pulsating brake pedal usually indicate?",
       "choices": [
-        "Air in lines",
+        "Air in the lines that has entered through a loose bleeder screw",
         "Warped or uneven rotor thickness or runout",
         "Bad master",
         "Low fluid"
@@ -238,7 +238,7 @@
       "id": "a5-019",
       "q": "What does the proportioning valve do?",
       "choices": [
-        "Increases",
+        "Increases pedal travel by adding fluid volume to the rear circuit",
         "Releases",
         "Balances front and rear brake pressure",
         "Stores"
@@ -265,7 +265,7 @@
       "q": "Which sensor input does ABS rely on?",
       "choices": [
         "Wheel speed sensors",
-        "O2 sensor",
+        "O2 sensor on the exhaust",
         "MAP",
         "TPS"
       ],
@@ -277,7 +277,7 @@
       "id": "a5-022",
       "q": "Brake fluid level drops steadily but no external leak. Likely cause:",
       "choices": [
-        "Normal wear",
+        "Normal wear of the pads that lowers the level as the caliper pistons extend",
         "Internal master cylinder leak or leaking into booster",
         "Bad bulb",
         "Worn pads"
@@ -290,7 +290,7 @@
       "id": "a5-023",
       "q": "What is the purpose of a brake booster?",
       "choices": [
-        "Steers",
+        "Steers the front wheels when the pedal is pressed during hard stops",
         "Cools",
         "Increases pedal force using vacuum or hydraulic assist",
         "Lubricates"
@@ -304,7 +304,7 @@
       "q": "What is brake fade?",
       "choices": [
         "Air",
-        "Squeal",
+        "Squeal from the pads when they are cold and the rotors are damp",
         "Pulsation",
         "Loss of braking from overheating"
       ],
@@ -317,7 +317,7 @@
       "q": "What is the purpose of the brake caliper?",
       "choices": [
         "Squeezes the pads against the rotor",
-        "Stores fluid",
+        "Stores fluid for the wheel cylinders and the hydraulic circuit",
         "Cools rotor",
         "Senses speed"
       ],
@@ -329,7 +329,7 @@
       "id": "a5-026",
       "q": "Which brake type is common on rear axles of older cars?",
       "choices": [
-        "Disc only",
+        "Disc brakes only, with no parking brake mechanism fitted",
         "Drum brakes",
         "Band",
         "Air"

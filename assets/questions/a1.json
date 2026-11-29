@@ -17,7 +17,7 @@
       "id": "a1-002",
       "q": "Which symptom most directly indicates a failed head gasket leaking into the cooling system?",
       "choices": [
-        "Slow warm-up in cold weather",
+        "Slow warm-up in cold weather with the temperature gauge staying low for long",
         "White exhaust smoke with coolant loss and no external leak",
         "A rough idle that smooths out at cruise",
         "Oil pressure fluctuation at idle"
@@ -31,7 +31,7 @@
       "q": "During an oil-pressure test, pressure is within specification at idle but drops steadily as engine speed increases. What is the most likely cause?",
       "choices": [
         "A worn camshaft lobe",
-        "A stuck-open pressure relief valve",
+        "A stuck-open pressure relief valve that dumps oil back to the sump pan",
         "A restricted oil pickup screen starving the pump",
         "An overfilled crankcase"
       ],
@@ -43,7 +43,7 @@
       "id": "a1-004",
       "q": "What does a vacuum gauge needle that stays steady but well below normal at idle (for example, 10 inHg) most often indicate on a warmed-up engine at sea level?",
       "choices": [
-        "Burned exhaust valves",
+        "Burned exhaust valves, which usually make the needle drop and flutter regularly",
         "A small vacuum leak",
         "Normal operation",
         "Late ignition or valve timing"
@@ -71,7 +71,7 @@
       "choices": [
         "Pressurize the crankcase to prevent leaks",
         "Route crankcase blow-by vapors back into the intake to be burned",
-        "Vent blow-by gases to the atmosphere",
+        "Vent blow-by gases directly to the atmosphere through the valve cover breather",
         "Cool the engine oil"
       ],
       "explanation": "The PCV system draws blow-by vapors out of the crankcase and into the intake manifold so they burn in the engine instead of escaping to the atmosphere or contaminating the oil.",
@@ -83,7 +83,7 @@
       "q": "A rhythmic knocking noise from the lower engine that is loudest under acceleration and fades at steady cruise most likely indicates:",
       "choices": [
         "A loose heat shield",
-        "A collapsed piston skirt",
+        "A collapsed piston skirt, which is loudest on a cold engine and fades",
         "Worn rod or main bearings",
         "Worn valve lifters"
       ],
@@ -97,7 +97,7 @@
       "choices": [
         "Micrometer across the journals",
         "Torque wrench on the damper bolt",
-        "Feeler gauge between the rod and cap",
+        "Feeler gauge between the rod journal and the cap, measured with the cap bolts torqued to the final specification",
         "Dial indicator against the crankshaft snout or flange while prying the crankshaft back and forth"
       ],
       "explanation": "End play is axial movement, so a dial indicator measuring fore-aft movement is used. Excessive end play points to worn thrust bearings.",
@@ -121,7 +121,7 @@
       "id": "a1-010",
       "q": "A timing chain with excessive slack most commonly causes:",
       "choices": [
-        "A no-start condition immediately after installation",
+        "A no-start condition immediately after installation, with the timing marks lined up",
         "Retarded valve and ignition timing that worsens with mileage",
         "Advanced valve timing",
         "Excessive crankcase pressure"
@@ -137,7 +137,7 @@
         "The rate at which the oil pump loses prime",
         "How fast the valves close at high RPM",
         "How quickly a hydraulic lifter leaks down its internal oil charge",
-        "The oil drain-back rate from the cylinder head"
+        "The oil drain-back rate from the cylinder head to the oil pan at idle"
       ],
       "explanation": "Hydraulic lifters hold an internal oil charge; a controlled leak-down rate keeps valve lash at zero. A lifter that bleeds down too fast causes a cold-start clatter; one that will not bleed down can hold valves open.",
       "source": "Halderman, Automotive Technology, 6th ed.",
@@ -149,7 +149,7 @@
       "choices": [
         "Deck height minus piston height",
         "Bore diameter front-to-back only",
-        "Piston skirt diameter plus ring end gap",
+        "Piston skirt diameter at the thrust face plus the ring end gap measured at the middle of the cylinder bore",
         "Bore diameter at the top of ring travel minus bore diameter at the bottom of ring travel"
       ],
       "explanation": "Taper is the difference between the bore at the top of ring travel (usually unworn) and the bottom. Excessive taper means the cylinder needs boring or honing oversize.",
@@ -173,7 +173,7 @@
       "id": "a1-014",
       "q": "What is the correct first step when checking for piston ring end gap?",
       "choices": [
-        "Install the ring and check with a bore gauge",
+        "Install the ring on the piston first and check it with a bore gauge, then compare with the book value for the engine",
         "Square the ring in the cylinder bore with an inverted piston, then measure the gap with a feeler gauge",
         "Measure the gap with the ring held flat on a bench",
         "Measure the gap with the ring on the piston"
@@ -187,7 +187,7 @@
       "q": "Which engine stroke has both valves closed and the piston moving up with the air-fuel mixture?",
       "choices": [
         "Power stroke",
-        "Intake stroke",
+        "Intake stroke, with the intake valve open and the piston moving down",
         "Compression stroke",
         "Exhaust stroke"
       ],
@@ -199,7 +199,7 @@
       "id": "a1-016",
       "q": "A compression test shows one cylinder 40 percent lower than the others. Adding a teaspoon of oil raises it little. The most likely cause is:",
       "choices": [
-        "Worn piston rings",
+        "Worn piston rings, since oil temporarily seals the rings and raises compression",
         "Bad spark plug",
         "Clogged injector",
         "A leaking valve or head gasket"
@@ -214,7 +214,7 @@
       "choices": [
         "A blown head gasket between cylinders",
         "Worn cam lobe",
-        "Bad rings",
+        "Bad rings on both cylinders that also push oil into the coolant passages",
         "Weak valve spring"
       ],
       "answer": 0,
@@ -225,7 +225,7 @@
       "id": "a1-018",
       "q": "Which tool is used to measure cylinder bore wear?",
       "choices": [
-        "Feeler gauge",
+        "Feeler gauge placed between the piston and the cylinder wall",
         "Dial bore gauge",
         "Plastigage",
         "Straightedge"
@@ -239,7 +239,7 @@
       "q": "What is Plastigage used to measure?",
       "choices": [
         "Valve lash",
-        "Cylinder taper",
+        "Cylinder taper and out-of-round wear",
         "Bearing oil clearance",
         "Cam lift"
       ],
@@ -253,7 +253,7 @@
       "choices": [
         "Dial indicator on the crankshaft",
         "Bore gauge",
-        "Compression gauge",
+        "Compression gauge threaded into each plug hole",
         "With a straightedge and feeler gauge"
       ],
       "answer": 3,
@@ -277,7 +277,7 @@
       "id": "a1-022",
       "q": "What is the purpose of the PCV valve?",
       "choices": [
-        "Cools the oil",
+        "Cools the engine oil as it returns from the cylinder head to the pan",
         "Routes crankcase vapors into the intake",
         "Controls timing",
         "Increases compression"
@@ -317,7 +317,7 @@
       "q": "What is the firing order purpose in a multi-cylinder engine?",
       "choices": [
         "Balances power strokes and reduces vibration",
-        "Increases compression",
+        "Increases compression by overlapping every valve",
         "Cools oil",
         "Raises octane"
       ],

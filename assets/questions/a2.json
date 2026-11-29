@@ -5,7 +5,7 @@
       "q": "An automatic transmission slips in all forward gears but works normally in reverse. Fluid level and condition are good. What is the most likely cause?",
       "choices": [
         "Low line pressure from a worn pump or stuck pressure regulator valve",
-        "A failed reverse clutch",
+        "A failed reverse clutch pack and a worn reverse band servo apply piston, causing slip in drive only",
         "A bad torque converter sprag",
         "A faulty speed sensor"
       ],
@@ -17,7 +17,7 @@
       "id": "a2-002",
       "q": "What is the purpose of the torque converter's stator?",
       "choices": [
-        "Cool the transmission fluid",
+        "Cool the transmission fluid by sending it through the radiator cooler lines and the external cooler circuit",
         "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
         "Lock the turbine to the impeller at cruise",
         "Drive the transmission oil pump directly"
@@ -30,7 +30,7 @@
       "id": "a2-003",
       "q": "Transmission fluid that is dark brown or black and smells burnt indicates:",
       "choices": [
-        "Water contamination",
+        "Water contamination from a leaking cooler, which turns the fluid milky pink",
         "Normal fluid condition",
         "Overheating or slipping clutches, requiring further diagnosis",
         "The wrong fluid type"
@@ -43,7 +43,7 @@
       "id": "a2-004",
       "q": "A vehicle will not move in any range, forward or reverse, and line pressure is zero. What should be checked first?",
       "choices": [
-        "Throttle valve cable adjustment",
+        "Throttle valve cable adjustment and the kickdown cable at the carburetor linkage",
         "Valve body gaskets",
         "Shift solenoid resistance",
         "Torque converter engagement with the pump drive and pump drive mechanism"
@@ -57,7 +57,7 @@
       "q": "What does a stall test measure?",
       "choices": [
         "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open",
-        "Idle speed in park",
+        "Idle speed in park with the engine warm and the transmission in neutral, with the throttle held closed",
         "Converter lockup engagement speed",
         "Line pressure at cruise"
       ],
@@ -69,7 +69,7 @@
       "id": "a2-006",
       "q": "Delayed or harsh engagement when shifting from park into drive, with normal operation otherwise, is most often caused by:",
       "choices": [
-        "A misadjusted parking pawl",
+        "A misadjusted parking pawl that drags on the output shaft ratchet gear teeth",
         "Incorrect line pressure or worn forward clutch seals",
         "A failing torque converter clutch",
         "Low differential fluid"
@@ -83,7 +83,7 @@
       "q": "In an electronically controlled transmission, what is the primary job of shift solenoids?",
       "choices": [
         "Sense vehicle speed",
-        "Regulate engine idle speed",
+        "Regulate engine idle speed through the idle air control motor and the throttle body",
         "Direct hydraulic pressure to apply and release clutches and bands for gear changes",
         "Cool the valve body"
       ],
@@ -96,7 +96,7 @@
       "q": "A transmission shudders only during torque converter clutch (TCC) lockup. The fluid is correct and clean. Which repair is most likely?",
       "choices": [
         "Replace the output speed sensor",
-        "Overhaul the entire transmission",
+        "Overhaul the entire transmission, since shudder always means worn internal clutch packs",
         "Adjust the throttle position sensor",
         "Replace or service the torque converter clutch friction material / converter"
       ],
@@ -109,7 +109,7 @@
       "q": "Before replacing an electronically shifted transmission for no movement, which electrical check is most important?",
       "choices": [
         "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
-        "Check the alternator output ripple",
+        "Check the alternator output ripple with a scope and the battery state of charge before looking at any transmission data",
         "Test the ignition coil resistance",
         "Verify brake light switch operation only"
       ],
@@ -121,7 +121,7 @@
       "id": "a2-010",
       "q": "What is the function of a band in an automatic transmission?",
       "choices": [
-        "Vent the case",
+        "Vent the case to relieve internal pressure when the fluid heats up",
         "Hold a rotating drum stationary when applied by a servo",
         "Control governor pressure",
         "Connect the pump to the converter"
@@ -135,7 +135,7 @@
       "q": "Which planetary gearset condition produces a reduction (low) gear?",
       "choices": [
         "All members rotate together as a unit",
-        "The sun gear is driven at engine speed with no member held",
+        "The sun gear is driven at engine speed with no member held to the case, so the gearset turns as a single unit",
         "One member is held and the gearset multiplies torque through a large speed difference",
         "The ring gear is disconnected from the output"
       ],
@@ -147,7 +147,7 @@
       "id": "a2-012",
       "q": "Foamy, aerated transmission fluid on the dipstick most often results from:",
       "choices": [
-        "A plugged vent only in cold weather",
+        "A plugged vent only in cold weather, when moisture freezes in the breather tube",
         "Normal warm-up",
         "Using a fluid with friction modifiers",
         "Fluid level too high or too low, drawing air into the pump"
@@ -161,7 +161,7 @@
       "q": "A transmission that shifts late and harshly at light throttle, with a disconnected or misadjusted throttle-valve (TV) cable, is showing that the TV cable controls:",
       "choices": [
         "Throttle-pressure-based line pressure and shift timing",
-        "Converter lockup only",
+        "Converter lockup only, and has no effect on the line pressure or shift timing",
         "Reverse engagement",
         "The neutral safety switch"
       ],
@@ -175,7 +175,7 @@
       "choices": [
         "Disable the TCM to protect new clutches",
         "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
-        "Immediately perform repeated wide-open-throttle runs",
+        "Immediately perform repeated wide-open-throttle runs to seat the new friction material quickly and burn in the clutches",
         "Fill with any universal ATF"
       ],
       "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
@@ -186,7 +186,7 @@
       "id": "a2-015",
       "q": "Which component allows the engine to idle while the vehicle is stopped in gear?",
       "choices": [
-        "Valve body",
+        "Valve body and its separator plate",
         "Clutch pack",
         "Torque converter",
         "Governor"
@@ -199,7 +199,7 @@
       "id": "a2-016",
       "q": "What is the purpose of the torque converter clutch?",
       "choices": [
-        "Increases stall",
+        "Increases stall speed so that the vehicle accelerates harder from a stop",
         "Cools fluid",
         "Lubricates",
         "Locks the turbine to the impeller to reduce slip"
@@ -213,7 +213,7 @@
       "q": "Burnt smell and dark ATF indicates:",
       "choices": [
         "Overheated fluid and possible clutch wear",
-        "New fluid",
+        "New fluid that has just been added and has not yet been circulated by the pump",
         "Normal fluid",
         "Low pressure only"
       ],
@@ -225,7 +225,7 @@
       "id": "a2-018",
       "q": "How should ATF level typically be checked?",
       "choices": [
-        "Engine off cold",
+        "With the engine off and cold, in neutral on level ground, using the dipstick without wiping it first",
         "With the engine running, at operating temperature, in Park or per manufacturer",
         "In drive on a lift always",
         "With the cap on"
@@ -238,7 +238,7 @@
       "id": "a2-019",
       "q": "What is the function of the valve body?",
       "choices": [
-        "Cools fluid",
+        "Cools the fluid before it returns to the pan through the cooler and the lines",
         "Stores fluid",
         "Directs hydraulic fluid to apply clutches and bands",
         "Filters air"
@@ -251,7 +251,7 @@
       "id": "a2-020",
       "q": "A transmission slips in all gears. The most likely cause is:",
       "choices": [
-        "Bad O2 sensor",
+        "A bad O2 sensor on the exhaust that affects fuel trim only",
         "Worn tire",
         "Weak battery",
         "Low fluid level or low line pressure"
@@ -265,7 +265,7 @@
       "q": "What does a P0700 DTC mean?",
       "choices": [
         "Transmission control system request",
-        "Misfire",
+        "Misfire detected on one cylinder during acceleration",
         "O2 sensor",
         "EVAP leak"
       ],
@@ -277,7 +277,7 @@
       "id": "a2-022",
       "q": "What does a stall test check?",
       "choices": [
-        "Brake wear",
+        "Brake wear and pad thickness limits and the rotor runout",
         "Torque converter and clutch holding ability",
         "Fuel pressure",
         "Engine timing"
@@ -290,7 +290,7 @@
       "id": "a2-023",
       "q": "What is the purpose of the one-way clutch in a transmission?",
       "choices": [
-        "Increases pressure",
+        "Increases pressure in the clutch circuit during upshifts and downshifts",
         "Rotates both ways",
         "Allows rotation in one direction only",
         "Cools"
@@ -303,7 +303,7 @@
       "id": "a2-024",
       "q": "What does the TCM control?",
       "choices": [
-        "Cooling fan",
+        "Cooling fan speed, radiator flow and the thermostat opening",
         "Fuel injection",
         "Brake pressure",
         "Shift timing and torque converter lockup"
@@ -317,7 +317,7 @@
       "q": "What is the purpose of the transmission cooler?",
       "choices": [
         "Removes heat from ATF",
-        "Heats fluid",
+        "Heats fluid to speed warm-up",
         "Filters fluid",
         "Adds pressure"
       ],
