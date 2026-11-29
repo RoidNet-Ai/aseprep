@@ -181,6 +181,136 @@
    "explanation": "R-134a and R-1234yf use different oils (PAG types) and pressures. Mixing refrigerants or oils sludges the system, and cross-contaminated refrigerant is expensive to dispose of. Always identify the refrigerant first.",
    "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
    "answer": 3
+  },
+  {
+   "id": "a7-015",
+   "q": "What is the purpose of the A/C compressor?",
+   "choices": [
+    "Pressurizes and circulates refrigerant",
+    "Cools air directly",
+    "Filters",
+    "Stores"
+   ],
+   "answer": 0,
+   "explanation": "It raises pressure and temperature.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-016",
+   "q": "Where does refrigerant absorb heat in the system?",
+   "choices": [
+    "Condenser",
+    "Compressor",
+    "Evaporator",
+    "Receiver"
+   ],
+   "answer": 2,
+   "explanation": "The evaporator is inside the cabin.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-017",
+   "q": "Where does refrigerant release heat?",
+   "choices": [
+    "Evaporator",
+    "Heater core",
+    "Condenser",
+    "Blower"
+   ],
+   "answer": 2,
+   "explanation": "It sits at the front of the car.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-018",
+   "q": "What is the purpose of the receiver-drier or accumulator?",
+   "choices": [
+    "Removes moisture and stores refrigerant",
+    "Heats",
+    "Compresses",
+    "Mixes air"
+   ],
+   "answer": 0,
+   "explanation": "Desiccant absorbs water.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-019",
+   "q": "What is the typical refrigerant in 1994-2015 vehicles?",
+   "choices": [
+    "R-12",
+    "R-22",
+    "R-410A",
+    "R-134a"
+   ],
+   "answer": 3,
+   "explanation": "Newer vehicles use R-1234yf.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-020",
+   "q": "What should a technician do before opening an A/C system?",
+   "choices": [
+    "Vent it",
+    "Recover the refrigerant using proper equipment",
+    "Open the line",
+    "Heat it"
+   ],
+   "answer": 1,
+   "explanation": "Venting refrigerant is illegal under the Clean Air Act.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-021",
+   "q": "What does a low-side pressure that is high and a high-side pressure that is low suggest?",
+   "choices": [
+    "Low charge",
+    "A weak compressor",
+    "Clogged orifice",
+    "Blocked condenser"
+   ],
+   "answer": 1,
+   "explanation": "The compressor is not building pressure.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-022",
+   "q": "Why is a vacuum applied before recharging?",
+   "choices": [
+    "To heat",
+    "To add oil",
+    "To test fan",
+    "To remove air and moisture"
+   ],
+   "answer": 3,
+   "explanation": "Moisture can freeze or form acid.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-023",
+   "q": "What does the heater core use to warm the cabin?",
+   "choices": [
+    "Engine coolant",
+    "Refrigerant",
+    "Exhaust",
+    "Air"
+   ],
+   "answer": 0,
+   "explanation": "A blocked core gives no heat.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
+  },
+  {
+   "id": "a7-024",
+   "q": "What is the effect of a clogged cabin filter?",
+   "choices": [
+    "More cooling",
+    "Noise only",
+    "Reduced airflow",
+    "Leak"
+   ],
+   "answer": 2,
+   "explanation": "Replace per schedule.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance"
   }
  ]
 }

@@ -181,6 +181,136 @@
    "explanation": "If the clutch drags, the input shaft keeps spinning, so every synchronized shift fights it. With the engine off there is no drag and shifts are easy. Check release system adjustment and hydraulics.",
    "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
    "answer": 0
+  },
+  {
+   "id": "a3-015",
+   "q": "What is the purpose of the clutch?",
+   "choices": [
+    "Connects and disconnects engine power to the transmission",
+    "Increases torque",
+    "Cools engine",
+    "Stores fluid"
+   ],
+   "answer": 0,
+   "explanation": "The clutch disc is clamped by the pressure plate against the flywheel.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-016",
+   "q": "A clutch that slips under load most likely has:",
+   "choices": [
+    "A bad release bearing noise only",
+    "Low tire pressure",
+    "A worn disc or weak pressure plate",
+    "A bad axle"
+   ],
+   "answer": 2,
+   "explanation": "Slipping means insufficient clamping force.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-017",
+   "q": "What is the function of the differential?",
+   "choices": [
+    "Adds gears",
+    "Brakes",
+    "Allows drive wheels to rotate at different speeds in turns",
+    "Cools"
+   ],
+   "answer": 2,
+   "explanation": "The outer wheel travels farther.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-018",
+   "q": "A clicking noise in turns from a front-wheel-drive car usually indicates:",
+   "choices": [
+    "A worn outer CV joint",
+    "Bad strut",
+    "Bad tire",
+    "Worn brakes"
+   ],
+   "answer": 0,
+   "explanation": "Outer CV joints click when worn.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-019",
+   "q": "What does a limited-slip differential do?",
+   "choices": [
+    "Locks the brakes",
+    "Increases rpm",
+    "Disconnects wheels",
+    "Sends torque to the wheel with traction"
+   ],
+   "answer": 3,
+   "explanation": "It limits wheel spin.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-020",
+   "q": "What fluid is typically used in a manual transmission?",
+   "choices": [
+    "Brake fluid",
+    "Gear oil or manual transmission fluid per specification",
+    "Coolant",
+    "Power steering fluid only"
+   ],
+   "answer": 1,
+   "explanation": "Follow the manufacturer's specification.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-021",
+   "q": "Which tool is used to measure ring gear backlash?",
+   "choices": [
+    "Feeler gauge",
+    "Dial indicator",
+    "Torque wrench",
+    "Micrometer"
+   ],
+   "answer": 1,
+   "explanation": "Backlash is measured at several points.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-022",
+   "q": "Hard shifting into gear when cold may indicate:",
+   "choices": [
+    "Bad spark plug",
+    "Bad coolant",
+    "Worn tire",
+    "Wrong or low fluid or a worn synchronizer"
+   ],
+   "answer": 3,
+   "explanation": "Check fluid and clutch release.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-023",
+   "q": "What is the purpose of a synchronizer?",
+   "choices": [
+    "Matches gear speeds for smooth shifts",
+    "Increases torque",
+    "Cools",
+    "Locks"
+   ],
+   "answer": 0,
+   "explanation": "Blocker rings equalize speed.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+  },
+  {
+   "id": "a3-024",
+   "q": "What does a transfer case do?",
+   "choices": [
+    "Cools",
+    "Brakes",
+    "Splits power between front and rear axles",
+    "Stores"
+   ],
+   "answer": 2,
+   "explanation": "Used in 4WD vehicles.",
+   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
   }
  ]
 }

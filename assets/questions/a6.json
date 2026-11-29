@@ -181,6 +181,136 @@
    "explanation": "Fuse isolation found the circuit; now find the cause within it, commonly a lamp switch stuck on. Classic examples are trunk or glovebox lamps that stay lit with the lid closed.",
    "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
    "answer": 3
+  },
+  {
+   "id": "a6-015",
+   "q": "Ohm's law states that:",
+   "choices": [
+    "Voltage equals current times resistance",
+    "Current equals voltage times resistance",
+    "Resistance equals voltage times current",
+    "Power equals resistance"
+   ],
+   "answer": 0,
+   "explanation": "V = I x R.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-016",
+   "q": "What is the unit of electrical resistance?",
+   "choices": [
+    "Amp",
+    "Volt",
+    "Ohm",
+    "Watt"
+   ],
+   "answer": 2,
+   "explanation": "Measured with an ohmmeter on a de-energized circuit.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-017",
+   "q": "How is a voltmeter connected to a circuit?",
+   "choices": [
+    "In series",
+    "Not at all",
+    "In parallel",
+    "Across the battery only"
+   ],
+   "answer": 2,
+   "explanation": "Parallel connection measures voltage drop.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-018",
+   "q": "How is an ammeter connected?",
+   "choices": [
+    "In series",
+    "In parallel",
+    "Across the load",
+    "Not needed"
+   ],
+   "answer": 0,
+   "explanation": "All current must pass through it.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-019",
+   "q": "What is a normal battery voltage with the engine off?",
+   "choices": [
+    "9",
+    "14.4",
+    "15",
+    "About 12.6 volts"
+   ],
+   "answer": 3,
+   "explanation": "Charging voltage is about 13.5 to 14.8 volts.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-020",
+   "q": "What indicates an open circuit?",
+   "choices": [
+    "Zero resistance",
+    "Infinite resistance or no current",
+    "High current",
+    "Low voltage drop"
+   ],
+   "answer": 1,
+   "explanation": "The path is broken.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-021",
+   "q": "What does a short to ground typically cause?",
+   "choices": [
+    "No current",
+    "A blown fuse",
+    "Higher resistance",
+    "Low amperage"
+   ],
+   "answer": 1,
+   "explanation": "Current surges through the low-resistance path.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-022",
+   "q": "What is a voltage drop test used to find?",
+   "choices": [
+    "Battery capacity",
+    "Vacuum",
+    "Compression",
+    "Unwanted resistance in a circuit"
+   ],
+   "answer": 3,
+   "explanation": "Measure across connections while operating.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-023",
+   "q": "Which wire gauge is thicker?",
+   "choices": [
+    "Lower gauge number",
+    "Higher number",
+    "Same",
+    "Depends on color"
+   ],
+   "answer": 0,
+   "explanation": "A 10 gauge wire is thicker than 16 gauge.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+  },
+  {
+   "id": "a6-024",
+   "q": "What does a relay do?",
+   "choices": [
+    "Stores power",
+    "Generates",
+    "Uses a small current to control a larger current",
+    "Reduces voltage"
+   ],
+   "answer": 2,
+   "explanation": "It is an electrically operated switch.",
+   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
   }
  ]
 }

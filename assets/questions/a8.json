@@ -181,6 +181,136 @@
    "explanation": "A reading of -40 is the default when the sensor circuit is open. The PCM thinks the engine is frozen, stays in open loop and over-fuels. Check the sensor resistance and the connector and wiring.",
    "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
    "answer": 2
+  },
+  {
+   "id": "a8-015",
+   "q": "What does a lean air-fuel mixture produce?",
+   "choices": [
+    "Higher oxygen content in the exhaust",
+    "Lower O2",
+    "Black smoke",
+    "More CO"
+   ],
+   "answer": 0,
+   "explanation": "Excess air leaves oxygen.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-016",
+   "q": "A long-term fuel trim of +25 percent suggests:",
+   "choices": [
+    "Rich",
+    "Normal",
+    "The ECM is adding fuel to compensate for a lean condition",
+    "Misfire only"
+   ],
+   "answer": 2,
+   "explanation": "Look for vacuum leaks or low fuel pressure.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-017",
+   "q": "What does an O2 sensor measure?",
+   "choices": [
+    "Fuel pressure",
+    "Temperature only",
+    "Oxygen content in exhaust",
+    "Air flow"
+   ],
+   "answer": 2,
+   "explanation": "It provides feedback for closed-loop control.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-018",
+   "q": "Which sensor measures airflow into the engine?",
+   "choices": [
+    "MAF sensor",
+    "O2",
+    "ECT",
+    "IAT"
+   ],
+   "answer": 0,
+   "explanation": "Mass air flow.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-019",
+   "q": "What is a typical symptom of a clogged catalytic converter?",
+   "choices": [
+    "Better mileage",
+    "Cold start issue",
+    "No effect",
+    "Loss of power at high rpm"
+   ],
+   "answer": 3,
+   "explanation": "Exhaust backpressure restricts flow.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-020",
+   "q": "What does a P0300 code mean?",
+   "choices": [
+    "O2 heater",
+    "Random or multiple cylinder misfire",
+    "EVAP leak",
+    "Cat efficiency"
+   ],
+   "answer": 1,
+   "explanation": "Check ignition and fuel.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-021",
+   "q": "What is the purpose of the EGR valve?",
+   "choices": [
+    "Increases power",
+    "Reduces NOx by recirculating exhaust",
+    "Cools oil",
+    "Pressurizes"
+   ],
+   "answer": 1,
+   "explanation": "Lower combustion temperature.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-022",
+   "q": "What is stoichiometric air-fuel ratio for gasoline?",
+   "choices": [
+    "10 to 1",
+    "20 to 1",
+    "12 to 1",
+    "14.7 to 1"
+   ],
+   "answer": 3,
+   "explanation": "Ideal ratio for catalytic converter efficiency.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-023",
+   "q": "What does a vacuum gauge reading steadily low at idle indicate?",
+   "choices": [
+    "A vacuum leak or late timing",
+    "Normal",
+    "Good valves",
+    "Rich mixture"
+   ],
+   "answer": 0,
+   "explanation": "Normal is about 17 to 21 inHg at sea level.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-024",
+   "q": "Which tool checks fuel pressure?",
+   "choices": [
+    "Vacuum pump",
+    "Multimeter",
+    "Fuel pressure gauge",
+    "Scope only"
+   ],
+   "answer": 2,
+   "explanation": "Compare to specification at the fuel rail.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
   }
  ]
 }

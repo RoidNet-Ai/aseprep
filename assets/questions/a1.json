@@ -181,6 +181,136 @@
    "explanation": "The ring must be square in the bore (pushed down with an inverted piston) at its actual operating position before measuring end gap with a feeler gauge; too little gap risks the ends butting when hot.",
    "source": "Halderman, Automotive Technology, 6th ed.",
    "answer": 3
+  },
+  {
+   "id": "a1-015",
+   "q": "Which engine stroke has both valves closed and the piston moving up with the air-fuel mixture?",
+   "choices": [
+    "Compression stroke",
+    "Intake stroke",
+    "Power stroke",
+    "Exhaust stroke"
+   ],
+   "answer": 0,
+   "explanation": "During compression the piston rises with both valves closed, raising pressure and temperature.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-016",
+   "q": "A compression test shows one cylinder 40 percent lower than the others. Adding a teaspoon of oil raises it little. The most likely cause is:",
+   "choices": [
+    "Worn piston rings",
+    "Bad spark plug",
+    "A leaking valve or head gasket",
+    "Clogged injector"
+   ],
+   "answer": 2,
+   "explanation": "Oil seals worn rings temporarily. If pressure does not rise, the leak is at the valves or head gasket.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-017",
+   "q": "Two adjacent cylinders show low compression with coolant in the oil. The most likely cause is:",
+   "choices": [
+    "Bad rings",
+    "Worn cam lobe",
+    "A blown head gasket between cylinders",
+    "Weak valve spring"
+   ],
+   "answer": 2,
+   "explanation": "A head gasket leak between cylinders or to the coolant passage explains this pattern.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-018",
+   "q": "Which tool is used to measure cylinder bore wear?",
+   "choices": [
+    "Dial bore gauge",
+    "Feeler gauge",
+    "Plastigage",
+    "Straightedge"
+   ],
+   "answer": 0,
+   "explanation": "A dial bore gauge measures taper and out-of-round.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-019",
+   "q": "What is Plastigage used to measure?",
+   "choices": [
+    "Valve lash",
+    "Cylinder taper",
+    "Cam lift",
+    "Bearing oil clearance"
+   ],
+   "answer": 3,
+   "explanation": "Crushed Plastigage width shows bearing clearance.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-020",
+   "q": "How is cylinder head flatness checked?",
+   "choices": [
+    "Dial indicator on the crankshaft",
+    "With a straightedge and feeler gauge",
+    "Compression gauge",
+    "Bore gauge"
+   ],
+   "answer": 1,
+   "explanation": "Check across and diagonally against the specification.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-021",
+   "q": "What does a hissing sound at the oil filler during a leakdown test indicate?",
+   "choices": [
+    "Exhaust valve leak",
+    "Piston ring leakage",
+    "Intake valve leak",
+    "Head gasket to coolant"
+   ],
+   "answer": 1,
+   "explanation": "Air at the crankcase points to rings. Air at the exhaust or intake points to valves.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-022",
+   "q": "What is the purpose of the PCV valve?",
+   "choices": [
+    "Cools the oil",
+    "Increases compression",
+    "Controls timing",
+    "Routes crankcase vapors into the intake"
+   ],
+   "answer": 3,
+   "explanation": "It reduces emissions and pressure buildup in the crankcase.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-023",
+   "q": "Which engine part converts reciprocating motion to rotary motion?",
+   "choices": [
+    "Crankshaft",
+    "Camshaft",
+    "Rocker arm",
+    "Lifter"
+   ],
+   "answer": 0,
+   "explanation": "Connecting rods transfer piston force to the crankshaft.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-024",
+   "q": "Blue smoke from the exhaust usually indicates:",
+   "choices": [
+    "Burning coolant",
+    "Rich fuel mixture",
+    "Burning oil",
+    "Lean mixture"
+   ],
+   "answer": 2,
+   "explanation": "White smoke suggests coolant, and black smoke a rich mixture.",
+   "source": "Halderman, Automotive Technology, 6th ed."
   }
  ]
 }

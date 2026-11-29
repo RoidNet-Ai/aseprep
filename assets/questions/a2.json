@@ -181,6 +181,123 @@
    "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
    "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
    "answer": 2
+  },
+  {
+   "id": "a2-015",
+   "q": "Which component allows the engine to idle while the vehicle is stopped in gear?",
+   "choices": [
+    "Torque converter",
+    "Clutch pack",
+    "Valve body",
+    "Governor"
+   ],
+   "answer": 0,
+   "explanation": "The fluid coupling slips at idle.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-016",
+   "q": "What is the purpose of the torque converter clutch?",
+   "choices": [
+    "Increases stall",
+    "Cools fluid",
+    "Locks the turbine to the impeller to reduce slip",
+    "Lubricates"
+   ],
+   "answer": 2,
+   "explanation": "Lockup improves fuel economy at cruise.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-017",
+   "q": "Burnt smell and dark ATF indicates:",
+   "choices": [
+    "Normal fluid",
+    "New fluid",
+    "Overheated fluid and possible clutch wear",
+    "Low pressure only"
+   ],
+   "answer": 2,
+   "explanation": "Inspect the fluid for color, odor and debris.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-018",
+   "q": "How should ATF level typically be checked?",
+   "choices": [
+    "With the engine running, at operating temperature, in Park or per manufacturer",
+    "Engine off cold",
+    "In drive on a lift always",
+    "With the cap on"
+   ],
+   "answer": 0,
+   "explanation": "Always follow the manufacturer procedure.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-019",
+   "q": "What is the function of the valve body?",
+   "choices": [
+    "Cools fluid",
+    "Stores fluid",
+    "Filters air",
+    "Directs hydraulic fluid to apply clutches and bands"
+   ],
+   "answer": 3,
+   "explanation": "Solenoids and valves route pressure for shifts.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-020",
+   "q": "A transmission slips in all gears. The most likely cause is:",
+   "choices": [
+    "Bad O2 sensor",
+    "Low fluid level or low line pressure",
+    "Weak battery",
+    "Worn tire"
+   ],
+   "answer": 1,
+   "explanation": "Check fluid first.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-021",
+   "q": "What does a P0700 DTC mean?",
+   "choices": [
+    "Misfire",
+    "Transmission control system request",
+    "O2 sensor",
+    "EVAP leak"
+   ],
+   "answer": 1,
+   "explanation": "It signals the TCM set a fault and requests the MIL.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-022",
+   "q": "What does a stall test check?",
+   "choices": [
+    "Brake wear",
+    "Engine timing",
+    "Fuel pressure",
+    "Torque converter and clutch holding ability"
+   ],
+   "answer": 3,
+   "explanation": "It should be done briefly to avoid overheating.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+  },
+  {
+   "id": "a2-023",
+   "q": "What is the purpose of the one-way clutch in a transmission?",
+   "choices": [
+    "Allows rotation in one direction only",
+    "Rotates both ways",
+    "Increases pressure",
+    "Cools"
+   ],
+   "answer": 0,
+   "explanation": "Also called sprag.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
   }
  ]
 }

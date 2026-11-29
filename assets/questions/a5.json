@@ -181,6 +181,123 @@
    "explanation": "A kinked or internally collapsed hose acts like a restriction, reducing pressure on that side. The opposite side brakes harder and the car pulls toward the working side.",
    "source": "Halderman, Automotive Brake Systems, 7th ed.",
    "answer": 2
+  },
+  {
+   "id": "a5-015",
+   "q": "What causes a spongy brake pedal?",
+   "choices": [
+    "Air in the hydraulic system",
+    "Worn tires",
+    "Bad alternator",
+    "Low coolant"
+   ],
+   "answer": 0,
+   "explanation": "Air compresses, so bleed the brakes.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-016",
+   "q": "What is the correct brake bleeding order for most vehicles?",
+   "choices": [
+    "Closest first",
+    "Random",
+    "Farthest wheel from the master cylinder first, per manufacturer",
+    "Front first always"
+   ],
+   "answer": 2,
+   "explanation": "Follow service information.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-017",
+   "q": "What fluid type is typical for most vehicles?",
+   "choices": [
+    "Engine oil",
+    "ATF",
+    "DOT 3 or DOT 4 as specified",
+    "Water"
+   ],
+   "answer": 2,
+   "explanation": "Brake fluid is hygroscopic.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-018",
+   "q": "What does a pulsating brake pedal usually indicate?",
+   "choices": [
+    "Warped or uneven rotor thickness or runout",
+    "Air in lines",
+    "Bad master",
+    "Low fluid"
+   ],
+   "answer": 0,
+   "explanation": "Check lateral runout and thickness variation.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-019",
+   "q": "What does the proportioning valve do?",
+   "choices": [
+    "Increases",
+    "Releases",
+    "Stores",
+    "Balances front and rear brake pressure"
+   ],
+   "answer": 3,
+   "explanation": "It limits rear pressure during hard braking.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-020",
+   "q": "What does ABS do?",
+   "choices": [
+    "Increases stopping force",
+    "Prevents wheel lockup",
+    "Reduces fuel",
+    "Steers"
+   ],
+   "answer": 1,
+   "explanation": "It rapidly modulates pressure.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-021",
+   "q": "Which sensor input does ABS rely on?",
+   "choices": [
+    "O2 sensor",
+    "Wheel speed sensors",
+    "MAP",
+    "TPS"
+   ],
+   "answer": 1,
+   "explanation": "Compares wheel speeds.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-022",
+   "q": "Brake fluid level drops steadily but no external leak. Likely cause:",
+   "choices": [
+    "Normal wear",
+    "Worn pads",
+    "Bad bulb",
+    "Internal master cylinder leak or leaking into booster"
+   ],
+   "answer": 3,
+   "explanation": "Pad wear lowers level slightly but check.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
+  },
+  {
+   "id": "a5-023",
+   "q": "What is the purpose of a brake booster?",
+   "choices": [
+    "Increases pedal force using vacuum or hydraulic assist",
+    "Cools",
+    "Steers",
+    "Lubricates"
+   ],
+   "answer": 0,
+   "explanation": "Loss of assist makes the pedal hard.",
+   "source": "Halderman, Automotive Brake Systems, 7th ed."
   }
  ]
 }
