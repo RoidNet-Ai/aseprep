@@ -1,0 +1,186 @@
+{
+ "questions": [
+  {
+   "id": "a2-001",
+   "q": "An automatic transmission slips in all forward gears but works normally in reverse. Fluid level and condition are good. What is the most likely cause?",
+   "choices": [
+    "Low line pressure from a worn pump or stuck pressure regulator valve",
+    "A failed reverse clutch",
+    "A bad torque converter sprag",
+    "A faulty speed sensor"
+   ],
+   "explanation": "Slipping in all forward ranges with good fluid points to insufficient line pressure applying the forward clutches. A pressure test confirms whether pump output or the regulator valve is at fault.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-002",
+   "q": "What is the purpose of the torque converter's stator?",
+   "choices": [
+    "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
+    "Lock the turbine to the impeller at cruise",
+    "Cool the transmission fluid",
+    "Drive the transmission oil pump directly"
+   ],
+   "explanation": "The stator, mounted on a one-way clutch, redirects fluid leaving the turbine so it strikes the impeller blades in the helpful direction, multiplying torque at low speed.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-003",
+   "q": "Transmission fluid that is dark brown or black and smells burnt indicates:",
+   "choices": [
+    "Overheating or slipping clutches, requiring further diagnosis",
+    "Normal fluid condition",
+    "Water contamination",
+    "The wrong fluid type"
+   ],
+   "explanation": "Burnt-smelling dark fluid signals excessive heat, usually from slipping clutch packs or a restricted cooler flow. Simply changing the fluid without finding the cause invites a repeat failure.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-004",
+   "q": "A vehicle will not move in any range, forward or reverse, and line pressure is zero. What should be checked first?",
+   "choices": [
+    "Torque converter engagement with the pump drive and pump drive mechanism",
+    "Valve body gaskets",
+    "Shift solenoid resistance",
+    "Throttle valve cable adjustment"
+   ],
+   "explanation": "Zero line pressure with no movement in any range means the pump is not producing pressure: first verify the converter hub is driving the pump and the pump itself has not failed.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-005",
+   "q": "What does a stall test measure?",
+   "choices": [
+    "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open",
+    "Idle speed in park",
+    "Converter lockup engagement speed",
+    "Line pressure at cruise"
+   ],
+   "explanation": "A stall test checks the converter, engine power and holding ability of the clutches. Stall speed far below specification suggests a slipping converter one-way clutch or low engine power; far above suggests slipping transmission clutches.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-006",
+   "q": "Delayed or harsh engagement when shifting from park into drive, with normal operation otherwise, is most often caused by:",
+   "choices": [
+    "Incorrect line pressure or worn forward clutch seals",
+    "A misadjusted parking pawl",
+    "A failing torque converter clutch",
+    "Low differential fluid"
+   ],
+   "explanation": "Engagement quality is controlled by line pressure and the sealing of the applying clutch. Harsh engagement can come from excessive pressure; delayed, soft engagement from low pressure or leaking seals.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-007",
+   "q": "In an electronically controlled transmission, what is the primary job of shift solenoids?",
+   "choices": [
+    "Direct hydraulic pressure to apply and release clutches and bands for gear changes",
+    "Regulate engine idle speed",
+    "Sense vehicle speed",
+    "Cool the valve body"
+   ],
+   "explanation": "The TCM energizes shift solenoids in specific combinations; each solenoid routes oil to stroke shift valves, applying the clutches or bands for the commanded gear.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-008",
+   "q": "A transmission shudders only during torque converter clutch (TCC) lockup. The fluid is correct and clean. Which repair is most likely?",
+   "choices": [
+    "Replace or service the torque converter clutch friction material / converter",
+    "Overhaul the entire transmission",
+    "Replace the output speed sensor",
+    "Adjust the throttle position sensor"
+   ],
+   "explanation": "Shudder isolated to lockup is a classic TCC problem: glazed or worn converter clutch friction material, or degraded fluid friction characteristics, causes the clutch to grab and release.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-009",
+   "q": "Before replacing an electronically shifted transmission for no movement, which electrical check is most important?",
+   "choices": [
+    "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
+    "Check the alternator output ripple",
+    "Test the ignition coil resistance",
+    "Verify brake light switch operation only"
+   ],
+   "explanation": "A dead TCM or a stored code putting the transmission in fail-safe (limp) mode can mimic total mechanical failure. Always scan for codes and verify power and grounds first.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-010",
+   "q": "What is the function of a band in an automatic transmission?",
+   "choices": [
+    "Hold a rotating drum stationary when applied by a servo",
+    "Connect the pump to the converter",
+    "Control governor pressure",
+    "Vent the case"
+   ],
+   "explanation": "A band is a friction-lined strap tightened around a drum by a servo to hold a planetary member stationary. Band adjustment or servo sealing affects the shifts that use it.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-011",
+   "q": "Which planetary gearset condition produces a reduction (low) gear?",
+   "choices": [
+    "One member is held and the gearset multiplies torque through a large speed difference",
+    "All members rotate together as a unit",
+    "The sun gear is driven at engine speed with no member held",
+    "The ring gear is disconnected from the output"
+   ],
+   "explanation": "Holding one member while driving another forces the third member to rotate more slowly with multiplied torque, giving reduction. When two members are locked together the set rotates 1:1 (direct drive).",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-012",
+   "q": "Foamy, aerated transmission fluid on the dipstick most often results from:",
+   "choices": [
+    "Fluid level too high or too low, drawing air into the pump",
+    "Normal warm-up",
+    "Using a fluid with friction modifiers",
+    "A plugged vent only in cold weather"
+   ],
+   "explanation": "Overfilling lets rotating parts whip air into the fluid; low fluid lets the pickup suck air. Aerated fluid cannot hold line pressure and causes slipping and erratic shifting.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-013",
+   "q": "A transmission that shifts late and harshly at light throttle, with a disconnected or misadjusted throttle-valve (TV) cable, is showing that the TV cable controls:",
+   "choices": [
+    "Throttle-pressure-based line pressure and shift timing",
+    "Converter lockup only",
+    "Reverse engagement",
+    "The neutral safety switch"
+   ],
+   "explanation": "On hydraulically controlled units, TV cable position raises or lowers throttle pressure with engine load. A slack cable causes early, soft shifts; a tight cable causes late, harsh shifts and can burn clutches.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a2-014",
+   "q": "After a transmission overhaul, what is the correct procedure before road testing?",
+   "choices": [
+    "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
+    "Immediately perform repeated wide-open-throttle runs",
+    "Disable the TCM to protect new clutches",
+    "Fill with any universal ATF"
+   ],
+   "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
+   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+   "answer": 0
+  }
+ ]
+}

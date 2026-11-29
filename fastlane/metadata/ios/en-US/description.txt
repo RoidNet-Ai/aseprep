@@ -1,0 +1,16 @@
+ASE Prep helps you pass the ASE A-series certification tests with original practice questions written by RoidNet from public, verifiable sources: widely used automotive service textbooks and industry references.
+
+What you get:
+• 112 original practice questions across all eight A-series areas: A1 Engine Repair; A2 Automatic Transmission/Transaxle; A3 Manual Drive Train and Axles; A4 Suspension and Steering; A5 Brakes; A6 Electrical/Electronic Systems; A7 Heating and Air Conditioning; A8 Engine Performance
+• Diagnostic, scenario-style questions like the real ASE test: symptom first, then the best next step
+• A timed mock exam at a realistic pace
+• Rationales and a cited source on every question so you can verify each answer yourself
+• Missed-questions review: anything you get wrong comes back until you answer it right twice in a row
+• Readiness stats and a daily study streak with optional reminders
+• Interface in English, Arabic and Spanish; questions in English like the real test
+
+These are NOT official ASE questions. No one outside ASE knows the exact questions on your test, and any app claiming otherwise is not being honest with you. Specifications and repair procedures vary by vehicle make, model and year and change over time: always confirm details with the vehicle manufacturer service information and follow all safety warnings before performing any repair.
+
+ASE Prep is an independent study app. It is not affiliated with or endorsed by the National Institute for Automotive Service Excellence (ASE).
+
+Free tier with ads; Pro (weekly, monthly, yearly or lifetime) removes ads and unlocks unlimited mock exams.

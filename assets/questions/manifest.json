@@ -1,0 +1,70 @@
+{
+ "categories": [
+  {
+   "id": "a1",
+   "title": "A1 Engine Repair",
+   "icon": "build",
+   "subtitle": "Bottom end, top end, lubrication and cooling diagnosis",
+   "endorsement": false
+  },
+  {
+   "id": "a2",
+   "title": "A2 Automatic Transmission",
+   "icon": "settings",
+   "subtitle": "Hydraulics, planetary gears, electronics and pressure tests",
+   "endorsement": false
+  },
+  {
+   "id": "a3",
+   "title": "A3 Manual Drivetrain & Axles",
+   "icon": "directions_car",
+   "subtitle": "Clutch, transmission, driveshaft, differential and axles",
+   "endorsement": false
+  },
+  {
+   "id": "a4",
+   "title": "A4 Suspension & Steering",
+   "icon": "tire_repair",
+   "subtitle": "Alignment angles, steering linkage and suspension wear",
+   "endorsement": false
+  },
+  {
+   "id": "a5",
+   "title": "A5 Brakes",
+   "icon": "handyman",
+   "subtitle": "Hydraulics, disc and drum service, ABS diagnosis",
+   "endorsement": false
+  },
+  {
+   "id": "a6",
+   "title": "A6 Electrical & Electronic Systems",
+   "icon": "electric_bolt",
+   "subtitle": "Batteries, starting, charging, wiring and accessories",
+   "endorsement": false
+  },
+  {
+   "id": "a7",
+   "title": "A7 Heating & A/C",
+   "icon": "ac_unit",
+   "subtitle": "Refrigeration cycle, gauges, recovery and heater systems",
+   "endorsement": false
+  },
+  {
+   "id": "a8",
+   "title": "A8 Engine Performance",
+   "icon": "speed",
+   "subtitle": "Fuel, ignition, emissions and scan-tool diagnosis",
+   "endorsement": false
+  }
+ ],
+ "files": {
+  "a1": "a1.json",
+  "a2": "a2.json",
+  "a3": "a3.json",
+  "a4": "a4.json",
+  "a5": "a5.json",
+  "a6": "a6.json",
+  "a7": "a7.json",
+  "a8": "a8.json"
+ }
+}

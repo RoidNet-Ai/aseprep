@@ -1,0 +1,186 @@
+{
+ "questions": [
+  {
+   "id": "a7-001",
+   "q": "An A/C system blows warm air and the compressor clutch never engages. Static (engine off) pressures on both gauges are very low. The most likely cause is:",
+   "choices": [
+    "A low refrigerant charge from a leak, which the low-pressure switch detects to protect the compressor",
+    "A failed compressor clutch coil only",
+    "A stuck thermostat",
+    "A bad blower resistor"
+   ],
+   "explanation": "Low static pressure on both sides means the system is undercharged. The low-pressure (cycling) switch keeps the clutch off to prevent compressor damage. Find and fix the leak, then evacuate and recharge.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-002",
+   "q": "On a properly charged R-134a system at moderate ambient temperature, which gauge pattern is normal while the compressor runs?",
+   "choices": [
+    "Low side roughly 25-40 psi, high side roughly 200-250 psi",
+    "Both sides near zero",
+    "Low side 150 psi, high side 60 psi",
+    "Both sides exactly equal"
+   ],
+   "explanation": "A running compressor holds suction in the tens of psi and discharge in the low hundreds, varying with temperature and humidity. Equal pressures mean the compressor is not pumping; reversed or extreme readings indicate restrictions or overcharge.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-003",
+   "q": "What does the receiver-drier or accumulator do in an A/C system?",
+   "choices": [
+    "Stores refrigerant, removes moisture with a desiccant and filters debris",
+    "Meters refrigerant into the evaporator",
+    "Compresses the refrigerant vapor",
+    "Circulates engine coolant"
+   ],
+   "explanation": "The desiccant bag absorbs moisture that would otherwise freeze at the metering device or form acids. It must be replaced whenever the system is opened for service, because it saturates with air moisture.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-004",
+   "q": "High-side pressure is excessively high and the low side is higher than normal, with poor cooling. The most likely cause is:",
+   "choices": [
+    "An overcharged system or poor condenser airflow (bad fan or debris)",
+    "A stuck-open expansion valve",
+    "A worn compressor clutch",
+    "A low refrigerant charge"
+   ],
+   "explanation": "Both gauges high with weak cooling points to excess refrigerant, air in the system or inadequate condenser cooling. Recover the charge, check for air, verify the condenser fans and recharge by weight.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-005",
+   "q": "Why must refrigerant never be vented to the atmosphere during service?",
+   "choices": [
+    "Federal law requires recovery and recycling of refrigerants (Clean Air Act Section 609 for MVAC)",
+    "It lowers shop air pressure",
+    "It can be reused without processing",
+    "It is only a guideline, not a law"
+   ],
+   "explanation": "Section 609 of the Clean Air Act requires certified recovery/recycling equipment and technician certification for motor vehicle A/C service. Venting refrigerant is illegal and carries penalties.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-006",
+   "q": "A musty odor from the vents at A/C startup most commonly comes from:",
+   "choices": [
+    "Microbial growth on the evaporator core and case",
+    "A refrigerant leak",
+    "A slipping serpentine belt",
+    "A clogged cabin air filter only"
+   ],
+   "explanation": "Condensation on the evaporator breeds mold and bacteria, causing the classic dirty-sock smell at startup. Treatment includes evaporator cleaning products and, on many cars, replacing the cabin filter.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-007",
+   "q": "No heat inside the car, engine at normal temperature, both heater hoses hot. The most likely cause is:",
+   "choices": [
+    "A failed blend door actuator or stuck blend door, not the heater core",
+    "A clogged heater core",
+    "A stuck-open thermostat",
+    "Low coolant"
+   ],
+   "explanation": "Both hoses hot means coolant flows through the core, so the heat is available; the air is not being routed across it. The blend door or its actuator is the fault.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-008",
+   "q": "No heat inside the car and BOTH heater hoses are cool or only warm with the engine fully warm. The most likely cause is:",
+   "choices": [
+    "A clogged heater core or a coolant flow restriction (or low coolant)",
+    "A stuck blend door",
+    "A bad blower motor",
+    "A failed A/C compressor"
+   ],
+   "explanation": "Cool hoses mean little hot coolant reaches the core: low coolant, an air pocket, a clogged core or a failed flow valve. A stuck blend door leaves the hoses hot.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-009",
+   "q": "What is the purpose of the expansion valve (or orifice tube)?",
+   "choices": [
+    "Meter refrigerant into the evaporator and create the pressure drop that lets it boil and absorb heat",
+    "Store refrigerant",
+    "Drive the compressor",
+    "Control blower speed"
+   ],
+   "explanation": "The metering device drops refrigerant pressure sharply, so the liquid flashes cold and absorbs heat in the evaporator. A stuck or plugged metering device shows up as abnormal pressures on both gauges.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-010",
+   "q": "A/C works while driving but goes warm at idle, and pressures show the high side climbing at idle. The most likely cause is:",
+   "choices": [
+    "A failed condenser fan or fan clutch reducing airflow at low speed",
+    "A low refrigerant charge",
+    "A worn compressor",
+    "A clogged orifice tube"
+   ],
+   "explanation": "At road speed, ram air cools the condenser; at idle the fan must do it. If the fan is dead, head pressure climbs at idle and vent temperatures rise. Check fan operation before touching the charge.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-011",
+   "q": "After replacing an A/C compressor, which additional step is mandatory for a lasting repair?",
+   "choices": [
+    "Replace the receiver-drier or accumulator and add the correct type and amount of compressor oil",
+    "Recharge with any refrigerant on hand",
+    "Disable the low-pressure switch",
+    "Add twice the oil to be safe"
+   ],
+   "explanation": "The desiccant saturates when the system is open, and the correct oil charge must be restored (too much oil hurts cooling, too little kills the compressor). Then evacuate and recharge by weight.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-012",
+   "q": "Why is evacuation (vacuum) performed before recharging an A/C system?",
+   "choices": [
+    "To remove air and boil out moisture, which otherwise cause poor cooling and internal corrosion",
+    "To pre-cool the compressor",
+    "To test the clutch",
+    "To clean the condenser fins"
+   ],
+   "explanation": "Deep vacuum lowers the boiling point so trapped water vaporizes and is pumped out. Air and moisture left inside raise pressures, reduce cooling and form acids that attack the system.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-013",
+   "q": "A temperature probe in the center vent reads only slightly below ambient with correct pressures. The most likely cause is:",
+   "choices": [
+    "A blend door leaking warm air into the cold airstream",
+    "A failed compressor",
+    "An empty refrigerant system",
+    "A bad blower motor"
+   ],
+   "explanation": "Correct gauge pressures with warm vent air points to the air distribution side, not the refrigeration side: a blend door not sealing off the heater core path warms the cooled air.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  },
+  {
+   "id": "a7-014",
+   "q": "When retrofitting or servicing, why must the correct refrigerant type be used?",
+   "choices": [
+    "Refrigerants and their oils are not interchangeable; mixing types damages components and contaminates recovery equipment",
+    "Any refrigerant works in any car",
+    "Refrigerant type affects only color",
+    "Only the fitting sizes matter"
+   ],
+   "explanation": "R-134a and R-1234yf use different oils (PAG types) and pressures. Mixing refrigerants or oils sludges the system, and cross-contaminated refrigerant is expensive to dispose of. Always identify the refrigerant first.",
+   "source": "Duffy, Modern Automotive Technology, 9th ed.; SAE J2544 refrigerant service guidance",
+   "answer": 0
+  }
+ ]
+}
