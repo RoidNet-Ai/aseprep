@@ -1,316 +1,368 @@
 {
-  "questions": [
-    {
-      "id": "a4-001",
-      "q": "A vehicle pulls to one side during braking only. Tire pressures and alignment are correct. What is the most likely cause?",
-      "choices": [
-        "A sticking caliper or contaminated pad on one side",
-        "Worn strut mounts that allow the wheel to shift forward under hard braking",
-        "Low power steering fluid",
-        "A weak rear spring"
-      ],
-      "explanation": "A pull only under braking comes from unequal braking force side to side: a seized or sticking caliper, a restricted flex hose, or oil-contaminated pads on one side.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 0
-    },
-    {
-      "id": "a4-002",
-      "q": "Excessive free play in the steering wheel with the engine running, checked by rocking the wheel with the wheels straight ahead, most directly indicates:",
-      "choices": [
-        "Low tire pressure on the front tires, which would also make the car pull",
-        "Worn steering linkage joints or steering gear adjustment",
-        "Worn ball joints only",
-        "Incorrect caster"
-      ],
-      "explanation": "Steering free play is lost motion in the linkage: tie rod ends, idler/pitman arms, rack bushings or steering gear mesh. Excess free play causes wander and poor straight-line stability.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 1
-    },
-    {
-      "id": "a4-003",
-      "q": "What does toe-in versus toe-out describe?",
-      "choices": [
-        "The steering axis tilt front to rear",
-        "The inward tilt of the top of the tire",
-        "The difference in distance between the front and rear of the tires on the same axle, measured at spindle height only",
-        "The height difference side to side"
-      ],
-      "explanation": "Toe is whether the fronts of the tires point toward each other (toe-in) or apart (toe-out). Incorrect toe is the biggest tire-wear alignment angle, causing feathered edges.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 2
-    },
-    {
-      "id": "a4-004",
-      "q": "Feathered wear across the tread of both front tires indicates:",
-      "choices": [
-        "Underinflation",
-        "Excessive negative camber",
-        "Worn shocks only",
-        "Incorrect toe setting"
-      ],
-      "explanation": "Feathering, where each tread block is worn smooth one way and sharp the other, is the classic sign of a toe problem. Camber wears one shoulder; underinflation wears both shoulders.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 3
-    },
-    {
-      "id": "a4-005",
-      "q": "A vehicle wanders and needs constant steering correction at highway speed, with alignment angles in specification. Which component should be checked?",
-      "choices": [
-        "Steering gear mesh preload and linkage joint wear",
-        "Shock absorber gas charge that has fully leaked out and reduced damping",
-        "Wheel balance",
-        "Brake rotor runout"
-      ],
-      "explanation": "Wander with correct alignment angles points to looseness: steering gear preload, worn tie rods, idler arm or rack mounts. The car follows road irregularities because the wheels are not held firmly.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 0
-    },
-    {
-      "id": "a4-006",
-      "q": "What is the main purpose of camber?",
-      "choices": [
-        "Control ride height by setting the spring preload and the control arm angle",
-        "Position the tire contact patch for load and cornering by tilting the wheel in or out at the top",
-        "Center the steering wheel",
-        "Set the steering returnability"
-      ],
-      "explanation": "Camber is the inward or outward tilt of the wheel viewed from the front. It is set to keep the tread flat under load and in corners; excess camber wears one shoulder of the tire.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 1
-    },
-    {
-      "id": "a4-007",
-      "q": "Excessive positive caster most commonly causes:",
-      "choices": [
-        "Steering wheel shimmy",
-        "Inside shoulder tire wear caused by the wheel leaning too far in at the top",
-        "Hard steering and strong return to center",
-        "Brake pull"
-      ],
-      "explanation": "Positive caster improves straight-line stability and wheel returnability but adds steering effort. Too little positive caster causes wander; unequal caster side to side causes a pull toward the lower side.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 2
-    },
-    {
-      "id": "a4-008",
-      "q": "A clunking noise from the front suspension over bumps, with no play found in ball joints, most often comes from:",
-      "choices": [
-        "Loose lug nuts on one wheel, which can also be felt as vibration through the seat",
-        "Worn wheel bearings",
-        "A broken coil spring insulator only",
-        "Worn sway bar links or bushings, or strut mounts"
-      ],
-      "explanation": "Sway bar end links, frame bushings and strut mounts are the most common bump-clunk sources. They are checked by loading and unloading the bar and by prying each joint while listening.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 3
-    },
-    {
-      "id": "a4-009",
-      "q": "A power steering system that is noisy and has foamy fluid most likely has:",
-      "choices": [
-        "Air entering the system, often from a low fluid level or suction-side leak",
-        "A worn rack piston seal that leaks internally and makes the pump work harder",
-        "An overfilled reservoir",
-        "A failed pressure switch"
-      ],
-      "explanation": "Foam means aeration: low fluid lets the pump suck air, or a leaking suction hose lets air in. Air makes the pump whine and the assist erratic. Find the leak before just topping off.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 0
-    },
-    {
-      "id": "a4-010",
-      "q": "When inspecting a ball joint with a follower-type (loaded by spring on the control arm) design, what is the correct procedure?",
-      "choices": [
-        "Check play only with the wheels on the ground",
-        "Raise and support the vehicle so the joint is unloaded as the manufacturer specifies, then check for play with a pry bar",
-        "Always jack under the bumper regardless of the design, so that the suspension hangs freely during the check",
-        "Bounce the vehicle and listen"
-      ],
-      "explanation": "The checking method depends on whether the joint is load-carrying or unloaded with the wheels hanging; jacking in the wrong place masks play. Follow the service information for that suspension design.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 1
-    },
-    {
-      "id": "a4-011",
-      "q": "A vehicle sags on one rear corner. Measurements show one side rides lower. What is the most likely cause?",
-      "choices": [
-        "Incorrect toe, which would cause tire wear but would not change the ride height",
-        "A worn front strut",
-        "A weak or broken rear spring on the low side",
-        "A dragging brake caliper"
-      ],
-      "explanation": "Unequal ride height points to a weak, sagged or broken spring (coil or leaf) on the low side. Ride height also affects alignment angles, so the cause must be fixed before aligning.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 2
-    },
-    {
-      "id": "a4-012",
-      "q": "What does a shock absorber (or strut damper) actually control?",
-      "choices": [
-        "Axle torque",
-        "Ride height",
-        "Wheel alignment angles during cornering and the static camber at the front",
-        "Spring oscillation rate, damping bounce and keeping the tire in contact with the road"
-      ],
-      "explanation": "Springs carry the weight; shocks damp the spring oscillations. Worn shocks cause bouncing after bumps, cupped tires and longer stopping distances on rough roads.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 3
-    },
-    {
-      "id": "a4-013",
-      "q": "During a dry park steering test (engine running, wheels on the ground, assistant rocks the wheel), you are checking for:",
-      "choices": [
-        "Free play in linkage joints and the steering gear under load",
-        "Pump pressure and the fluid level in the reservoir while the engine runs at idle",
-        "Caster angle",
-        "Strut condition"
-      ],
-      "explanation": "A dry park test loads the linkage so any joint play shows up as visible or felt movement while the wheel is rocked. It isolates steering linkage wear from suspension play.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 0
-    },
-    {
-      "id": "a4-014",
-      "q": "An electric power steering (EPS) system stores a code for the steering torque sensor. The most likely symptom reported by the driver is:",
-      "choices": [
-        "Brake pull toward the side with the failed sensor on the front axle",
-        "Heavier steering or no assist, often with a warning lamp",
-        "Squealing on cold starts",
-        "Vibration at highway speed"
-      ],
-      "explanation": "When EPS detects a fault it defaults to reduced or no assist and turns on a warning light. Steering stays mechanically connected, so the car still steers, just with much higher effort.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series",
-      "answer": 1
-    },
-    {
-      "id": "a4-015",
-      "q": "Which alignment angle affects tire wear when the tire tilts inward or outward?",
-      "choices": [
-        "Toe",
-        "Caster",
-        "Camber",
-        "SAI"
-      ],
-      "answer": 2,
-      "explanation": "Excess camber wears one edge of the tire.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-016",
-      "q": "Which alignment angle affects directional stability and steering return?",
-      "choices": [
-        "Toe",
-        "Camber",
-        "Thrust",
-        "Caster"
-      ],
-      "answer": 3,
-      "explanation": "Positive caster improves straight-line stability.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-017",
-      "q": "Excess toe causes which tire wear pattern?",
-      "choices": [
-        "Feathered edge wear",
-        "Cupping around the full circumference of the tire tread",
-        "Center wear",
-        "Edge wear on both"
-      ],
-      "answer": 0,
-      "explanation": "Toe scrubs the tire sideways.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-018",
-      "q": "Which component absorbs road shock in a MacPherson strut?",
-      "choices": [
-        "Tie rod and tie rod end assembly at the steering rack",
-        "Strut cartridge and spring",
-        "Pitman arm",
-        "Idler arm"
-      ],
-      "answer": 1,
-      "explanation": "Springs support weight, dampers control motion.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-019",
-      "q": "What does cupped tire wear usually indicate?",
-      "choices": [
-        "Over-inflation of all four tires beyond the placard pressure value",
-        "Toe",
-        "Worn shocks or struts, or imbalance",
-        "Under-inflation"
-      ],
-      "answer": 2,
-      "explanation": "Bouncing wheel causes scalloped wear.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-020",
-      "q": "What is the purpose of a sway bar?",
-      "choices": [
-        "Increases lift",
-        "Steers the front wheels through the pitman arm and idler arm",
-        "Absorbs bumps",
-        "Reduces body roll in turns"
-      ],
-      "answer": 3,
-      "explanation": "It links left and right suspension.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-021",
-      "q": "What type of steering uses a rack and pinion?",
-      "choices": [
-        "Most modern passenger cars",
-        "Heavy trucks only, since cars use recirculating ball gears",
-        "Trains",
-        "None"
-      ],
-      "answer": 0,
-      "explanation": "It converts rotation to linear motion.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-022",
-      "q": "Which is the correct tire pressure source?",
-      "choices": [
-        "Sidewall maximum pressure molded into the tire for cold use",
-        "Vehicle placard on the door jamb",
-        "Average",
-        "Any"
-      ],
-      "answer": 1,
-      "explanation": "Sidewall shows max pressure, not recommended.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-023",
-      "q": "What is the purpose of a tie rod?",
-      "choices": [
-        "Absorbs shock from road bumps before it reaches the steering wheel",
-        "Supports weight",
-        "Transfers steering motion to the steering knuckle",
-        "Stores energy"
-      ],
-      "answer": 2,
-      "explanation": "Inner and outer tie rods connect the rack to the knuckles.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    },
-    {
-      "id": "a4-024",
-      "q": "What does a TPMS warn about?",
-      "choices": [
-        "Low coolant level in the radiator overflow bottle",
-        "Brake wear",
-        "Engine misfire",
-        "Low tire pressure"
-      ],
-      "answer": 3,
-      "explanation": "Sensors monitor each tire.",
-      "source": "Halderman, Suspension and Steering (A4) ASE Series"
-    }
-  ]
+ "questions": [
+  {
+   "id": "a4-001",
+   "q": "A vehicle pulls to one side during braking only. Tire pressures and alignment are correct. What is the most likely cause?",
+   "choices": [
+    "A sticking caliper or contaminated pad on one side",
+    "Worn strut mounts that allow the wheel to shift forward under hard braking",
+    "Low power steering fluid",
+    "A weak rear spring"
+   ],
+   "explanation": "A pull only under braking comes from unequal braking force side to side: a seized or sticking caliper, a restricted flex hose, or oil-contaminated pads on one side.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 0
+  },
+  {
+   "id": "a4-002",
+   "q": "Excessive free play in the steering wheel with the engine running, checked by rocking the wheel with the wheels straight ahead, most directly indicates:",
+   "choices": [
+    "Low tire pressure on the front tires, which would also make the car pull",
+    "Worn steering linkage joints or steering gear adjustment",
+    "Worn ball joints only",
+    "Incorrect caster"
+   ],
+   "explanation": "Steering free play is lost motion in the linkage: tie rod ends, idler/pitman arms, rack bushings or steering gear mesh. Excess free play causes wander and poor straight-line stability.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 1
+  },
+  {
+   "id": "a4-003",
+   "q": "What does toe-in versus toe-out describe?",
+   "choices": [
+    "The steering axis tilt front to rear",
+    "The inward tilt of the top of the tire",
+    "The difference in distance between the front and rear of the tires on the same axle, measured at spindle height only",
+    "The height difference side to side"
+   ],
+   "explanation": "Toe is whether the fronts of the tires point toward each other (toe-in) or apart (toe-out). Incorrect toe is the biggest tire-wear alignment angle, causing feathered edges.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 2
+  },
+  {
+   "id": "a4-004",
+   "q": "Feathered wear across the tread of both front tires indicates:",
+   "choices": [
+    "Underinflation",
+    "Excessive negative camber",
+    "Worn shocks only",
+    "Incorrect toe setting"
+   ],
+   "explanation": "Feathering, where each tread block is worn smooth one way and sharp the other, is the classic sign of a toe problem. Camber wears one shoulder; underinflation wears both shoulders.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 3
+  },
+  {
+   "id": "a4-005",
+   "q": "A vehicle wanders and needs constant steering correction at highway speed, with alignment angles in specification. Which component should be checked?",
+   "choices": [
+    "Steering gear mesh preload and linkage joint wear",
+    "Shock absorber gas charge that has fully leaked out and reduced damping",
+    "Wheel balance",
+    "Brake rotor runout"
+   ],
+   "explanation": "Wander with correct alignment angles points to looseness: steering gear preload, worn tie rods, idler arm or rack mounts. The car follows road irregularities because the wheels are not held firmly.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 0
+  },
+  {
+   "id": "a4-006",
+   "q": "What is the main purpose of camber?",
+   "choices": [
+    "Control ride height by setting the spring preload and the control arm angle",
+    "Position the tire contact patch for load and cornering by tilting the wheel in or out at the top",
+    "Center the steering wheel",
+    "Set the steering returnability"
+   ],
+   "explanation": "Camber is the inward or outward tilt of the wheel viewed from the front. It is set to keep the tread flat under load and in corners; excess camber wears one shoulder of the tire.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 1
+  },
+  {
+   "id": "a4-007",
+   "q": "Excessive positive caster most commonly causes:",
+   "choices": [
+    "Steering wheel shimmy",
+    "Inside shoulder tire wear caused by the wheel leaning too far in at the top",
+    "Hard steering and strong return to center",
+    "Brake pull"
+   ],
+   "explanation": "Positive caster improves straight-line stability and wheel returnability but adds steering effort. Too little positive caster causes wander; unequal caster side to side causes a pull toward the lower side.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 2
+  },
+  {
+   "id": "a4-008",
+   "q": "A clunking noise from the front suspension over bumps, with no play found in ball joints, most often comes from:",
+   "choices": [
+    "Loose lug nuts on one wheel, which can also be felt as vibration through the seat",
+    "Worn wheel bearings",
+    "A broken coil spring insulator only",
+    "Worn sway bar links or bushings, or strut mounts"
+   ],
+   "explanation": "Sway bar end links, frame bushings and strut mounts are the most common bump-clunk sources. They are checked by loading and unloading the bar and by prying each joint while listening.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 3
+  },
+  {
+   "id": "a4-009",
+   "q": "A power steering system that is noisy and has foamy fluid most likely has:",
+   "choices": [
+    "Air entering the system, often from a low fluid level or suction-side leak",
+    "A worn rack piston seal that leaks internally and makes the pump work harder",
+    "An overfilled reservoir",
+    "A failed pressure switch"
+   ],
+   "explanation": "Foam means aeration: low fluid lets the pump suck air, or a leaking suction hose lets air in. Air makes the pump whine and the assist erratic. Find the leak before just topping off.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 0
+  },
+  {
+   "id": "a4-010",
+   "q": "When inspecting a ball joint with a follower-type (loaded by spring on the control arm) design, what is the correct procedure?",
+   "choices": [
+    "Check play only with the wheels on the ground",
+    "Raise and support the vehicle so the joint is unloaded as the manufacturer specifies, then check for play with a pry bar",
+    "Always jack under the bumper regardless of the design, so that the suspension hangs freely during the check",
+    "Bounce the vehicle and listen"
+   ],
+   "explanation": "The checking method depends on whether the joint is load-carrying or unloaded with the wheels hanging; jacking in the wrong place masks play. Follow the service information for that suspension design.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 1
+  },
+  {
+   "id": "a4-011",
+   "q": "A vehicle sags on one rear corner. Measurements show one side rides lower. What is the most likely cause?",
+   "choices": [
+    "Incorrect toe, which would cause tire wear but would not change the ride height",
+    "A worn front strut",
+    "A weak or broken rear spring on the low side",
+    "A dragging brake caliper"
+   ],
+   "explanation": "Unequal ride height points to a weak, sagged or broken spring (coil or leaf) on the low side. Ride height also affects alignment angles, so the cause must be fixed before aligning.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 2
+  },
+  {
+   "id": "a4-012",
+   "q": "What does a shock absorber (or strut damper) actually control?",
+   "choices": [
+    "Axle torque",
+    "Ride height",
+    "Wheel alignment angles during cornering and the static camber at the front",
+    "Spring oscillation rate, damping bounce and keeping the tire in contact with the road"
+   ],
+   "explanation": "Springs carry the weight; shocks damp the spring oscillations. Worn shocks cause bouncing after bumps, cupped tires and longer stopping distances on rough roads.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 3
+  },
+  {
+   "id": "a4-013",
+   "q": "During a dry park steering test (engine running, wheels on the ground, assistant rocks the wheel), you are checking for:",
+   "choices": [
+    "Free play in linkage joints and the steering gear under load",
+    "Pump pressure and the fluid level in the reservoir while the engine runs at idle",
+    "Caster angle",
+    "Strut condition"
+   ],
+   "explanation": "A dry park test loads the linkage so any joint play shows up as visible or felt movement while the wheel is rocked. It isolates steering linkage wear from suspension play.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 0
+  },
+  {
+   "id": "a4-014",
+   "q": "An electric power steering (EPS) system stores a code for the steering torque sensor. The most likely symptom reported by the driver is:",
+   "choices": [
+    "Brake pull toward the side with the failed sensor on the front axle",
+    "Heavier steering or no assist, often with a warning lamp",
+    "Squealing on cold starts",
+    "Vibration at highway speed"
+   ],
+   "explanation": "When EPS detects a fault it defaults to reduced or no assist and turns on a warning light. Steering stays mechanically connected, so the car still steers, just with much higher effort.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series",
+   "answer": 1
+  },
+  {
+   "id": "a4-015",
+   "q": "Which alignment angle affects tire wear when the tire tilts inward or outward?",
+   "choices": [
+    "Toe",
+    "Caster",
+    "Camber",
+    "SAI"
+   ],
+   "answer": 2,
+   "explanation": "Excess camber wears one edge of the tire.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-016",
+   "q": "Which alignment angle affects directional stability and steering return?",
+   "choices": [
+    "Toe",
+    "Camber",
+    "Thrust",
+    "Caster"
+   ],
+   "answer": 3,
+   "explanation": "Positive caster improves straight-line stability.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-017",
+   "q": "Excess toe causes which tire wear pattern?",
+   "choices": [
+    "Feathered edge wear",
+    "Cupping around the full circumference of the tire tread",
+    "Center wear",
+    "Edge wear on both"
+   ],
+   "answer": 0,
+   "explanation": "Toe scrubs the tire sideways.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-018",
+   "q": "Which component absorbs road shock in a MacPherson strut?",
+   "choices": [
+    "Tie rod and tie rod end assembly at the steering rack",
+    "Strut cartridge and spring",
+    "Pitman arm",
+    "Idler arm"
+   ],
+   "answer": 1,
+   "explanation": "Springs support weight, dampers control motion.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-019",
+   "q": "What does cupped tire wear usually indicate?",
+   "choices": [
+    "Over-inflation of all four tires beyond the placard pressure value",
+    "Toe",
+    "Worn shocks or struts, or imbalance",
+    "Under-inflation"
+   ],
+   "answer": 2,
+   "explanation": "Bouncing wheel causes scalloped wear.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-020",
+   "q": "What is the purpose of a sway bar?",
+   "choices": [
+    "Increases lift",
+    "Steers the front wheels through the pitman arm and idler arm",
+    "Absorbs bumps",
+    "Reduces body roll in turns"
+   ],
+   "answer": 3,
+   "explanation": "It links left and right suspension.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-021",
+   "q": "What type of steering uses a rack and pinion?",
+   "choices": [
+    "Most modern passenger cars",
+    "Heavy trucks only, since cars use recirculating ball gears",
+    "Trains",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "It converts rotation to linear motion.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-022",
+   "q": "Which is the correct tire pressure source?",
+   "choices": [
+    "Sidewall maximum pressure molded into the tire for cold use",
+    "Vehicle placard on the door jamb",
+    "Average",
+    "Any"
+   ],
+   "answer": 1,
+   "explanation": "Sidewall shows max pressure, not recommended.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-023",
+   "q": "What is the purpose of a tie rod?",
+   "choices": [
+    "Absorbs shock from road bumps before it reaches the steering wheel",
+    "Supports weight",
+    "Transfers steering motion to the steering knuckle",
+    "Stores energy"
+   ],
+   "answer": 2,
+   "explanation": "Inner and outer tie rods connect the rack to the knuckles.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-024",
+   "q": "What does a TPMS warn about?",
+   "choices": [
+    "Low coolant level in the radiator overflow bottle",
+    "Brake wear",
+    "Engine misfire",
+    "Low tire pressure"
+   ],
+   "answer": 3,
+   "explanation": "Sensors monitor each tire.",
+   "source": "Halderman, Suspension and Steering (A4) ASE Series"
+  },
+  {
+   "id": "a4-025",
+   "q": "After a wheel alignment, the vehicle pulls to the right. The tires are matched and properly inflated. Which alignment angle difference causes a pull?",
+   "choices": [
+    "More positive camber or less positive caster on the right side than on the left side",
+    "Equal camber and equal caster on both sides with a slightly different total toe in this kind of repair",
+    "A thrust angle of exactly zero, with both rear wheels pointing straight ahead on most late-model vehicles",
+    "Equal front toe and a slightly higher caster reading on both sides of the vehicle under normal operating conditions"
+   ],
+   "explanation": "A car pulls toward the side with more positive camber or less positive caster. Equal side-to-side settings do not cause a pull.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A4 task list; ase.com",
+   "answer": 0
+  },
+  {
+   "id": "a4-026",
+   "q": "Which condition produces feathered tire tread wear across the tire?",
+   "choices": [
+    "A tire that is inflated to the pressure shown on the door placard for the vehicle load on most late-model vehicles",
+    "Incorrect toe setting, which drags the tire sideways across the road as it rolls forward",
+    "A properly adjusted caster that is equal on both sides of the front axle under normal operating conditions",
+    "A normal break-in period on new tires during the first few hundred miles of use in typical shop practice"
+   ],
+   "explanation": "Feathering shows a slight side scrub from toe misalignment, with edges smooth on one side and sharp on the other across each rib.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A4 task list; ase.com",
+   "answer": 1
+  },
+  {
+   "id": "a4-027",
+   "q": "A shop checks a ball joint on a load-carrying lower control arm and finds play. How is the joint properly measured?",
+   "choices": [
+    "Place the vehicle on the floor and rock the wheel by hand to judge the play without any tools under normal operating conditions in typical shop practice",
+    "Spray lubricant on the joint and listen for noise while the wheels are turned lock to lock in typical shop practice for this symptom pattern during a routine inspection",
+    "Support the vehicle as the manufacturer specifies for that suspension design and measure movement with a dial indicator against the specification",
+    "Replace both joints on one side by default whenever the tire shows any amount of wear for this symptom pattern during a routine inspection in this kind of repair"
+   ],
+   "explanation": "Ball joint checking depends on whether the joint is load carrying or follower and on where the spring sits. Support points and a dial indicator reading against specs give a valid result.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A4 task list; ase.com",
+   "answer": 2
+  },
+  {
+   "id": "a4-028",
+   "q": "A vehicle with electric power steering has a hard steering effort at low speed and a steering assist warning light on. What should the technician do first?",
+   "choices": [
+    "Replace the steering rack at once because power steering faults always come from a worn rack in typical shop practice",
+    "Add power steering fluid to the reservoir, since the assist motor depends on the fluid level for this symptom pattern",
+    "Disconnect the battery for a minute and assume the fault is cleared whenever the lamp goes off during a routine inspection",
+    "Scan for stored codes and check the battery voltage and the steering torque sensor data before any repair"
+   ],
+   "explanation": "Electric systems use no hydraulic fluid. Codes, supply voltage and sensor data narrow the fault before parts are replaced.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A4 task list; ase.com",
+   "answer": 3
+  }
+ ]
 }

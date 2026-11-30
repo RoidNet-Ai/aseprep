@@ -1,342 +1,394 @@
 {
-  "questions": [
-    {
-      "id": "a1-001",
-      "q": "A compression test shows one cylinder reading much lower than the others. Adding a small amount of oil to that cylinder raises the reading sharply. What is the most likely cause?",
-      "choices": [
-        "Worn piston rings or cylinder wall",
-        "A leaking intake valve",
-        "A blown head gasket between cylinders",
-        "A leaking head gasket to the water jacket"
-      ],
-      "explanation": "Oil that temporarily seals the rings raises compression, pointing to ring or cylinder wear. If a valve were leaking, the oil would not seal it and the reading would stay low.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a1-002",
-      "q": "Which symptom most directly indicates a failed head gasket leaking into the cooling system?",
-      "choices": [
-        "Slow warm-up in cold weather with the temperature gauge staying low for long",
-        "White exhaust smoke with coolant loss and no external leak",
-        "A rough idle that smooths out at cruise",
-        "Oil pressure fluctuation at idle"
-      ],
-      "explanation": "Coolant entering a combustion chamber burns as white, sweet-smelling steam with unexplained coolant loss. A combustion-gas (block) test of the coolant confirms it.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a1-003",
-      "q": "During an oil-pressure test, pressure is within specification at idle but drops steadily as engine speed increases. What is the most likely cause?",
-      "choices": [
-        "A worn camshaft lobe",
-        "A stuck-open pressure relief valve that dumps oil back to the sump pan",
-        "A restricted oil pickup screen starving the pump",
-        "An overfilled crankcase"
-      ],
-      "explanation": "A partially blocked pickup screen can supply enough oil at low speed but starves the pump as demand rises, so pressure falls with RPM. This pattern is a classic pickup or sludge restriction sign.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a1-004",
-      "q": "What does a vacuum gauge needle that stays steady but well below normal at idle (for example, 10 inHg) most often indicate on a warmed-up engine at sea level?",
-      "choices": [
-        "Burned exhaust valves, which usually make the needle drop and flutter regularly",
-        "A small vacuum leak",
-        "Normal operation",
-        "Late ignition or valve timing"
-      ],
-      "explanation": "A steady low reading points to a timing problem such as a stretched timing chain or retarded timing. A vacuum leak causes a low, slightly drifting needle; burned valves cause a regular dip.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a1-005",
-      "q": "A cylinder leakage (leak-down) test shows air escaping from the throttle body with the piston at TDC on the compression stroke. Which component is leaking?",
-      "choices": [
-        "Intake valve",
-        "Exhaust valve",
-        "Piston rings",
-        "Head gasket"
-      ],
-      "explanation": "At TDC compression both valves should be closed. Air heard at the throttle body means the intake valve is not sealing; air at the tailpipe means the exhaust valve; bubbles in the radiator mean the head gasket.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a1-006",
-      "q": "What is the purpose of the PCV (positive crankcase ventilation) system?",
-      "choices": [
-        "Pressurize the crankcase to prevent leaks",
-        "Route crankcase blow-by vapors back into the intake to be burned",
-        "Vent blow-by gases directly to the atmosphere through the valve cover breather",
-        "Cool the engine oil"
-      ],
-      "explanation": "The PCV system draws blow-by vapors out of the crankcase and into the intake manifold so they burn in the engine instead of escaping to the atmosphere or contaminating the oil.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a1-007",
-      "q": "A rhythmic knocking noise from the lower engine that is loudest under acceleration and fades at steady cruise most likely indicates:",
-      "choices": [
-        "A loose heat shield",
-        "A collapsed piston skirt, which is loudest on a cold engine and fades",
-        "Worn rod or main bearings",
-        "Worn valve lifters"
-      ],
-      "explanation": "Bearing knock is a deep lower-engine knock that worsens with load. Piston slap is worst cold and at idle; lifter noise is a lighter top-end tick.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a1-008",
-      "q": "When measuring crankshaft end play, which tool is correct?",
-      "choices": [
-        "Micrometer across the journals",
-        "Torque wrench on the damper bolt",
-        "Feeler gauge between the rod journal and the cap, measured with the cap bolts torqued to the final specification",
-        "Dial indicator against the crankshaft snout or flange while prying the crankshaft back and forth"
-      ],
-      "explanation": "End play is axial movement, so a dial indicator measuring fore-aft movement is used. Excessive end play points to worn thrust bearings.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a1-009",
-      "q": "Excessive valve guide wear will most directly cause which condition?",
-      "choices": [
-        "Blue exhaust smoke and high oil consumption",
-        "Low cranking compression in one cylinder only",
-        "Coolant in the oil",
-        "An engine miss only at wide-open throttle"
-      ],
-      "explanation": "Worn guides let oil run down the valve stems into the combustion chamber, causing blue smoke and oil consumption, often worst on startup and deceleration.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a1-010",
-      "q": "A timing chain with excessive slack most commonly causes:",
-      "choices": [
-        "A no-start condition immediately after installation, with the timing marks lined up",
-        "Retarded valve and ignition timing that worsens with mileage",
-        "Advanced valve timing",
-        "Excessive crankcase pressure"
-      ],
-      "explanation": "Chain stretch retards camshaft timing relative to the crankshaft, which also retards ignition timing on engines with cam-driven distributors, hurting power and emissions.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a1-011",
-      "q": "What does the term 'lifter bleed-down rate' describe?",
-      "choices": [
-        "The rate at which the oil pump loses prime",
-        "How fast the valves close at high RPM",
-        "How quickly a hydraulic lifter leaks down its internal oil charge",
-        "The oil drain-back rate from the cylinder head to the oil pan at idle"
-      ],
-      "explanation": "Hydraulic lifters hold an internal oil charge; a controlled leak-down rate keeps valve lash at zero. A lifter that bleeds down too fast causes a cold-start clatter; one that will not bleed down can hold valves open.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a1-012",
-      "q": "During engine disassembly, which measurement checks cylinder wall taper?",
-      "choices": [
-        "Deck height minus piston height",
-        "Bore diameter front-to-back only",
-        "Piston skirt diameter at the thrust face plus the ring end gap measured at the middle of the cylinder bore",
-        "Bore diameter at the top of ring travel minus bore diameter at the bottom of ring travel"
-      ],
-      "explanation": "Taper is the difference between the bore at the top of ring travel (usually unworn) and the bottom. Excessive taper means the cylinder needs boring or honing oversize.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a1-013",
-      "q": "Milky, tan-colored oil on the dipstick most likely indicates:",
-      "choices": [
-        "Coolant contamination of the oil",
-        "Normal condensation in humid weather",
-        "Overheated oil",
-        "Fuel dilution from a rich condition"
-      ],
-      "explanation": "Coolant mixing with oil creates a milky emulsion, usually from a leaking head gasket, cracked head or block, or a leaking oil cooler. Fuel dilution thins the oil and smells of gasoline instead.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a1-014",
-      "q": "What is the correct first step when checking for piston ring end gap?",
-      "choices": [
-        "Install the ring on the piston first and check it with a bore gauge, then compare with the book value for the engine",
-        "Square the ring in the cylinder bore with an inverted piston, then measure the gap with a feeler gauge",
-        "Measure the gap with the ring held flat on a bench",
-        "Measure the gap with the ring on the piston"
-      ],
-      "explanation": "The ring must be square in the bore (pushed down with an inverted piston) at its actual operating position before measuring end gap with a feeler gauge; too little gap risks the ends butting when hot.",
-      "source": "Halderman, Automotive Technology, 6th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a1-015",
-      "q": "Which engine stroke has both valves closed and the piston moving up with the air-fuel mixture?",
-      "choices": [
-        "Power stroke",
-        "Intake stroke, with the intake valve open and the piston moving down",
-        "Compression stroke",
-        "Exhaust stroke"
-      ],
-      "answer": 2,
-      "explanation": "During compression the piston rises with both valves closed, raising pressure and temperature.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-016",
-      "q": "A compression test shows one cylinder 40 percent lower than the others. Adding a teaspoon of oil raises it little. The most likely cause is:",
-      "choices": [
-        "Worn piston rings, since oil temporarily seals the rings and raises compression",
-        "Bad spark plug",
-        "Clogged injector",
-        "A leaking valve or head gasket"
-      ],
-      "answer": 3,
-      "explanation": "Oil seals worn rings temporarily. If pressure does not rise, the leak is at the valves or head gasket.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-017",
-      "q": "Two adjacent cylinders show low compression with coolant in the oil. The most likely cause is:",
-      "choices": [
-        "A blown head gasket between cylinders",
-        "Worn cam lobe",
-        "Bad rings on both cylinders that also push oil into the coolant passages",
-        "Weak valve spring"
-      ],
-      "answer": 0,
-      "explanation": "A head gasket leak between cylinders or to the coolant passage explains this pattern.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-018",
-      "q": "Which tool is used to measure cylinder bore wear?",
-      "choices": [
-        "Feeler gauge placed between the piston and the cylinder wall",
-        "Dial bore gauge",
-        "Plastigage",
-        "Straightedge"
-      ],
-      "answer": 1,
-      "explanation": "A dial bore gauge measures taper and out-of-round.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-019",
-      "q": "What is Plastigage used to measure?",
-      "choices": [
-        "Valve lash",
-        "Cylinder taper and out-of-round wear",
-        "Bearing oil clearance",
-        "Cam lift"
-      ],
-      "answer": 2,
-      "explanation": "Crushed Plastigage width shows bearing clearance.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-020",
-      "q": "How is cylinder head flatness checked?",
-      "choices": [
-        "Dial indicator on the crankshaft",
-        "Bore gauge",
-        "Compression gauge threaded into each plug hole",
-        "With a straightedge and feeler gauge"
-      ],
-      "answer": 3,
-      "explanation": "Check across and diagonally against the specification.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-021",
-      "q": "What does a hissing sound at the oil filler during a leakdown test indicate?",
-      "choices": [
-        "Piston ring leakage",
-        "Exhaust valve leak",
-        "Intake valve leak",
-        "Head gasket to coolant"
-      ],
-      "answer": 0,
-      "explanation": "Air at the crankcase points to rings. Air at the exhaust or intake points to valves.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-022",
-      "q": "What is the purpose of the PCV valve?",
-      "choices": [
-        "Cools the engine oil as it returns from the cylinder head to the pan",
-        "Routes crankcase vapors into the intake",
-        "Controls timing",
-        "Increases compression"
-      ],
-      "answer": 1,
-      "explanation": "It reduces emissions and pressure buildup in the crankcase.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-023",
-      "q": "Which engine part converts reciprocating motion to rotary motion?",
-      "choices": [
-        "Rocker arm",
-        "Camshaft",
-        "Crankshaft",
-        "Lifter"
-      ],
-      "answer": 2,
-      "explanation": "Connecting rods transfer piston force to the crankshaft.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-024",
-      "q": "Blue smoke from the exhaust usually indicates:",
-      "choices": [
-        "Burning coolant",
-        "Rich fuel mixture",
-        "Lean mixture",
-        "Burning oil"
-      ],
-      "answer": 3,
-      "explanation": "White smoke suggests coolant, and black smoke a rich mixture.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-025",
-      "q": "What is the firing order purpose in a multi-cylinder engine?",
-      "choices": [
-        "Balances power strokes and reduces vibration",
-        "Increases compression by overlapping every valve",
-        "Cools oil",
-        "Raises octane"
-      ],
-      "answer": 0,
-      "explanation": "Spacing power strokes evenly smooths the engine.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    },
-    {
-      "id": "a1-026",
-      "q": "Which measurement shows crankshaft bearing wear?",
-      "choices": [
-        "Valve lift",
-        "Oil clearance",
-        "Ring gap",
-        "Piston weight"
-      ],
-      "answer": 1,
-      "explanation": "Plastigage or micrometer and bore gauge measure it.",
-      "source": "Halderman, Automotive Technology, 6th ed."
-    }
-  ]
+ "questions": [
+  {
+   "id": "a1-001",
+   "q": "A compression test shows one cylinder reading much lower than the others. Adding a small amount of oil to that cylinder raises the reading sharply. What is the most likely cause?",
+   "choices": [
+    "Worn piston rings or cylinder wall",
+    "A leaking intake valve",
+    "A blown head gasket between cylinders",
+    "A leaking head gasket to the water jacket"
+   ],
+   "explanation": "Oil that temporarily seals the rings raises compression, pointing to ring or cylinder wear. If a valve were leaking, the oil would not seal it and the reading would stay low.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a1-002",
+   "q": "Which symptom most directly indicates a failed head gasket leaking into the cooling system?",
+   "choices": [
+    "Slow warm-up in cold weather with the temperature gauge staying low for long",
+    "White exhaust smoke with coolant loss and no external leak",
+    "A rough idle that smooths out at cruise",
+    "Oil pressure fluctuation at idle"
+   ],
+   "explanation": "Coolant entering a combustion chamber burns as white, sweet-smelling steam with unexplained coolant loss. A combustion-gas (block) test of the coolant confirms it.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a1-003",
+   "q": "During an oil-pressure test, pressure is within specification at idle but drops steadily as engine speed increases. What is the most likely cause?",
+   "choices": [
+    "A worn camshaft lobe",
+    "A stuck-open pressure relief valve that dumps oil back to the sump pan",
+    "A restricted oil pickup screen starving the pump",
+    "An overfilled crankcase"
+   ],
+   "explanation": "A partially blocked pickup screen can supply enough oil at low speed but starves the pump as demand rises, so pressure falls with RPM. This pattern is a classic pickup or sludge restriction sign.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a1-004",
+   "q": "What does a vacuum gauge needle that stays steady but well below normal at idle (for example, 10 inHg) most often indicate on a warmed-up engine at sea level?",
+   "choices": [
+    "Burned exhaust valves, which usually make the needle drop and flutter regularly",
+    "A small vacuum leak",
+    "Normal operation",
+    "Late ignition or valve timing"
+   ],
+   "explanation": "A steady low reading points to a timing problem such as a stretched timing chain or retarded timing. A vacuum leak causes a low, slightly drifting needle; burned valves cause a regular dip.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a1-005",
+   "q": "A cylinder leakage (leak-down) test shows air escaping from the throttle body with the piston at TDC on the compression stroke. Which component is leaking?",
+   "choices": [
+    "Intake valve",
+    "Exhaust valve",
+    "Piston rings",
+    "Head gasket"
+   ],
+   "explanation": "At TDC compression both valves should be closed. Air heard at the throttle body means the intake valve is not sealing; air at the tailpipe means the exhaust valve; bubbles in the radiator mean the head gasket.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a1-006",
+   "q": "What is the purpose of the PCV (positive crankcase ventilation) system?",
+   "choices": [
+    "Pressurize the crankcase to prevent leaks",
+    "Route crankcase blow-by vapors back into the intake to be burned",
+    "Vent blow-by gases directly to the atmosphere through the valve cover breather",
+    "Cool the engine oil"
+   ],
+   "explanation": "The PCV system draws blow-by vapors out of the crankcase and into the intake manifold so they burn in the engine instead of escaping to the atmosphere or contaminating the oil.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a1-007",
+   "q": "A rhythmic knocking noise from the lower engine that is loudest under acceleration and fades at steady cruise most likely indicates:",
+   "choices": [
+    "A loose heat shield",
+    "A collapsed piston skirt, which is loudest on a cold engine and fades",
+    "Worn rod or main bearings",
+    "Worn valve lifters"
+   ],
+   "explanation": "Bearing knock is a deep lower-engine knock that worsens with load. Piston slap is worst cold and at idle; lifter noise is a lighter top-end tick.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a1-008",
+   "q": "When measuring crankshaft end play, which tool is correct?",
+   "choices": [
+    "Micrometer across the journals",
+    "Torque wrench on the damper bolt",
+    "Feeler gauge between the rod journal and the cap, measured with the cap bolts torqued to the final specification",
+    "Dial indicator against the crankshaft snout or flange while prying the crankshaft back and forth"
+   ],
+   "explanation": "End play is axial movement, so a dial indicator measuring fore-aft movement is used. Excessive end play points to worn thrust bearings.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a1-009",
+   "q": "Excessive valve guide wear will most directly cause which condition?",
+   "choices": [
+    "Blue exhaust smoke and high oil consumption",
+    "Low cranking compression in one cylinder only",
+    "Coolant in the oil",
+    "An engine miss only at wide-open throttle"
+   ],
+   "explanation": "Worn guides let oil run down the valve stems into the combustion chamber, causing blue smoke and oil consumption, often worst on startup and deceleration.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a1-010",
+   "q": "A timing chain with excessive slack most commonly causes:",
+   "choices": [
+    "A no-start condition immediately after installation, with the timing marks lined up",
+    "Retarded valve and ignition timing that worsens with mileage",
+    "Advanced valve timing",
+    "Excessive crankcase pressure"
+   ],
+   "explanation": "Chain stretch retards camshaft timing relative to the crankshaft, which also retards ignition timing on engines with cam-driven distributors, hurting power and emissions.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a1-011",
+   "q": "What does the term 'lifter bleed-down rate' describe?",
+   "choices": [
+    "The rate at which the oil pump loses prime",
+    "How fast the valves close at high RPM",
+    "How quickly a hydraulic lifter leaks down its internal oil charge",
+    "The oil drain-back rate from the cylinder head to the oil pan at idle"
+   ],
+   "explanation": "Hydraulic lifters hold an internal oil charge; a controlled leak-down rate keeps valve lash at zero. A lifter that bleeds down too fast causes a cold-start clatter; one that will not bleed down can hold valves open.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a1-012",
+   "q": "During engine disassembly, which measurement checks cylinder wall taper?",
+   "choices": [
+    "Deck height minus piston height",
+    "Bore diameter front-to-back only",
+    "Piston skirt diameter at the thrust face plus the ring end gap measured at the middle of the cylinder bore",
+    "Bore diameter at the top of ring travel minus bore diameter at the bottom of ring travel"
+   ],
+   "explanation": "Taper is the difference between the bore at the top of ring travel (usually unworn) and the bottom. Excessive taper means the cylinder needs boring or honing oversize.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a1-013",
+   "q": "Milky, tan-colored oil on the dipstick most likely indicates:",
+   "choices": [
+    "Coolant contamination of the oil",
+    "Normal condensation in humid weather",
+    "Overheated oil",
+    "Fuel dilution from a rich condition"
+   ],
+   "explanation": "Coolant mixing with oil creates a milky emulsion, usually from a leaking head gasket, cracked head or block, or a leaking oil cooler. Fuel dilution thins the oil and smells of gasoline instead.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a1-014",
+   "q": "What is the correct first step when checking for piston ring end gap?",
+   "choices": [
+    "Install the ring on the piston first and check it with a bore gauge, then compare with the book value for the engine",
+    "Square the ring in the cylinder bore with an inverted piston, then measure the gap with a feeler gauge",
+    "Measure the gap with the ring held flat on a bench",
+    "Measure the gap with the ring on the piston"
+   ],
+   "explanation": "The ring must be square in the bore (pushed down with an inverted piston) at its actual operating position before measuring end gap with a feeler gauge; too little gap risks the ends butting when hot.",
+   "source": "Halderman, Automotive Technology, 6th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a1-015",
+   "q": "Which engine stroke has both valves closed and the piston moving up with the air-fuel mixture?",
+   "choices": [
+    "Power stroke",
+    "Intake stroke, with the intake valve open and the piston moving down",
+    "Compression stroke",
+    "Exhaust stroke"
+   ],
+   "answer": 2,
+   "explanation": "During compression the piston rises with both valves closed, raising pressure and temperature.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-016",
+   "q": "A compression test shows one cylinder 40 percent lower than the others. Adding a teaspoon of oil raises it little. The most likely cause is:",
+   "choices": [
+    "Worn piston rings, since oil temporarily seals the rings and raises compression",
+    "Bad spark plug",
+    "Clogged injector",
+    "A leaking valve or head gasket"
+   ],
+   "answer": 3,
+   "explanation": "Oil seals worn rings temporarily. If pressure does not rise, the leak is at the valves or head gasket.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-017",
+   "q": "Two adjacent cylinders show low compression with coolant in the oil. The most likely cause is:",
+   "choices": [
+    "A blown head gasket between cylinders",
+    "Worn cam lobe",
+    "Bad rings on both cylinders that also push oil into the coolant passages",
+    "Weak valve spring"
+   ],
+   "answer": 0,
+   "explanation": "A head gasket leak between cylinders or to the coolant passage explains this pattern.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-018",
+   "q": "Which tool is used to measure cylinder bore wear?",
+   "choices": [
+    "Feeler gauge placed between the piston and the cylinder wall",
+    "Dial bore gauge",
+    "Plastigage",
+    "Straightedge"
+   ],
+   "answer": 1,
+   "explanation": "A dial bore gauge measures taper and out-of-round.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-019",
+   "q": "What is Plastigage used to measure?",
+   "choices": [
+    "Valve lash",
+    "Cylinder taper and out-of-round wear",
+    "Bearing oil clearance",
+    "Cam lift"
+   ],
+   "answer": 2,
+   "explanation": "Crushed Plastigage width shows bearing clearance.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-020",
+   "q": "How is cylinder head flatness checked?",
+   "choices": [
+    "Dial indicator on the crankshaft",
+    "Bore gauge",
+    "Compression gauge threaded into each plug hole",
+    "With a straightedge and feeler gauge"
+   ],
+   "answer": 3,
+   "explanation": "Check across and diagonally against the specification.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-021",
+   "q": "What does a hissing sound at the oil filler during a leakdown test indicate?",
+   "choices": [
+    "Piston ring leakage",
+    "Exhaust valve leak",
+    "Intake valve leak",
+    "Head gasket to coolant"
+   ],
+   "answer": 0,
+   "explanation": "Air at the crankcase points to rings. Air at the exhaust or intake points to valves.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-022",
+   "q": "What is the purpose of the PCV valve?",
+   "choices": [
+    "Cools the engine oil as it returns from the cylinder head to the pan",
+    "Routes crankcase vapors into the intake",
+    "Controls timing",
+    "Increases compression"
+   ],
+   "answer": 1,
+   "explanation": "It reduces emissions and pressure buildup in the crankcase.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-023",
+   "q": "Which engine part converts reciprocating motion to rotary motion?",
+   "choices": [
+    "Rocker arm",
+    "Camshaft",
+    "Crankshaft",
+    "Lifter"
+   ],
+   "answer": 2,
+   "explanation": "Connecting rods transfer piston force to the crankshaft.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-024",
+   "q": "Blue smoke from the exhaust usually indicates:",
+   "choices": [
+    "Burning coolant",
+    "Rich fuel mixture",
+    "Lean mixture",
+    "Burning oil"
+   ],
+   "answer": 3,
+   "explanation": "White smoke suggests coolant, and black smoke a rich mixture.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-025",
+   "q": "What is the firing order purpose in a multi-cylinder engine?",
+   "choices": [
+    "Balances power strokes and reduces vibration",
+    "Increases compression by overlapping every valve",
+    "Cools oil",
+    "Raises octane"
+   ],
+   "answer": 0,
+   "explanation": "Spacing power strokes evenly smooths the engine.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-026",
+   "q": "Which measurement shows crankshaft bearing wear?",
+   "choices": [
+    "Valve lift",
+    "Oil clearance",
+    "Ring gap",
+    "Piston weight"
+   ],
+   "answer": 1,
+   "explanation": "Plastigage or micrometer and bore gauge measure it.",
+   "source": "Halderman, Automotive Technology, 6th ed."
+  },
+  {
+   "id": "a1-027",
+   "q": "Coolant is found in the engine oil and the oil looks milky. Which part is the most likely failure to check first?",
+   "choices": [
+    "A leaking head gasket, cracked cylinder head or cracked block allowing coolant into the oil passages",
+    "A worn oil pump relief valve spring that lets oil pressure drop at idle and warm the oil in this kind of repair",
+    "A restricted PCV valve that stops crankcase vapors from reaching the intake manifold on most late-model vehicles",
+    "A stuck-open thermostat that keeps the engine below normal operating temperature for long under normal operating conditions"
+   ],
+   "explanation": "Milky oil means coolant has mixed with it. The head gasket, head and block are the usual leak paths; a pressure test or combustion leak test helps find it.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A1 task list; ase.com",
+   "answer": 0
+  },
+  {
+   "id": "a1-028",
+   "q": "A vacuum gauge on a running engine at idle shows a steady reading that is normal but drops to near zero and returns when the engine is snapped open and closed. What does that sequence usually show?",
+   "choices": [
+    "A badly worn set of piston rings that cannot seal against the cylinder wall under any speed on most late-model vehicles",
+    "A normal response: the needle dips on acceleration, then rises above idle value on deceleration",
+    "A burned exhaust valve that opens at the wrong time because of weak valve spring tension under normal operating conditions",
+    "A completely restricted exhaust system with the gauge falling steadily as the engine runs in typical shop practice"
+   ],
+   "explanation": "A healthy engine drops the vacuum on snap throttle and then overshoots above the idle value as it decelerates. Weak rings or a restricted exhaust would not show that bounce.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A1 task list; ase.com",
+   "answer": 1
+  },
+  {
+   "id": "a1-029",
+   "q": "Which measurement is used to check a cylinder bore for taper and out-of-round?",
+   "choices": [
+    "A single reading of the bore diameter taken near the top of the ring travel only under normal operating conditions",
+    "A compression test reading compared with the factory specification for the same engine in typical shop practice",
+    "Readings from a bore gauge or dial indicator taken at several depths and in two directions",
+    "The piston skirt diameter measured at the pin bore with an outside micrometer only for this symptom pattern"
+   ],
+   "explanation": "Taper is the difference in diameter from top to bottom, and out-of-round is the difference across the bore at the same depth. Both need multiple readings in two directions.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A1 task list; ase.com",
+   "answer": 2
+  },
+  {
+   "id": "a1-030",
+   "q": "An engine overheats only at highway speed, and the radiator fan runs normally. Which cause best fits?",
+   "choices": [
+    "A thermostat that opens too early and keeps the coolant at a lower temperature than normal in typical shop practice",
+    "A cooling fan relay that sends full voltage to the fan motor whenever the ignition is on for this symptom pattern",
+    "An engine oil level that is slightly above the full mark on the dipstick after a service during a routine inspection",
+    "A restricted radiator core or a collapsing lower radiator hose that limits coolant flow at higher pump speed"
+   ],
+   "explanation": "At higher engine speed the pump demands more flow. A restricted core or a hose that collapses under suction cannot supply it, so temperature rises only at speed.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A1 task list; ase.com",
+   "answer": 3
+  }
+ ]
 }

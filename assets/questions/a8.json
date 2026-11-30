@@ -1,329 +1,394 @@
 {
-  "questions": [
-    {
-      "id": "a8-001",
-      "q": "An engine has a dead miss on one cylinder. A spark tester on that plug wire shows no spark, but other cylinders fire normally. Ignition components are individual coils. The next step is to:",
-      "choices": [
-        "Swap that coil with another cylinder and see if the miss follows the coil",
-        "Replace the PCM",
-        "Check fuel pressure",
-        "Perform a compression test first"
-      ],
-      "explanation": "Swapping a coil-on-plug unit between cylinders is the fastest isolation: if the miss moves with the coil, the coil is bad; if it stays, check the plug, injector and cylinder.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a8-002",
-      "q": "Long-term fuel trim (LTFT) reads +18% on both banks at idle but near 0% at 2500 RPM. This pattern most often indicates:",
-      "choices": [
-        "A stuck-closed EGR valve",
-        "A vacuum leak that matters most at idle",
-        "A weak fuel pump",
-        "A faulty thermostat"
-      ],
-      "explanation": "Extra air sneaking in past a leak is a big percentage of the small idle airflow, so the PCM adds fuel (positive trim). At higher airflow the same leak is a small percentage, so trim returns toward normal.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a8-003",
-      "q": "An upstream oxygen sensor voltage that stays low (lean) regardless of throttle snap, while short-term fuel trim is strongly positive, most likely means:",
-      "choices": [
-        "The catalytic converter is clogged",
-        "The sensor is definitely bad",
-        "The engine is actually running lean and the sensor is working",
-        "The MAF is over-reporting airflow"
-      ],
-      "explanation": "A lean sensor reading WITH positive trim confirms a real lean condition; the PCM agrees and adds fuel. A failed sensor stuck lean would also drive trim high, so confirm with a propane enrichment test: adding propane should drive the sensor rich if it works.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a8-004",
-      "q": "A P0300 random misfire code with fuel trims normal points diagnosis first toward:",
-      "choices": [
-        "The thermostat",
-        "One clogged injector only",
-        "A stuck purge valve only",
-        "Ignition or mechanical causes that affect multiple cylinders, rather than a single injector"
-      ],
-      "explanation": "Random multi-cylinder misfire with normal trims suggests spark delivery (weak coil driver, worn plugs, poor secondary cables) or compression variance, not a fueling imbalance, which would move trims.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a8-005",
-      "q": "What is the purpose of the EGR system?",
-      "choices": [
-        "Recirculate inert exhaust gas to lower peak combustion temperatures and reduce NOx formation",
-        "Increase fuel economy directly",
-        "Burn leftover fuel in the exhaust",
-        "Boost intake pressure"
-      ],
-      "explanation": "Exhaust gas is mostly inert; diluting the charge slows combustion and lowers peak temperature, which suppresses NOx. A stuck-open EGR valve causes a rough idle; a stuck-closed one raises NOx and can cause spark knock.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a8-006",
-      "q": "A rough idle that smooths out when the PCV valve hose is pinched off most likely indicates:",
-      "choices": [
-        "A bad throttle position sensor",
-        "A stuck-open PCV valve creating a vacuum leak",
-        "Low fuel pressure",
-        "Worn motor mounts"
-      ],
-      "explanation": "If pinching the PCV hose changes idle quality, excess air is entering through the PCV path: a stuck valve or ruptured hose. Replace the valve and inspect the grommet and hoses.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a8-007",
-      "q": "The malfunction indicator lamp flashes while driving under load. A flashing MIL means:",
-      "choices": [
-        "A routine emission reminder",
-        "A loose gas cap",
-        "A misfire severe enough to damage the catalytic converter; reduce load and diagnose soon",
-        "The engine is overheating"
-      ],
-      "explanation": "A flashing MIL signals an active catalyst-damaging misfire: raw fuel is reaching the converter. The driver should ease off, avoid heavy load and have the misfire diagnosed promptly.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a8-008",
-      "q": "A clogged catalytic converter typically causes which symptom set?",
-      "choices": [
-        "Hard starting only",
-        "Rough idle only when cold",
-        "Poor heater output",
-        "Loss of power at higher RPM, possible hissing from the intake, and low exhaust backpressure readings being exceeded"
-      ],
-      "explanation": "A restricted converter chokes exhaust flow, so the engine cannot breathe at speed: power falls off with RPM and backpressure measured at the O2 port or by vacuum decay is excessive.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a8-009",
-      "q": "During a no-start diagnosis, the engine cranks with no spark and no injector pulse. Both systems failing together most often points to:",
-      "choices": [
-        "A common input such as the crankshaft position sensor or its circuit",
-        "Two separate random failures",
-        "A bad fuel pump",
-        "A clogged fuel filter"
-      ],
-      "explanation": "The PCM triggers both spark and injection from crankshaft position information. Losing both at once points to the shared input: the CKP sensor, its wiring, or PCM power and grounds.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a8-010",
-      "q": "A MAF sensor contaminated with dirt will most commonly cause:",
-      "choices": [
-        "No effect until wide-open throttle",
-        "Under-reported airflow, causing lean hesitation and stumble on acceleration",
-        "High idle speed",
-        "A rich condition with black smoke"
-      ],
-      "explanation": "A dirty sensing element responds slowly and reads low, so the PCM injects less fuel than the real airflow needs: hesitation and stumble, worst on tip-in. Careful cleaning with proper MAF cleaner often restores it.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a8-011",
-      "q": "Fuel pressure is within specification at idle but falls steadily under load. The most likely cause is:",
-      "choices": [
-        "A leaking injector",
-        "A stuck-open pressure regulator",
-        "A restricted fuel filter or a weak pump that cannot maintain flow",
-        "A faulty MAP sensor"
-      ],
-      "explanation": "Pressure that holds at low demand but sags under load means delivery volume is short: a plugged filter, a restricted pickup sock or a worn pump. A volume (flow) test confirms it.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 2
-    },
-    {
-      "id": "a8-012",
-      "q": "A vehicle fails an emissions test for high HC and high CO together. This combination indicates:",
-      "choices": [
-        "An EVAP leak",
-        "A lean misfire only",
-        "A dead catalytic converter only",
-        "A rich air-fuel mixture or incomplete combustion"
-      ],
-      "explanation": "High HC is unburned fuel and high CO means incomplete combustion from richness. Together they point to over-fueling (leaking injector, high fuel pressure, false sensor inputs) or ignition misfire.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 3
-    },
-    {
-      "id": "a8-013",
-      "q": "An EVAP large leak code (P0455) is set. The most common cause to check first is:",
-      "choices": [
-        "A loose, missing or incorrectly installed fuel cap",
-        "A cracked charcoal canister",
-        "A failed purge solenoid",
-        "A rusted fuel tank"
-      ],
-      "explanation": "The fuel cap is the most frequent large-leak source: left loose or with a bad seal it vents the tank. Inspect, tighten to clicks, clear the code and retest before deeper smoke testing.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 0
-    },
-    {
-      "id": "a8-014",
-      "q": "A scan tool shows the engine never enters closed loop and coolant temperature reads -40 degrees F on a warm engine. The most likely cause is:",
-      "choices": [
-        "A failed O2 sensor heater",
-        "An open circuit in the coolant temperature (ECT) sensor or its wiring",
-        "A stuck-open thermostat",
-        "Low coolant level"
-      ],
-      "explanation": "A reading of -40 is the default when the sensor circuit is open. The PCM thinks the engine is frozen, stays in open loop and over-fuels. Check the sensor resistance and the connector and wiring.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
-      "answer": 1
-    },
-    {
-      "id": "a8-015",
-      "q": "What does a lean air-fuel mixture produce?",
-      "choices": [
-        "Black smoke",
-        "Lower O2",
-        "Higher oxygen content in the exhaust",
-        "More CO"
-      ],
-      "answer": 2,
-      "explanation": "Excess air leaves oxygen.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-016",
-      "q": "A long-term fuel trim of +25 percent suggests:",
-      "choices": [
-        "Rich",
-        "Normal",
-        "Misfire only",
-        "The ECM is adding fuel to compensate for a lean condition"
-      ],
-      "answer": 3,
-      "explanation": "Look for vacuum leaks or low fuel pressure.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-017",
-      "q": "What does an O2 sensor measure?",
-      "choices": [
-        "Oxygen content in exhaust",
-        "Temperature only",
-        "Fuel pressure",
-        "Air flow"
-      ],
-      "answer": 0,
-      "explanation": "It provides feedback for closed-loop control.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-018",
-      "q": "Which sensor measures airflow into the engine?",
-      "choices": [
-        "O2",
-        "MAF sensor",
-        "ECT",
-        "IAT"
-      ],
-      "answer": 1,
-      "explanation": "Mass air flow.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-019",
-      "q": "What is a typical symptom of a clogged catalytic converter?",
-      "choices": [
-        "Better mileage",
-        "Cold start issue",
-        "Loss of power at high rpm",
-        "No effect"
-      ],
-      "answer": 2,
-      "explanation": "Exhaust backpressure restricts flow.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-020",
-      "q": "What does a P0300 code mean?",
-      "choices": [
-        "O2 heater",
-        "Cat efficiency",
-        "EVAP leak",
-        "Random or multiple cylinder misfire"
-      ],
-      "answer": 3,
-      "explanation": "Check ignition and fuel.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-021",
-      "q": "What is the purpose of the EGR valve?",
-      "choices": [
-        "Reduces NOx by recirculating exhaust",
-        "Increases power",
-        "Cools oil",
-        "Pressurizes"
-      ],
-      "answer": 0,
-      "explanation": "Lower combustion temperature.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-022",
-      "q": "What is stoichiometric air-fuel ratio for gasoline?",
-      "choices": [
-        "10 to 1",
-        "14.7 to 1",
-        "12 to 1",
-        "20 to 1"
-      ],
-      "answer": 1,
-      "explanation": "Ideal ratio for catalytic converter efficiency.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-023",
-      "q": "What does a vacuum gauge reading steadily low at idle indicate?",
-      "choices": [
-        "Good valves",
-        "Normal",
-        "A vacuum leak or late timing",
-        "Rich mixture"
-      ],
-      "answer": 2,
-      "explanation": "Normal is about 17 to 21 inHg at sea level.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-024",
-      "q": "Which tool checks fuel pressure?",
-      "choices": [
-        "Vacuum pump",
-        "Multimeter",
-        "Scope only",
-        "Fuel pressure gauge"
-      ],
-      "answer": 3,
-      "explanation": "Compare to specification at the fuel rail.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    },
-    {
-      "id": "a8-025",
-      "q": "What does a crankshaft position sensor tell the PCM?",
-      "choices": [
-        "Engine speed and crank position",
-        "Coolant temp",
-        "Fuel level",
-        "Air flow"
-      ],
-      "answer": 0,
-      "explanation": "The PCM uses it to time spark and injection.",
-      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
-    }
-  ]
+ "questions": [
+  {
+   "id": "a8-001",
+   "q": "An engine has a dead miss on one cylinder. A spark tester on that plug wire shows no spark, but other cylinders fire normally. Ignition components are individual coils. The next step is to:",
+   "choices": [
+    "Swap that coil with another cylinder and see if the miss follows the coil",
+    "Replace the PCM",
+    "Check fuel pressure",
+    "Perform a compression test first"
+   ],
+   "explanation": "Swapping a coil-on-plug unit between cylinders is the fastest isolation: if the miss moves with the coil, the coil is bad; if it stays, check the plug, injector and cylinder.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a8-002",
+   "q": "Long-term fuel trim (LTFT) reads +18% on both banks at idle but near 0% at 2500 RPM. This pattern most often indicates:",
+   "choices": [
+    "A stuck-closed EGR valve",
+    "A vacuum leak that matters most at idle",
+    "A weak fuel pump",
+    "A faulty thermostat"
+   ],
+   "explanation": "Extra air sneaking in past a leak is a big percentage of the small idle airflow, so the PCM adds fuel (positive trim). At higher airflow the same leak is a small percentage, so trim returns toward normal.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a8-003",
+   "q": "An upstream oxygen sensor voltage that stays low (lean) regardless of throttle snap, while short-term fuel trim is strongly positive, most likely means:",
+   "choices": [
+    "The catalytic converter is clogged",
+    "The sensor is definitely bad",
+    "The engine is actually running lean and the sensor is working",
+    "The MAF is over-reporting airflow"
+   ],
+   "explanation": "A lean sensor reading WITH positive trim confirms a real lean condition; the PCM agrees and adds fuel. A failed sensor stuck lean would also drive trim high, so confirm with a propane enrichment test: adding propane should drive the sensor rich if it works.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a8-004",
+   "q": "A P0300 random misfire code with fuel trims normal points diagnosis first toward:",
+   "choices": [
+    "The thermostat",
+    "One clogged injector only",
+    "A stuck purge valve only",
+    "Ignition or mechanical causes that affect multiple cylinders, rather than a single injector"
+   ],
+   "explanation": "Random multi-cylinder misfire with normal trims suggests spark delivery (weak coil driver, worn plugs, poor secondary cables) or compression variance, not a fueling imbalance, which would move trims.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a8-005",
+   "q": "What is the purpose of the EGR system?",
+   "choices": [
+    "Recirculate inert exhaust gas to lower peak combustion temperatures and reduce NOx formation",
+    "Increase fuel economy directly",
+    "Burn leftover fuel in the exhaust",
+    "Boost intake pressure"
+   ],
+   "explanation": "Exhaust gas is mostly inert; diluting the charge slows combustion and lowers peak temperature, which suppresses NOx. A stuck-open EGR valve causes a rough idle; a stuck-closed one raises NOx and can cause spark knock.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a8-006",
+   "q": "A rough idle that smooths out when the PCV valve hose is pinched off most likely indicates:",
+   "choices": [
+    "A bad throttle position sensor",
+    "A stuck-open PCV valve creating a vacuum leak",
+    "Low fuel pressure",
+    "Worn motor mounts"
+   ],
+   "explanation": "If pinching the PCV hose changes idle quality, excess air is entering through the PCV path: a stuck valve or ruptured hose. Replace the valve and inspect the grommet and hoses.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a8-007",
+   "q": "The malfunction indicator lamp flashes while driving under load. A flashing MIL means:",
+   "choices": [
+    "A routine emission reminder",
+    "A loose gas cap",
+    "A misfire severe enough to damage the catalytic converter; reduce load and diagnose soon",
+    "The engine is overheating"
+   ],
+   "explanation": "A flashing MIL signals an active catalyst-damaging misfire: raw fuel is reaching the converter. The driver should ease off, avoid heavy load and have the misfire diagnosed promptly.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a8-008",
+   "q": "A clogged catalytic converter typically causes which symptom set?",
+   "choices": [
+    "Hard starting only",
+    "Rough idle only when cold",
+    "Poor heater output",
+    "Loss of power at higher RPM, possible hissing from the intake, and low exhaust backpressure readings being exceeded"
+   ],
+   "explanation": "A restricted converter chokes exhaust flow, so the engine cannot breathe at speed: power falls off with RPM and backpressure measured at the O2 port or by vacuum decay is excessive.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a8-009",
+   "q": "During a no-start diagnosis, the engine cranks with no spark and no injector pulse. Both systems failing together most often points to:",
+   "choices": [
+    "A common input such as the crankshaft position sensor or its circuit",
+    "Two separate random failures",
+    "A bad fuel pump",
+    "A clogged fuel filter"
+   ],
+   "explanation": "The PCM triggers both spark and injection from crankshaft position information. Losing both at once points to the shared input: the CKP sensor, its wiring, or PCM power and grounds.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a8-010",
+   "q": "A MAF sensor contaminated with dirt will most commonly cause:",
+   "choices": [
+    "No effect until wide-open throttle",
+    "Under-reported airflow, causing lean hesitation and stumble on acceleration",
+    "High idle speed",
+    "A rich condition with black smoke"
+   ],
+   "explanation": "A dirty sensing element responds slowly and reads low, so the PCM injects less fuel than the real airflow needs: hesitation and stumble, worst on tip-in. Careful cleaning with proper MAF cleaner often restores it.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a8-011",
+   "q": "Fuel pressure is within specification at idle but falls steadily under load. The most likely cause is:",
+   "choices": [
+    "A leaking injector",
+    "A stuck-open pressure regulator",
+    "A restricted fuel filter or a weak pump that cannot maintain flow",
+    "A faulty MAP sensor"
+   ],
+   "explanation": "Pressure that holds at low demand but sags under load means delivery volume is short: a plugged filter, a restricted pickup sock or a worn pump. A volume (flow) test confirms it.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 2
+  },
+  {
+   "id": "a8-012",
+   "q": "A vehicle fails an emissions test for high HC and high CO together. This combination indicates:",
+   "choices": [
+    "An EVAP leak",
+    "A lean misfire only",
+    "A dead catalytic converter only",
+    "A rich air-fuel mixture or incomplete combustion"
+   ],
+   "explanation": "High HC is unburned fuel and high CO means incomplete combustion from richness. Together they point to over-fueling (leaking injector, high fuel pressure, false sensor inputs) or ignition misfire.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 3
+  },
+  {
+   "id": "a8-013",
+   "q": "An EVAP large leak code (P0455) is set. The most common cause to check first is:",
+   "choices": [
+    "A loose, missing or incorrectly installed fuel cap",
+    "A cracked charcoal canister",
+    "A failed purge solenoid",
+    "A rusted fuel tank"
+   ],
+   "explanation": "The fuel cap is the most frequent large-leak source: left loose or with a bad seal it vents the tank. Inspect, tighten to clicks, clear the code and retest before deeper smoke testing.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 0
+  },
+  {
+   "id": "a8-014",
+   "q": "A scan tool shows the engine never enters closed loop and coolant temperature reads -40 degrees F on a warm engine. The most likely cause is:",
+   "choices": [
+    "A failed O2 sensor heater",
+    "An open circuit in the coolant temperature (ECT) sensor or its wiring",
+    "A stuck-open thermostat",
+    "Low coolant level"
+   ],
+   "explanation": "A reading of -40 is the default when the sensor circuit is open. The PCM thinks the engine is frozen, stays in open loop and over-fuels. Check the sensor resistance and the connector and wiring.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.",
+   "answer": 1
+  },
+  {
+   "id": "a8-015",
+   "q": "What does a lean air-fuel mixture produce?",
+   "choices": [
+    "Black smoke",
+    "Lower O2",
+    "Higher oxygen content in the exhaust",
+    "More CO"
+   ],
+   "answer": 2,
+   "explanation": "Excess air leaves oxygen.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-016",
+   "q": "A long-term fuel trim of +25 percent suggests:",
+   "choices": [
+    "Rich",
+    "Normal",
+    "Misfire only",
+    "The ECM is adding fuel to compensate for a lean condition"
+   ],
+   "answer": 3,
+   "explanation": "Look for vacuum leaks or low fuel pressure.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-017",
+   "q": "What does an O2 sensor measure?",
+   "choices": [
+    "Oxygen content in exhaust",
+    "Temperature only",
+    "Fuel pressure",
+    "Air flow"
+   ],
+   "answer": 0,
+   "explanation": "It provides feedback for closed-loop control.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-018",
+   "q": "Which sensor measures airflow into the engine?",
+   "choices": [
+    "O2",
+    "MAF sensor",
+    "ECT",
+    "IAT"
+   ],
+   "answer": 1,
+   "explanation": "Mass air flow.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-019",
+   "q": "What is a typical symptom of a clogged catalytic converter?",
+   "choices": [
+    "Better mileage",
+    "Cold start issue",
+    "Loss of power at high rpm",
+    "No effect"
+   ],
+   "answer": 2,
+   "explanation": "Exhaust backpressure restricts flow.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-020",
+   "q": "What does a P0300 code mean?",
+   "choices": [
+    "O2 heater",
+    "Cat efficiency",
+    "EVAP leak",
+    "Random or multiple cylinder misfire"
+   ],
+   "answer": 3,
+   "explanation": "Check ignition and fuel.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-021",
+   "q": "What is the purpose of the EGR valve?",
+   "choices": [
+    "Reduces NOx by recirculating exhaust",
+    "Increases power",
+    "Cools oil",
+    "Pressurizes"
+   ],
+   "answer": 0,
+   "explanation": "Lower combustion temperature.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-022",
+   "q": "What is stoichiometric air-fuel ratio for gasoline?",
+   "choices": [
+    "10 to 1",
+    "14.7 to 1",
+    "12 to 1",
+    "20 to 1"
+   ],
+   "answer": 1,
+   "explanation": "Ideal ratio for catalytic converter efficiency.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-023",
+   "q": "What does a vacuum gauge reading steadily low at idle indicate?",
+   "choices": [
+    "Good valves",
+    "Normal",
+    "A vacuum leak or late timing",
+    "Rich mixture"
+   ],
+   "answer": 2,
+   "explanation": "Normal is about 17 to 21 inHg at sea level.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-024",
+   "q": "Which tool checks fuel pressure?",
+   "choices": [
+    "Vacuum pump",
+    "Multimeter",
+    "Scope only",
+    "Fuel pressure gauge"
+   ],
+   "answer": 3,
+   "explanation": "Compare to specification at the fuel rail.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-025",
+   "q": "What does a crankshaft position sensor tell the PCM?",
+   "choices": [
+    "Engine speed and crank position",
+    "Coolant temp",
+    "Fuel level",
+    "Air flow"
+   ],
+   "answer": 0,
+   "explanation": "The PCM uses it to time spark and injection.",
+   "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed."
+  },
+  {
+   "id": "a8-026",
+   "q": "A scan tool shows short-term fuel trim of +25% and long-term fuel trim of +20% on both banks, and the fuel trims return to normal at 2500 RPM. What is the most likely cause?",
+   "choices": [
+    "An unmetered air leak, such as a vacuum leak, that adds more air at idle than at higher speed",
+    "A fuel injector that leaks fuel into one cylinder after the engine is shut off for this symptom pattern",
+    "A stuck-open EGR valve that adds fuel to the cylinders at a higher speed during a routine inspection",
+    "A plugged catalytic converter that adds heat to the exhaust at high speed in this kind of repair"
+   ],
+   "explanation": "Positive trims mean the module adds fuel for a lean condition. A leak matters most at idle where the leak is large compared with the air flow, and it fades at speed.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
+   "answer": 0
+  },
+  {
+   "id": "a8-027",
+   "q": "An EVAP system sets a small leak code. Which test is best suited for finding the leak source?",
+   "choices": [
+    "A compression test on each cylinder with the throttle held wide open during a routine inspection in this kind of repair",
+    "A smoke machine applied at the service port with low pressure, then looking for smoke at the leak",
+    "A fuel pressure test with a gauge connected to the fuel rail at idle in this kind of repair on most late-model vehicles",
+    "An ignition coil resistance test with a digital multimeter on each coil on most late-model vehicles"
+   ],
+   "explanation": "A smoke machine puts a visible vapor into the sealed EVAP system at very low pressure, so even a small leak at a cap, hose or valve shows.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
+   "answer": 1
+  },
+  {
+   "id": "a8-028",
+   "q": "A scan tool shows the upstream oxygen sensor switching rapidly between rich and lean, but the downstream sensor stays almost flat. What does it show?",
+   "choices": [
+    "A failed downstream sensor, because a good sensor should switch as quickly as the upstream one in this kind of repair",
+    "A misfire in one cylinder, since a flat signal always shows a cylinder that has lost spark on most late-model vehicles",
+    "A catalytic converter that is storing oxygen as expected, because the downstream signal is steady",
+    "A leaking intake manifold gasket, since the sensor is flat when a vacuum leak is present under normal operating conditions"
+   ],
+   "explanation": "The upstream sensor cycles as the module adjusts the mixture. A working catalyst smooths the oxygen content, so the downstream sensor stays mostly steady.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
+   "answer": 2
+  },
+  {
+   "id": "a8-029",
+   "q": "A vehicle has a misfire code for a single cylinder. Spark is present, and swapping the coil and plug does not move the misfire. What should be tested next?",
+   "choices": [
+    "The alternator output, because charging voltage affects only one cylinder on most late-model vehicles",
+    "The brake booster vacuum hose, since it can disable a single cylinder under normal operating conditions",
+    "The transmission range sensor, because it can stop one injector from pulsing in typical shop practice",
+    "The fuel injector operation and cylinder compression, to find a fuel or mechanical cause"
+   ],
+   "explanation": "With spark confirmed and the misfire staying with the cylinder, the remaining basics are fuel delivery by the injector and the mechanical condition shown by compression.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
+   "answer": 3
+  },
+  {
+   "id": "a8-030",
+   "q": "What does a catalyst efficiency code (such as P0420) mean when the engine runs well and has no misfire?",
+   "choices": [
+    "The downstream oxygen sensor is reading too much like the upstream sensor, so the catalyst is not storing oxygen well",
+    "The upstream sensor is stuck at a steady lean value and the module cannot control the fuel under normal operating conditions",
+    "The fuel pressure regulator is leaking fuel into the manifold, and the converter is overheating in typical shop practice",
+    "The thermostat is stuck open and the engine does not reach the temperature to enable the monitor for this symptom pattern"
+   ],
+   "explanation": "The monitor compares the two sensors. A catalyst that works holds oxygen, so the rear signal is flat. A rear signal that mirrors the front shows lost efficiency; check for exhaust leaks and rule out sensor faults first.",
+   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
+   "answer": 0
+  }
+ ]
 }
