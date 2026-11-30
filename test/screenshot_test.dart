@@ -87,21 +87,13 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{
-      for (var i = 1; i <= 22; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1, 'ab-003': 1, 'ab-004': 1,
-    };
-    final demoCorrect = <String, int>{
-      for (var i = 1; i <= 18; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1,
-    };
+    final demoAttempts = <String, int>{'a1-001': 1, 'a2-001': 1, 'a3-001': 1, 'a4-001': 1, 'a5-001': 1, 'a6-001': 1, 'a7-001': 1, 'a8-001': 1, 'a1-002': 1, 'a2-002': 1, 'a3-002': 1, 'a4-002': 1, 'a5-002': 1, 'a6-002': 1, 'a7-002': 1, 'a8-002': 1, 'a1-003': 1, 'a2-003': 1, 'a3-003': 1, 'a4-003': 1, 'a5-003': 1, 'a6-003': 1, 'a7-003': 1, 'a8-003': 1, 'a1-004': 1, 'a2-004': 1};
+    final demoCorrect = <String, int>{'a1-001': 1, 'a2-001': 1, 'a3-001': 1, 'a4-001': 1, 'a5-001': 1, 'a6-001': 1, 'a7-001': 1, 'a8-001': 1, 'a1-002': 1, 'a2-002': 1, 'a3-002': 1, 'a4-002': 1, 'a5-002': 1, 'a6-002': 1, 'a7-002': 1, 'a8-002': 1, 'a1-003': 1, 'a2-003': 1, 'a3-003': 1};
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'gk-020': 0, 'gk-021': 0},
+        'missedStreak': {'a3-004': 0, 'a4-004': 0},
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
