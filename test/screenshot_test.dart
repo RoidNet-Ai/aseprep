@@ -6,6 +6,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:aseprep/core/l10n/strings.dart';
 import 'package:aseprep/features/exam/exam_page.dart';
 import 'package:aseprep/features/home/home_page.dart';
 import 'package:aseprep/features/quiz/quiz_page.dart';
@@ -168,7 +169,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'HazMat (H)',
+                  title: Strings.debugTable[lang]!['cat_a6']!,
                   questions: hq,
                   mode: QuizMode.practice,
                   categoryId: 'cardiology')),
@@ -193,7 +194,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'A1 Engine Repair',
+                  title: Strings.debugTable[lang]!['cat_a6']!,
                   questions: dq,
                   mode: QuizMode.practice,
                   categoryId: 'daily')),
