@@ -376,6 +376,32 @@
       "explanation": "A ratio code shows the slip between input and output speed. Verify the basics and measure pressure and solenoid operation before spending on parts.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a2-030",
+      "q": "Automatic transmission fluid that is dark with a burnt smell most likely indicates:",
+      "choices": [
+        "Normal fluid condition",
+        "Water contamination",
+        "Overheated fluid from slipping or severe service",
+        "Too much new fluid"
+      ],
+      "answer": 2,
+      "explanation": "Dark, burnt-smelling ATF points to overheating from slipping clutches or severe service; the unit needs diagnosis.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.; ASE Official Study Guide, A2 task list"
+    },
+    {
+      "id": "a2-031",
+      "q": "The torque converter in an automatic transmission:",
+      "choices": [
+        "Locks the engine to the driveshaft at all times",
+        "Holds the vehicle stationary",
+        "Shifts the planetary gears",
+        "Transfers and multiplies engine torque through fluid coupling"
+      ],
+      "answer": 3,
+      "explanation": "The converter couples engine to transmission through fluid and multiplies torque at low speeds.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.; ASE Official Study Guide, A2 task list"
     }
   ]
 }

@@ -389,6 +389,32 @@
       "explanation": "A spongy pedal with poor release points to air or an internal leak in the hydraulic circuit. Bleed or replace the leaking component.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a3-031",
+      "q": "A slipping clutch typically shows which symptom?",
+      "choices": [
+        "The pedal sticks to the floor",
+        "Grinding only when the engine is off",
+        "Engine RPM rises without a matching increase in road speed",
+        "The vehicle will not start"
+      ],
+      "answer": 2,
+      "explanation": "With a slipping clutch the engine revs climb while vehicle speed does not, worst in higher gears under load.",
+      "source": "Halderman, Automotive Technology, 6th ed.; ASE Official Study Guide, A3 task list"
+    },
+    {
+      "id": "a3-032",
+      "q": "A growling noise heard only while the clutch pedal is pressed down usually comes from the:",
+      "choices": [
+        "Pilot bearing",
+        "Flywheel ring gear",
+        "Input shaft gear",
+        "Release (throwout) bearing"
+      ],
+      "answer": 3,
+      "explanation": "The release bearing spins only when the pedal is depressed, so its noise appears with pedal application.",
+      "source": "Halderman, Automotive Technology, 6th ed.; ASE Official Study Guide, A3 task list"
     }
   ]
 }

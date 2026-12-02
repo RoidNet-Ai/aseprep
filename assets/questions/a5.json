@@ -389,6 +389,32 @@
       "explanation": "As the lining wears, the adjuster takes up the clearance, usually when the vehicle is braked while backing, so the pedal does not drop lower over time.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a5-031",
+      "q": "The purpose of the antilock brake system (ABS) is to:",
+      "choices": [
+        "Shorten every stop",
+        "Increase brake pad life",
+        "Prevent wheel lockup so steering control is kept during hard braking",
+        "Replace the parking brake"
+      ],
+      "answer": 2,
+      "explanation": "ABS modulates hydraulic pressure to keep wheels rotating, preserving steering control in panic stops.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.; ASE Official Study Guide, A5 task list"
+    },
+    {
+      "id": "a5-032",
+      "q": "A spongy brake pedal with normal fluid level most likely indicates:",
+      "choices": [
+        "Worn front pads",
+        "Glazed rotors",
+        "A stuck parking brake",
+        "Air in the hydraulic system"
+      ],
+      "answer": 3,
+      "explanation": "Air compresses unlike brake fluid, so a soft, spongy pedal means the system needs bleeding.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.; ASE Official Study Guide, A5 task list"
     }
   ]
 }

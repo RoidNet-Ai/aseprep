@@ -389,6 +389,32 @@
       "explanation": "The monitor compares the two sensors. A catalyst that works holds oxygen, so the rear signal is flat. A rear signal that mirrors the front shows lost efficiency; check for exhaust leaks and rule out sensor faults first.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A8 task list; ase.com",
       "answer": 0
+    },
+    {
+      "id": "a8-031",
+      "q": "A flashing malfunction indicator lamp (check-engine light) means:",
+      "choices": [
+        "The gas cap is loose",
+        "A scheduled service is due",
+        "An active misfire severe enough to damage the catalytic converter",
+        "The battery was recently replaced"
+      ],
+      "answer": 2,
+      "explanation": "A flashing MIL signals a catalyst-damaging misfire; reduce load and diagnose immediately.",
+      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.; ASE Official Study Guide, A8 task list"
+    },
+    {
+      "id": "a8-032",
+      "q": "A heated oxygen sensor signal that switches rapidly between rich and lean in closed loop indicates:",
+      "choices": [
+        "A failed sensor",
+        "Low fuel pressure",
+        "A vacuum leak only",
+        "Normal closed-loop fuel control"
+      ],
+      "answer": 3,
+      "explanation": "The PCM trims fuel around stoichiometric, so a healthy upstream O2 sensor toggles between rich and lean.",
+      "source": "Halderman, Advanced Engine Performance Diagnosis, 7th ed.; ASE Official Study Guide, A8 task list"
     }
   ]
 }

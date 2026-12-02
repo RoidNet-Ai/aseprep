@@ -376,6 +376,32 @@
       "explanation": "The blend door moves to send more or less air through the heater core so the discharge temperature follows the control setting.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A7 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a7-030",
+      "q": "The desiccant inside a receiver/drier or accumulator is used to:",
+      "choices": [
+        "Filter compressor oil",
+        "Raise system pressure",
+        "Absorb moisture from the refrigerant",
+        "Muffle compressor noise"
+      ],
+      "answer": 2,
+      "explanation": "The desiccant bag absorbs moisture so it cannot freeze at the expansion device or corrode components.",
+      "source": "Duffy, Modern Automotive Technology, 9th ed.; ASE Official Study Guide, A7 task list"
+    },
+    {
+      "id": "a7-031",
+      "q": "The most common cause of poor cooling with both gauges reading low on an AC system is:",
+      "choices": [
+        "An overcharged system",
+        "A new condenser",
+        "A stuck-open thermostat",
+        "A low refrigerant charge"
+      ],
+      "answer": 3,
+      "explanation": "Low-side and high-side pressures both low with weak cooling points to undercharge; leak-test before recharging.",
+      "source": "Duffy, Modern Automotive Technology, 9th ed.; ASE Official Study Guide, A7 task list"
     }
   ]
 }

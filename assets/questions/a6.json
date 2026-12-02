@@ -376,6 +376,32 @@
       "explanation": "A running system should show a voltage clearly above battery rest voltage, usually about 13.5 to 14.8 V. A value below rest voltage means the battery is discharging.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a6-030",
+      "q": "A fully charged 12-volt lead-acid battery at rest should measure about:",
+      "choices": [
+        "11.4 volts",
+        "12.6 volts",
+        "13.8 volts",
+        "14.8 volts"
+      ],
+      "answer": 1,
+      "explanation": "A rested, fully charged battery reads about 12.6 volts; 12.4 is roughly 75 percent charged.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.; ASE Official Study Guide, A6 task list"
+    },
+    {
+      "id": "a6-031",
+      "q": "Slow cranking with dim lights and heavily corroded battery terminals is most likely caused by:",
+      "choices": [
+        "A weak ignition coil",
+        "High resistance at the battery connections",
+        "A faulty alternator diode",
+        "Worn starter brushes only"
+      ],
+      "answer": 1,
+      "explanation": "Corroded, loose terminals add resistance and starve the starter of current; clean and tighten them first.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.; ASE Official Study Guide, A6 task list"
     }
   ]
 }

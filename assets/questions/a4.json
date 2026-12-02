@@ -363,6 +363,32 @@
       "explanation": "Electric systems use no hydraulic fluid. Codes, supply voltage and sensor data narrow the fault before parts are replaced.",
       "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A4 task list; ase.com",
       "answer": 3
+    },
+    {
+      "id": "a4-029",
+      "q": "Cupped or scalloped tire wear most often indicates:",
+      "choices": [
+        "Overinflation",
+        "Excessive camber",
+        "Worn shock absorbers or struts",
+        "Underinflation"
+      ],
+      "answer": 2,
+      "explanation": "Worn dampers let the tire bounce, wearing it in cups or scallops around the tread.",
+      "source": "Halderman, Suspension and Steering (A4) ASE Series; ASE Official Study Guide, A4 task list"
+    },
+    {
+      "id": "a4-030",
+      "q": "Foaming power steering fluid with a moaning noise usually means:",
+      "choices": [
+        "The fluid is too thick",
+        "The belt is new",
+        "The pump pressure is too high",
+        "Air is entering the system, often from low fluid"
+      ],
+      "answer": 3,
+      "explanation": "Aeration from a low reservoir or a suction leak makes the fluid foam and the pump moan.",
+      "source": "Halderman, Suspension and Steering (A4) ASE Series; ASE Official Study Guide, A4 task list"
     }
   ]
 }

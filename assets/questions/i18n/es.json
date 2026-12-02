@@ -233,5 +233,21 @@
   "a8-027": "Una máquina de humo introduce vapor visible en el sistema EVAP sellado a muy baja presión, y hasta una fuga pequeña en tapón, manguera o válvula se ve.",
   "a8-028": "El sensor anterior oscila mientras el módulo ajusta la mezcla. Un catalizador que funciona suaviza el oxígeno, y el sensor posterior se mantiene casi estable.",
   "a8-029": "Con la chispa confirmada y la falla en el mismo cilindro, lo básico restante es el combustible del inyector y la condición mecánica que muestra la compresión.",
-  "a8-030": "El monitor compara ambos sensores. Un catalizador sano retiene oxígeno y la señal trasera es plana. Si la trasera imita la delantera, hay pérdida de eficiencia; se descartan fugas de escape y fallas de sensores."
+  "a8-030": "El monitor compara ambos sensores. Un catalizador sano retiene oxígeno y la señal trasera es plana. Si la trasera imita la delantera, hay pérdida de eficiencia; se descartan fugas de escape y fallas de sensores.",
+  "a1-031": "Empiece siempre por lo básico: el nivel bajo o el aceite aireado es la causa más común de baja presión y ruido de taqués.",
+  "a1-032": "El humo azul indica aceite quemándose por aros o retenes de válvula gastados; el blanco sugiere refrigerante y el negro mezcla rica.",
+  "a2-030": "El ATF oscuro con olor a quemado indica sobrecalentamiento por embragues patinando o servicio severo; la unidad necesita diagnóstico.",
+  "a2-031": "El convertidor acopla el motor a la transmisión mediante fluido y multiplica el par a bajas velocidades.",
+  "a3-031": "Con un embrague patinando las RPM suben sin que aumente la velocidad, sobre todo en marchas altas bajo carga.",
+  "a3-032": "El cojinete de empuje gira solo al pisar el pedal, así que su ruido aparece al aplicarlo.",
+  "a4-029": "Los amortiguadores gastados dejan rebotar el neumático y lo desgastan en copas alrededor de la banda.",
+  "a4-030": "La aireación por nivel bajo o una fuga de aspiración hace espumar el fluido y gemir la bomba.",
+  "a5-031": "El ABS modula la presión hidráulica para mantener las ruedas girando y conservar el control de la dirección en frenadas fuertes.",
+  "a5-032": "El aire se comprime a diferencia del líquido de frenos, así que un pedal esponjoso indica que hay que purgar el sistema.",
+  "a6-030": "Una batería descansada y cargada a fondo marca unos 12.6 voltios; 12.4 equivale aproximadamente al 75 por ciento.",
+  "a6-031": "Los bornes corroídos y flojos añaden resistencia y privan de corriente al motor de arranque; límpielos y apriételos primero.",
+  "a7-030": "El desecante absorbe la humedad para que no se congele en la válvula de expansión ni corroa los componentes.",
+  "a7-031": "Presiones bajas en ambos lados con enfriamiento débil indican carga baja de refrigerante; busque fugas antes de recargar.",
+  "a8-031": "Un testigo parpadeante indica un fallo de encendido que daña el catalizador; reduzca carga y diagnostique de inmediato.",
+  "a8-032": "La PCM ajusta el combustible alrededor del punto estequiométrico, así que un sensor de O2 sano oscila entre rico y pobre."
 }
