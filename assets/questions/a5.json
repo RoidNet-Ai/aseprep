@@ -1,394 +1,394 @@
 {
- "questions": [
-  {
-   "id": "a5-001",
-   "q": "A brake pedal that sinks slowly to the floor while held at a stop, with no external leaks found, most likely indicates:",
-   "choices": [
-    "An internal leak past the master cylinder primary seals",
-    "Air in the lines that compresses and lets the pedal slowly fall at a stop",
-    "A leaking caliper piston seal",
-    "A faulty proportioning valve"
-   ],
-   "explanation": "A pedal that fades under steady pressure without fluid loss is bypassing the master cylinder seals internally. External leaks would show wetness and a dropping reservoir level.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a5-002",
-   "q": "A spongy brake pedal with excessive travel that improves when pumped most likely indicates:",
-   "choices": [
-    "Worn wheel bearings that allow the rotor to push the pads back each time",
-    "Air in the hydraulic system",
-    "A glazed rotor",
-    "A weak vacuum booster"
-   ],
-   "explanation": "Air compresses, giving a springy, low pedal that firms up with pumping as the air is compressed into a smaller volume. Bleeding the system in the correct sequence restores a firm pedal.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a5-003",
-   "q": "A hard brake pedal with poor stopping power, with the engine running, most likely indicates:",
-   "choices": [
-    "Worn pads that make the pedal travel farther and feel soft at the top",
-    "A master cylinder leak",
-    "A failed vacuum booster or its vacuum supply",
-    "Contaminated fluid"
-   ],
-   "explanation": "A hard pedal means the driver is supplying all the force: the booster is not assisting. Check engine vacuum, the booster check valve and hose before condemning the booster.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a5-004",
-   "q": "What is the purpose of the brake proportioning valve?",
-   "choices": [
-    "Operate the parking brake",
-    "Boost pedal effort",
-    "Hold pressure after a leak so the car can still stop with one circuit and a failed hose",
-    "Reduce rear brake hydraulic pressure during hard stops to help prevent rear wheel lockup"
-   ],
-   "explanation": "Under hard braking weight transfers forward, unloading the rear tires. The proportioning valve limits rear pressure rise so the rear wheels do not lock before the fronts.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a5-005",
-   "q": "Brake pedal pulsation during moderate stops, with no ABS activation, most commonly results from:",
-   "choices": [
-    "Disc thickness variation (rotor thickness unevenness) causing the pads to move in and out",
-    "Air in the lines that makes the pedal pulse and drop with each stop",
-    "Worn drum hardware",
-    "A weak booster"
-   ],
-   "explanation": "Lateral runout worn into uneven rotor thickness pushes the pistons in and out each revolution, pulsing the pedal. Measuring thickness at several points confirms it; machining or replacement corrects it.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a5-006",
-   "q": "What does the ABS do during a panic stop on a slippery surface?",
-   "choices": [
-    "Disables the base brakes whenever it detects that a wheel is slipping on the surface",
-    "Cycles hydraulic pressure at a locking wheel so the tire keeps rolling and steering control is retained",
-    "Locks all four wheels evenly",
-    "Increases pedal force"
-   ],
-   "explanation": "ABS monitors wheel speeds and holds, releases and reapplies pressure at any wheel about to lock. Rolling tires retain lateral grip, so the driver can steer during maximum braking.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a5-007",
-   "q": "An ABS warning lamp is on and base braking is normal. The first diagnostic step is to:",
-   "choices": [
-    "Bleed the brakes at all four wheels before reading any codes from the module",
-    "Replace the ABS hydraulic unit",
-    "Retrieve ABS diagnostic trouble codes with a scan tool",
-    "Replace all four wheel speed sensors"
-   ],
-   "explanation": "The amber ABS lamp means the module detected a fault and disabled ABS; the base brakes still work. Reading codes directs the diagnosis instead of replacing parts blindly.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a5-008",
-   "q": "A wheel speed sensor code is set. The sensor reads open circuit on an ohmmeter. This indicates:",
-   "choices": [
-    "A module failure, because the ECU has lost contact with the sensor wiring",
-    "A tone ring problem",
-    "Normal sensor condition",
-    "A failed sensor requiring replacement"
-   ],
-   "explanation": "A passive wheel speed sensor is a coil; an open circuit reading means the winding is broken, so the sensor cannot generate its signal. Also inspect the wiring and connector before replacing.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a5-009",
-   "q": "Front brakes that drag and get hot on both sides after a short drive, with a pedal that gets higher and harder, most likely result from:",
-   "choices": [
-    "A blocked compensating/vent port in the master cylinder trapping pressure",
-    "Collapsed flex hoses to both calipers, which would not release pressure on both sides",
-    "Worn rotors",
-    "A weak booster"
-   ],
-   "explanation": "If the vent port is blocked (often by swollen seals from petroleum-contaminated fluid), heat-expanded fluid cannot return to the reservoir, building pressure that applies the brakes by itself.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a5-010",
-   "q": "When measuring a brake rotor, the specification that determines whether it can be machined is:",
-   "choices": [
-    "Runout only, measured with a dial indicator at the rotor outer edge",
-    "Minimum thickness after machining, which must be above the discard specification stamped on the rotor",
-    "Surface finish only",
-    "Vent width"
-   ],
-   "explanation": "A rotor must have enough material that after machining it stays above the discard (minimum) thickness. Below that it cannot absorb heat safely and must be replaced.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a5-011",
-   "q": "A grinding metal-on-metal noise when braking most likely indicates:",
-   "choices": [
-    "Normal pad break-in that goes away after the first few hundred stops",
-    "Glazed pads",
-    "Pads worn to the backing plates contacting the rotor",
-    "A stone trapped in the splash shield"
-   ],
-   "explanation": "Continuous grinding means the friction material is gone and the steel backing plate is cutting into the rotor. The rotors usually need machining or replacement along with the pads.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a5-012",
-   "q": "Rear drum brakes with a low pedal that firms up after adjusting the star wheel indicate the cause was:",
-   "choices": [
-    "A leaking wheel cylinder that lets fluid out onto the shoes and the drum surface",
-    "A faulty metering valve",
-    "Air in the front circuit",
-    "Excessive shoe-to-drum clearance from worn shoes and failed self-adjusters"
-   ],
-   "explanation": "Worn rear shoes increase clearance, so more pedal travel is needed before the shoes touch the drums. Adjusting restores pedal height; the self-adjusters must then be serviced so they keep the adjustment.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a5-013",
-   "q": "Why must brake fluid be kept sealed and fresh when bleeding brakes?",
-   "choices": [
-    "Brake fluid is hygroscopic and absorbs moisture, lowering its boiling point and promoting corrosion",
-    "It evaporates quickly when exposed to air, which leaves the system low on fluid",
-    "It loses its color",
-    "It becomes too thick"
-   ],
-   "explanation": "DOT 3 and DOT 4 fluids absorb water from the air. Water lowers the boiling point, risking vapor lock and pedal loss under hard braking, and corrodes internal components.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a5-014",
-   "q": "A vehicle pulls left when braking after a new right-front flex hose was installed. The hose was twisted during installation. The pull indicates:",
-   "choices": [
-    "The new hose is the wrong length only, which has no effect on pressure delivery",
-    "The twisted hose restricts pressure to the right caliper, so the left brake does more work",
-    "The left caliper is seized",
-    "Air entered only the left circuit"
-   ],
-   "explanation": "A kinked or internally collapsed hose acts like a restriction, reducing pressure on that side. The opposite side brakes harder and the car pulls toward the working side.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a5-015",
-   "q": "What causes a spongy brake pedal?",
-   "choices": [
-    "A bad alternator that drains the system voltage during every stop",
-    "Worn tires",
-    "Air in the hydraulic system",
-    "Low coolant"
-   ],
-   "answer": 2,
-   "explanation": "Air compresses, so bleed the brakes.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-016",
-   "q": "What is the correct brake bleeding order for most vehicles?",
-   "choices": [
-    "Closest first",
-    "Random order, because the sequence has no effect on bleeding the hydraulic circuit",
-    "Front first always",
-    "Farthest wheel from the master cylinder first, per manufacturer"
-   ],
-   "answer": 3,
-   "explanation": "Follow service information.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-017",
-   "q": "What fluid type is typical for most vehicles?",
-   "choices": [
-    "DOT 3 or DOT 4 as specified",
-    "ATF from the transmission, because it is a petroleum-based hydraulic fluid",
-    "Engine oil",
-    "Water"
-   ],
-   "answer": 0,
-   "explanation": "Brake fluid is hygroscopic.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-018",
-   "q": "What does a pulsating brake pedal usually indicate?",
-   "choices": [
-    "Air in the lines that has entered through a loose bleeder screw",
-    "Warped or uneven rotor thickness or runout",
-    "Bad master",
-    "Low fluid"
-   ],
-   "answer": 1,
-   "explanation": "Check lateral runout and thickness variation.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-019",
-   "q": "What does the proportioning valve do?",
-   "choices": [
-    "Increases pedal travel by adding fluid volume to the rear circuit",
-    "Releases",
-    "Balances front and rear brake pressure",
-    "Stores"
-   ],
-   "answer": 2,
-   "explanation": "It limits rear pressure during hard braking.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-020",
-   "q": "What does ABS do?",
-   "choices": [
-    "Increases stopping force",
-    "Steers",
-    "Reduces fuel",
-    "Prevents wheel lockup"
-   ],
-   "answer": 3,
-   "explanation": "It rapidly modulates pressure.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-021",
-   "q": "Which sensor input does ABS rely on?",
-   "choices": [
-    "Wheel speed sensors",
-    "O2 sensor on the exhaust",
-    "MAP",
-    "TPS"
-   ],
-   "answer": 0,
-   "explanation": "Compares wheel speeds.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-022",
-   "q": "Brake fluid level drops steadily but no external leak. Likely cause:",
-   "choices": [
-    "Normal wear of the pads that lowers the level as the caliper pistons extend",
-    "Internal master cylinder leak or leaking into booster",
-    "Bad bulb",
-    "Worn pads"
-   ],
-   "answer": 1,
-   "explanation": "Pad wear lowers level slightly but check.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-023",
-   "q": "What is the purpose of a brake booster?",
-   "choices": [
-    "Steers the front wheels when the pedal is pressed during hard stops",
-    "Cools",
-    "Increases pedal force using vacuum or hydraulic assist",
-    "Lubricates"
-   ],
-   "answer": 2,
-   "explanation": "Loss of assist makes the pedal hard.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-024",
-   "q": "What is brake fade?",
-   "choices": [
-    "Air",
-    "Squeal from the pads when they are cold and the rotors are damp",
-    "Pulsation",
-    "Loss of braking from overheating"
-   ],
-   "answer": 3,
-   "explanation": "Heat reduces friction.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-025",
-   "q": "What is the purpose of the brake caliper?",
-   "choices": [
-    "Squeezes the pads against the rotor",
-    "Stores fluid for the wheel cylinders and the hydraulic circuit",
-    "Cools rotor",
-    "Senses speed"
-   ],
-   "answer": 0,
-   "explanation": "Hydraulic pressure moves the caliper piston.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-026",
-   "q": "Which brake type is common on rear axles of older cars?",
-   "choices": [
-    "Disc brakes only, with no parking brake mechanism fitted",
-    "Drum brakes",
-    "Band",
-    "Air"
-   ],
-   "answer": 1,
-   "explanation": "Shoes press outward against a drum.",
-   "source": "Halderman, Automotive Brake Systems, 7th ed."
-  },
-  {
-   "id": "a5-027",
-   "q": "A brake rotor has lateral runout above the specification and the driver feels pedal pulsation. What is the correct explanation for the pulsation?",
-   "choices": [
-    "The runout causes uneven pad contact that wears thickness variation into the rotor over time",
-    "The runout lowers the brake fluid boiling point and makes the pedal softer at each stop for this symptom pattern",
-    "The runout increases the master cylinder bore size and the pressure in the lines during a routine inspection",
-    "The runout causes the ABS to apply the brake at every wheel as the pedal is pressed in this kind of repair"
-   ],
-   "explanation": "Excess runout makes the pad touch the rotor at one spot each revolution, which wears thickness variation that the driver feels as pulsation.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
-   "answer": 0
-  },
-  {
-   "id": "a5-028",
-   "q": "What is the correct way to check brake fluid for contamination or moisture?",
-   "choices": [
-    "Judge only by color, since fluid that looks clear is always within the moisture specification during a routine inspection",
-    "Test with a moisture test strip or a boiling point tester and compare the result with the fluid specification",
-    "Smell the reservoir cap for a burnt odor and keep the fluid if no odor is present in this kind of repair on most late-model vehicles",
-    "Compare the reservoir level against the maximum line and treat a full reservoir as good fluid on most late-model vehicles"
-   ],
-   "explanation": "Brake fluid absorbs moisture over time and lowers its boiling point. Color alone is not reliable, so a strip or tester gives a real measurement.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
-   "answer": 1
-  },
-  {
-   "id": "a5-029",
-   "q": "An ABS warning light is on and a scan tool shows a wheel speed sensor circuit code for one wheel. What is the best first check?",
-   "choices": [
-    "Replace the ABS hydraulic unit first because a sensor code always means the pump motor has failed in this kind of repair",
-    "Bleed the entire brake system, because air in the lines sets a wheel speed sensor code on most late-model vehicles",
-    "Inspect the sensor, its wiring and connector, the tone ring and the air gap on that wheel before replacing parts",
-    "Replace the brake pads on all four wheels to reset the sensor reading in the control module under normal operating conditions"
-   ],
-   "explanation": "Wheel speed sensor codes usually come from damaged wiring, a dirty or cracked tone ring, a wrong air gap or a failed sensor. The wheel end is checked first.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
-   "answer": 2
-  },
-  {
-   "id": "a5-030",
-   "q": "On a drum brake, what does the self-adjuster do?",
-   "choices": [
-    "It raises the line pressure sent to the wheel cylinder whenever the pedal is released quickly on most late-model vehicles",
-    "It locks the shoes against the drum whenever the engine is shut off for a long period under normal operating conditions",
-    "It cools the drum by pulling outside air across the shoes during each stop in typical shop practice for this symptom pattern",
-    "It keeps the shoe-to-drum clearance within limits as the lining wears so pedal travel stays consistent"
-   ],
-   "explanation": "As the lining wears, the adjuster takes up the clearance, usually when the vehicle is braked while backing, so the pedal does not drop lower over time.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
-   "answer": 3
-  }
- ]
+  "questions": [
+    {
+      "id": "a5-001",
+      "q": "A brake pedal that sinks slowly to the floor while held at a stop, with no external leaks found, most likely indicates:",
+      "choices": [
+        "An internal leak past the master cylinder primary seals",
+        "Air in the lines that compresses and lets the pedal slowly fall at a stop",
+        "A leaking caliper piston seal",
+        "A faulty proportioning valve"
+      ],
+      "explanation": "A pedal that fades under steady pressure without fluid loss is bypassing the master cylinder seals internally. External leaks would show wetness and a dropping reservoir level.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a5-002",
+      "q": "A spongy brake pedal with excessive travel that improves when pumped most likely indicates:",
+      "choices": [
+        "Worn wheel bearings that allow the rotor to push the pads back each time",
+        "Air in the hydraulic system",
+        "A glazed rotor",
+        "A weak vacuum booster"
+      ],
+      "explanation": "Air compresses, giving a springy, low pedal that firms up with pumping as the air is compressed into a smaller volume. Bleeding the system in the correct sequence restores a firm pedal.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a5-003",
+      "q": "A hard brake pedal with poor stopping power, with the engine running, most likely indicates:",
+      "choices": [
+        "Worn pads that make the pedal travel farther and feel soft at the top",
+        "A master cylinder leak",
+        "A failed vacuum booster or its vacuum supply",
+        "Contaminated fluid"
+      ],
+      "explanation": "A hard pedal means the driver is supplying all the force: the booster is not assisting. Check engine vacuum, the booster check valve and hose before condemning the booster.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a5-004",
+      "q": "What is the purpose of the brake proportioning valve?",
+      "choices": [
+        "Operate the parking brake",
+        "Boost pedal effort",
+        "Hold pressure after a leak so the car can still stop with one circuit and a failed hose",
+        "Reduce rear brake hydraulic pressure during hard stops to help prevent rear wheel lockup"
+      ],
+      "explanation": "Under hard braking weight transfers forward, unloading the rear tires. The proportioning valve limits rear pressure rise so the rear wheels do not lock before the fronts.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a5-005",
+      "q": "Brake pedal pulsation during moderate stops, with no ABS activation, most commonly results from:",
+      "choices": [
+        "Disc thickness variation (rotor thickness unevenness) causing the pads to move in and out",
+        "Air in the lines that makes the pedal pulse and drop with each stop",
+        "Worn drum hardware",
+        "A weak booster"
+      ],
+      "explanation": "Lateral runout worn into uneven rotor thickness pushes the pistons in and out each revolution, pulsing the pedal. Measuring thickness at several points confirms it; machining or replacement corrects it.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a5-006",
+      "q": "What does the ABS do during a panic stop on a slippery surface?",
+      "choices": [
+        "Disables the base brakes whenever it detects that a wheel is slipping on the surface",
+        "Cycles hydraulic pressure at a locking wheel so the tire keeps rolling and steering control is retained",
+        "Locks all four wheels evenly",
+        "Increases pedal force"
+      ],
+      "explanation": "ABS monitors wheel speeds and holds, releases and reapplies pressure at any wheel about to lock. Rolling tires retain lateral grip, so the driver can steer during maximum braking.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a5-007",
+      "q": "An ABS warning lamp is on and base braking is normal. The first diagnostic step is to:",
+      "choices": [
+        "Bleed the brakes at all four wheels before reading any codes from the module",
+        "Replace the ABS hydraulic unit",
+        "Retrieve ABS diagnostic trouble codes with a scan tool",
+        "Replace all four wheel speed sensors"
+      ],
+      "explanation": "The amber ABS lamp means the module detected a fault and disabled ABS; the base brakes still work. Reading codes directs the diagnosis instead of replacing parts blindly.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a5-008",
+      "q": "A wheel speed sensor code is set. The sensor reads open circuit on an ohmmeter. This indicates:",
+      "choices": [
+        "A module failure, because the ECU has lost contact with the sensor wiring",
+        "A tone ring problem",
+        "Normal sensor condition",
+        "A failed sensor requiring replacement"
+      ],
+      "explanation": "A passive wheel speed sensor is a coil; an open circuit reading means the winding is broken, so the sensor cannot generate its signal. Also inspect the wiring and connector before replacing.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a5-009",
+      "q": "Front brakes that drag and get hot on both sides after a short drive, with a pedal that gets higher and harder, most likely result from:",
+      "choices": [
+        "A blocked compensating/vent port in the master cylinder trapping pressure",
+        "Collapsed flex hoses to both calipers, which would not release pressure on both sides",
+        "Worn rotors",
+        "A weak booster"
+      ],
+      "explanation": "If the vent port is blocked (often by swollen seals from petroleum-contaminated fluid), heat-expanded fluid cannot return to the reservoir, building pressure that applies the brakes by itself.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a5-010",
+      "q": "When measuring a brake rotor, the specification that determines whether it can be machined is:",
+      "choices": [
+        "Runout only, measured with a dial indicator at the rotor outer edge",
+        "Minimum thickness after machining, which must be above the discard specification stamped on the rotor",
+        "Surface finish only",
+        "Vent width"
+      ],
+      "explanation": "A rotor must have enough material that after machining it stays above the discard (minimum) thickness. Below that it cannot absorb heat safely and must be replaced.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a5-011",
+      "q": "A grinding metal-on-metal noise when braking most likely indicates:",
+      "choices": [
+        "Normal pad break-in that goes away after the first few hundred stops",
+        "Glazed pads",
+        "Pads worn to the backing plates contacting the rotor",
+        "A stone trapped in the splash shield"
+      ],
+      "explanation": "Continuous grinding means the friction material is gone and the steel backing plate is cutting into the rotor. The rotors usually need machining or replacement along with the pads.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a5-012",
+      "q": "Rear drum brakes with a low pedal that firms up after adjusting the star wheel indicate the cause was:",
+      "choices": [
+        "A leaking wheel cylinder that lets fluid out onto the shoes and the drum surface",
+        "A faulty metering valve",
+        "Air in the front circuit",
+        "Excessive shoe-to-drum clearance from worn shoes and failed self-adjusters"
+      ],
+      "explanation": "Worn rear shoes increase clearance, so more pedal travel is needed before the shoes touch the drums. Adjusting restores pedal height; the self-adjusters must then be serviced so they keep the adjustment.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a5-013",
+      "q": "Why must brake fluid be kept sealed and fresh when bleeding brakes?",
+      "choices": [
+        "Brake fluid is hygroscopic and absorbs moisture, lowering its boiling point and promoting corrosion",
+        "It evaporates quickly when exposed to air, which leaves the system low on fluid",
+        "It loses its color",
+        "It becomes too thick"
+      ],
+      "explanation": "DOT 3 and DOT 4 fluids absorb water from the air. Water lowers the boiling point, risking vapor lock and pedal loss under hard braking, and corrodes internal components.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a5-014",
+      "q": "A vehicle pulls left when braking after a new right-front flex hose was installed. The hose was twisted during installation. The pull indicates:",
+      "choices": [
+        "The new hose is the wrong length only, which has no effect on pressure delivery",
+        "The twisted hose restricts pressure to the right caliper, so the left brake does more work",
+        "The left caliper is seized",
+        "Air entered only the left circuit"
+      ],
+      "explanation": "A kinked or internally collapsed hose acts like a restriction, reducing pressure on that side. The opposite side brakes harder and the car pulls toward the working side.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a5-015",
+      "q": "What causes a spongy brake pedal?",
+      "choices": [
+        "A bad alternator that drains the system voltage during every stop",
+        "Worn tires",
+        "Air in the hydraulic system",
+        "Low coolant"
+      ],
+      "answer": 2,
+      "explanation": "A spongy pedal means air in the hydraulic system; air compresses, so bleed the brakes.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-016",
+      "q": "What is the correct brake bleeding order for most vehicles?",
+      "choices": [
+        "Closest first",
+        "Random order, because the sequence has no effect on bleeding the hydraulic circuit",
+        "Front first always",
+        "Farthest wheel from the master cylinder first, per manufacturer"
+      ],
+      "answer": 3,
+      "explanation": "Bleed the wheel farthest from the master cylinder first on most vehicles; always follow service information.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-017",
+      "q": "What fluid type is typical for most vehicles?",
+      "choices": [
+        "DOT 3 or DOT 4 as specified",
+        "ATF from the transmission, because it is a petroleum-based hydraulic fluid",
+        "Engine oil",
+        "Water"
+      ],
+      "answer": 0,
+      "explanation": "Most vehicles specify DOT 3 or DOT 4 fluid; brake fluid is hygroscopic and absorbs moisture over time.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-018",
+      "q": "What does a pulsating brake pedal usually indicate?",
+      "choices": [
+        "Air in the lines that has entered through a loose bleeder screw",
+        "Warped or uneven rotor thickness or runout",
+        "Bad master",
+        "Low fluid"
+      ],
+      "answer": 1,
+      "explanation": "Check lateral runout and thickness variation.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-019",
+      "q": "What does the proportioning valve do?",
+      "choices": [
+        "Increases pedal travel by adding fluid volume to the rear circuit",
+        "Releases",
+        "Balances front and rear brake pressure",
+        "Stores"
+      ],
+      "answer": 2,
+      "explanation": "It limits rear pressure during hard braking.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-020",
+      "q": "What does ABS do?",
+      "choices": [
+        "Increases stopping force",
+        "Steers",
+        "Reduces fuel",
+        "Prevents wheel lockup"
+      ],
+      "answer": 3,
+      "explanation": "ABS prevents wheel lockup by rapidly modulating hydraulic pressure during hard braking.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-021",
+      "q": "Which sensor input does ABS rely on?",
+      "choices": [
+        "Wheel speed sensors",
+        "O2 sensor on the exhaust",
+        "MAP",
+        "TPS"
+      ],
+      "answer": 0,
+      "explanation": "ABS relies on wheel speed sensors, comparing wheel speeds to detect an impending lockup.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-022",
+      "q": "Brake fluid level drops steadily but no external leak. Likely cause:",
+      "choices": [
+        "Normal wear of the pads that lowers the level as the caliper pistons extend",
+        "Internal master cylinder leak or leaking into booster",
+        "Bad bulb",
+        "Worn pads"
+      ],
+      "answer": 1,
+      "explanation": "Pad wear lowers level slightly but check.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-023",
+      "q": "What is the purpose of a brake booster?",
+      "choices": [
+        "Steers the front wheels when the pedal is pressed during hard stops",
+        "Cools",
+        "Increases pedal force using vacuum or hydraulic assist",
+        "Lubricates"
+      ],
+      "answer": 2,
+      "explanation": "The brake booster multiplies pedal force using vacuum or hydraulic assist; loss of assist makes the pedal hard.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-024",
+      "q": "What is brake fade?",
+      "choices": [
+        "Air",
+        "Squeal from the pads when they are cold and the rotors are damp",
+        "Pulsation",
+        "Loss of braking from overheating"
+      ],
+      "answer": 3,
+      "explanation": "Brake fade is the loss of braking power from overheating, because heat reduces friction at the pads.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-025",
+      "q": "What is the purpose of the brake caliper?",
+      "choices": [
+        "Squeezes the pads against the rotor",
+        "Stores fluid for the wheel cylinders and the hydraulic circuit",
+        "Cools rotor",
+        "Senses speed"
+      ],
+      "answer": 0,
+      "explanation": "Hydraulic pressure moves the caliper piston.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-026",
+      "q": "Which brake type is common on rear axles of older cars?",
+      "choices": [
+        "Disc brakes only, with no parking brake mechanism fitted",
+        "Drum brakes",
+        "Band",
+        "Air"
+      ],
+      "answer": 1,
+      "explanation": "Drum brakes, common on rear axles of older cars, press shoes outward against the inside of a drum.",
+      "source": "Halderman, Automotive Brake Systems, 7th ed."
+    },
+    {
+      "id": "a5-027",
+      "q": "A brake rotor has lateral runout above the specification and the driver feels pedal pulsation. What is the correct explanation for the pulsation?",
+      "choices": [
+        "The runout causes uneven pad contact that wears thickness variation into the rotor over time",
+        "The runout lowers the brake fluid boiling point and makes the pedal softer at each stop for this symptom pattern",
+        "The runout increases the master cylinder bore size and the pressure in the lines during a routine inspection",
+        "The runout causes the ABS to apply the brake at every wheel as the pedal is pressed in this kind of repair"
+      ],
+      "explanation": "Excess runout makes the pad touch the rotor at one spot each revolution, which wears thickness variation that the driver feels as pulsation.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
+      "answer": 0
+    },
+    {
+      "id": "a5-028",
+      "q": "What is the correct way to check brake fluid for contamination or moisture?",
+      "choices": [
+        "Judge only by color, since fluid that looks clear is always within the moisture specification during a routine inspection",
+        "Test with a moisture test strip or a boiling point tester and compare the result with the fluid specification",
+        "Smell the reservoir cap for a burnt odor and keep the fluid if no odor is present in this kind of repair on most late-model vehicles",
+        "Compare the reservoir level against the maximum line and treat a full reservoir as good fluid on most late-model vehicles"
+      ],
+      "explanation": "Brake fluid absorbs moisture over time and lowers its boiling point. Color alone is not reliable, so a strip or tester gives a real measurement.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
+      "answer": 1
+    },
+    {
+      "id": "a5-029",
+      "q": "An ABS warning light is on and a scan tool shows a wheel speed sensor circuit code for one wheel. What is the best first check?",
+      "choices": [
+        "Replace the ABS hydraulic unit first because a sensor code always means the pump motor has failed in this kind of repair",
+        "Bleed the entire brake system, because air in the lines sets a wheel speed sensor code on most late-model vehicles",
+        "Inspect the sensor, its wiring and connector, the tone ring and the air gap on that wheel before replacing parts",
+        "Replace the brake pads on all four wheels to reset the sensor reading in the control module under normal operating conditions"
+      ],
+      "explanation": "Wheel speed sensor codes usually come from damaged wiring, a dirty or cracked tone ring, a wrong air gap or a failed sensor. The wheel end is checked first.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
+      "answer": 2
+    },
+    {
+      "id": "a5-030",
+      "q": "On a drum brake, what does the self-adjuster do?",
+      "choices": [
+        "It raises the line pressure sent to the wheel cylinder whenever the pedal is released quickly on most late-model vehicles",
+        "It locks the shoes against the drum whenever the engine is shut off for a long period under normal operating conditions",
+        "It cools the drum by pulling outside air across the shoes during each stop in typical shop practice for this symptom pattern",
+        "It keeps the shoe-to-drum clearance within limits as the lining wears so pedal travel stays consistent"
+      ],
+      "explanation": "As the lining wears, the adjuster takes up the clearance, usually when the vehicle is braked while backing, so the pedal does not drop lower over time.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A5 task list; ase.com",
+      "answer": 3
+    }
+  ]
 }

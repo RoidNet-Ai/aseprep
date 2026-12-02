@@ -1,381 +1,381 @@
 {
- "questions": [
-  {
-   "id": "a6-001",
-   "q": "A battery measures 12.4 volts with the engine off. During cranking the voltage drops to 8.2 volts. What does this indicate?",
-   "choices": [
-    "The battery cannot deliver current under load and needs further capacity testing or replacement",
-    "The battery is fully charged and healthy, so the cranking drop is normal and not a concern",
-    "The starter is drawing too little current",
-    "The alternator is faulty"
-   ],
-   "explanation": "A healthy battery stays above roughly 9.6 V while cranking. A big drop under load means low capacity or high internal resistance, so perform a load or capacitance test.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a6-002",
-   "q": "According to Ohm's law, if voltage stays the same and resistance doubles, current will:",
-   "choices": [
-    "Drop to zero because the circuit becomes open at twice the resistance",
-    "Be cut in half",
-    "Stay the same",
-    "Double"
-   ],
-   "explanation": "Current equals voltage divided by resistance (I = V/R). Doubling R with the same V halves the current. This is why a corroded connection dims a lamp instead of just warming the wire.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a6-003",
-   "q": "A voltage drop test across a headlight's ground wire reads 1.8 volts with the light on. What does this tell you?",
-   "choices": [
-    "The ground is good",
-    "The bulb is drawing too much current and the ground wire is still healthy and clean",
-    "The ground path has excessive resistance and must be cleaned or repaired",
-    "The battery is weak"
-   ],
-   "explanation": "A good ground drops only a few tenths of a volt. A 1.8 V drop means much of the system voltage is being lost in the ground path, so the lamp gets less voltage and runs dim.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a6-004",
-   "q": "Why is a voltage drop test preferred over a resistance check on a high-current cable?",
-   "choices": [
-    "It tests the insulation only, which does not require any load on the circuit",
-    "It is faster to hook up",
-    "It requires no meter",
-    "It measures resistance under actual operating current, revealing problems an ohmmeter misses"
-   ],
-   "explanation": "An ohmmeter uses a tiny test current, so a cable with one good strand can read fine yet fail under load. Voltage drop testing with the circuit working shows the real-world loss.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a6-005",
-   "q": "Charging voltage at the battery is 16.2 volts with the engine running. The most likely cause is:",
-   "choices": [
-    "A faulty voltage regulator (often built into the alternator or PCM-controlled circuit)",
-    "A slipping drive belt, which would lower the charging voltage and not raise it",
-    "A weak battery",
-    "A corroded negative battery terminal"
-   ],
-   "explanation": "Normal charging voltage is about 13.5 to 14.8 V. Sustained overvoltage overcharges and damages the battery and electronics; the regulator is not limiting alternator output.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a6-006",
-   "q": "A slow-crank condition with normal battery and starter tests leads you to check the positive battery cable. What test confirms a bad cable?",
-   "choices": [
-    "Cold resistance with the battery disconnected only",
-    "Voltage drop across the cable while cranking",
-    "Cable insulation color",
-    "Ammeter clamp at rest"
-   ],
-   "explanation": "Measure the voltage drop from the battery post to the starter terminal while cranking; more than about 0.5 V across the positive side (including connections) means excessive resistance in that path.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a6-007",
-   "q": "A starter clicks once but does not crank, and battery and cable tests are good. What is the most likely cause?",
-   "choices": [
-    "A blown headlamp fuse, which would also stop the starter relay from clicking",
-    "A bad ignition coil",
-    "A failed starter solenoid contact or worn starter",
-    "A faulty fuel pump relay"
-   ],
-   "explanation": "A single loud click means the solenoid pulls in but the main contacts cannot pass current to the motor, or the motor itself has failed. Verify full battery voltage at the starter main terminal before condemning it.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a6-008",
-   "q": "What does a diode inside an alternator do?",
-   "choices": [
-    "Stores charge for starting and releases it into the field coil at idle speed",
-    "Regulates fuel pressure",
-    "Amplifies the field current",
-    "Converts AC produced by the stator into DC for the vehicle"
-   ],
-   "explanation": "The stator generates three-phase AC. The diode rectifier bridge converts it to DC. A failed diode causes a low output with an AC ripple that can create a whine in the audio system and a dim charge lamp pattern.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a6-009",
-   "q": "A parasitic draw test shows 350 milliamps with everything off and the vehicle asleep. This reading is:",
-   "choices": [
-    "Excessive; locate the draw by pulling fuses one at a time while watching the meter",
-    "Normal for any vehicle, since modules always draw a few hundred milliamps while asleep",
-    "Proof the alternator is bad",
-    "A sign of low battery voltage"
-   ],
-   "explanation": "Most vehicles should settle below roughly 50 milliamps after modules go to sleep. A higher draw kills the battery overnight; pull fuses one at a time until the draw drops to find the circuit.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a6-010",
-   "q": "A blower motor works on high speed only. The most likely cause is:",
-   "choices": [
-    "A bad blower motor, which would not run on any of the speeds at all",
-    "A failed blower motor resistor block (or blower control module)",
-    "A blown main fuse",
-    "A faulty ignition switch"
-   ],
-   "explanation": "High speed usually bypasses the resistor block with its own circuit, so the motor runs. Lower speeds route through the resistors; when the block fails, only high works.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a6-011",
-   "q": "A turn signal blinks much faster than normal on one side. This most often indicates:",
-   "choices": [
-    "A short to power",
-    "A failing flasher module on the side that blinks faster, which would affect both sides",
-    "A burned-out bulb on that side reducing circuit load",
-    "Low battery voltage"
-   ],
-   "explanation": "Fast blinking is a designed warning: less filament load changes the flasher timing. Check all the bulbs on that side, including the side marker, before condemning the flasher.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a6-012",
-   "q": "When testing a suspected open in a wire with a multimeter, the preferred method is to:",
-   "choices": [
-    "Replace the harness",
-    "Cut the wire and check each piece with an ohmmeter, then splice the harness back together",
-    "Spray contact cleaner and retest only",
-    "Backprobe each end of the circuit and check for continuity or voltage drop with the circuit loaded"
-   ],
-   "explanation": "Load the circuit and measure voltage drop section by section, or check continuity with power off. Piercing insulation creates future corrosion points; backprobe connectors instead.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a6-013",
-   "q": "The battery warning lamp stays on with the engine running and system voltage measures 12.1 volts at the battery. This means:",
-   "choices": [
-    "The alternator is not charging; test its output, belt and control circuit",
-    "The battery is overcharged",
-    "The system is normal",
-    "The starter is drawing current"
-   ],
-   "explanation": "A running engine should show 13.5-14.8 V at the battery. 12.1 V means the vehicle is running off the battery alone: check the belt, alternator output wire, fusible link and regulator control.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a6-014",
-   "q": "A customer complains the battery goes dead after two days parked. After confirming a draw, the draw disappears when the trunk light fuse is pulled. The next step is to:",
-   "choices": [
-    "Reprogram the body module",
-    "Inspect the trunk lamp switch and circuit for a switch that keeps the lamp on",
-    "Install a larger battery",
-    "Replace the alternator"
-   ],
-   "explanation": "Fuse isolation found the circuit; now find the cause within it, commonly a lamp switch stuck on. Classic examples are trunk or glovebox lamps that stay lit with the lid closed.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a6-015",
-   "q": "Ohm's law states that:",
-   "choices": [
-    "Resistance equals voltage times current",
-    "Current equals voltage times resistance",
-    "Voltage equals current times resistance",
-    "Power equals resistance"
-   ],
-   "answer": 2,
-   "explanation": "V = I x R.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-016",
-   "q": "What is the unit of electrical resistance?",
-   "choices": [
-    "Amp",
-    "Volt",
-    "Watt",
-    "Ohm"
-   ],
-   "answer": 3,
-   "explanation": "Measured with an ohmmeter on a de-energized circuit.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-017",
-   "q": "How is a voltmeter connected to a circuit?",
-   "choices": [
-    "In parallel",
-    "Not at all",
-    "In series",
-    "Across the battery only"
-   ],
-   "answer": 0,
-   "explanation": "Parallel connection measures voltage drop.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-018",
-   "q": "How is an ammeter connected?",
-   "choices": [
-    "In parallel",
-    "In series",
-    "Across the load",
-    "Not needed"
-   ],
-   "answer": 1,
-   "explanation": "All current must pass through it.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-019",
-   "q": "What is a normal battery voltage with the engine off?",
-   "choices": [
-    "9",
-    "14.4",
-    "About 12.6 volts",
-    "15"
-   ],
-   "answer": 2,
-   "explanation": "Charging voltage is about 13.5 to 14.8 volts.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-020",
-   "q": "What indicates an open circuit?",
-   "choices": [
-    "Zero resistance",
-    "Low voltage drop",
-    "High current",
-    "Infinite resistance or no current"
-   ],
-   "answer": 3,
-   "explanation": "The path is broken.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-021",
-   "q": "What does a short to ground typically cause?",
-   "choices": [
-    "A blown fuse",
-    "No current",
-    "Higher resistance",
-    "Low amperage"
-   ],
-   "answer": 0,
-   "explanation": "Current surges through the low-resistance path.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-022",
-   "q": "What is a voltage drop test used to find?",
-   "choices": [
-    "Battery capacity",
-    "Unwanted resistance in a circuit",
-    "Compression",
-    "Vacuum"
-   ],
-   "answer": 1,
-   "explanation": "Measure across connections while operating.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-023",
-   "q": "Which wire gauge is thicker?",
-   "choices": [
-    "Same",
-    "Higher number",
-    "Lower gauge number",
-    "Depends on color"
-   ],
-   "answer": 2,
-   "explanation": "A 10 gauge wire is thicker than 16 gauge.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-024",
-   "q": "What does a relay do?",
-   "choices": [
-    "Stores power",
-    "Generates",
-    "Reduces voltage",
-    "Uses a small current to control a larger current"
-   ],
-   "answer": 3,
-   "explanation": "It is an electrically operated switch.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-025",
-   "q": "What is the purpose of a fuse?",
-   "choices": [
-    "Protects a circuit from overcurrent",
-    "Boosts voltage",
-    "Stores charge",
-    "Sends signals"
-   ],
-   "answer": 0,
-   "explanation": "It opens when current exceeds its rating.",
-   "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
-  },
-  {
-   "id": "a6-026",
-   "q": "A technician measures a voltage drop of 0.9 V across a ground cable while the starter is cranking. What does that indicate?",
-   "choices": [
-    "Excess resistance in the ground cable or its connections, since the limit is typically about 0.2 V",
-    "A healthy cable, since a drop of about one volt is the normal value for any starter circuit under normal operating conditions",
-    "A fully charged battery that is supplying more current than the starter circuit requires in typical shop practice",
-    "A shorted starter solenoid winding that is raising the current through the battery cable for this symptom pattern"
-   ],
-   "explanation": "Voltage drop testing finds resistance under load. A ground path should lose only a few tenths of a volt, so 0.9 V shows a bad cable or corroded connection.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
-   "answer": 0
-  },
-  {
-   "id": "a6-027",
-   "q": "Which tool setting should be used to measure current in a circuit with a digital multimeter?",
-   "choices": [
-    "Connect the meter in parallel across the load with the leads in the voltage jacks in typical shop practice",
-    "Connect the meter in series with the load, with the leads in the amperage jacks and the correct range",
-    "Touch the leads to the battery terminals with the circuit disconnected from the load for this symptom pattern",
-    "Place the meter on the ohms range and connect it across the powered load during a routine inspection in this kind of repair"
-   ],
-   "explanation": "Current flows through the circuit, so the meter must be part of the path. A parallel connection on an amp range can blow the meter fuse.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
-   "answer": 1
-  },
-  {
-   "id": "a6-028",
-   "q": "A circuit blows its fuse immediately when it is replaced, with all loads switched off. What is the most likely fault?",
-   "choices": [
-    "An open circuit in the wiring between the load and ground for this symptom pattern",
-    "High resistance at a connector located after the load in the circuit",
-    "A short to ground in the wiring between the fuse and the load",
-    "A weak battery that cannot supply the full current the circuit is designed for"
-   ],
-   "explanation": "A fuse that blows on its own means current is far above the rating. A short to ground gives a low-resistance path that draws that current, while open or high resistance reduces current.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
-   "answer": 2
-  },
-  {
-   "id": "a6-029",
-   "q": "A battery shows 12.6 V at rest and charging voltage at 1500 RPM reads 12.4 V with loads on. What does this indicate?",
-   "choices": [
-    "A normal charging system, since the voltage at a charging battery should stay under the rested value",
-    "A battery that is overcharged and needs to be replaced because of excess voltage in this kind of repair",
-    "A good alternator whose output is just under the regulator set point for all loads on most late-model vehicles",
-    "The charging system is not producing enough output to cover the loads, so it needs further testing"
-   ],
-   "explanation": "A running system should show a voltage clearly above battery rest voltage, usually about 13.5 to 14.8 V. A value below rest voltage means the battery is discharging.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
-   "answer": 3
-  }
- ]
+  "questions": [
+    {
+      "id": "a6-001",
+      "q": "A battery measures 12.4 volts with the engine off. During cranking the voltage drops to 8.2 volts. What does this indicate?",
+      "choices": [
+        "The battery cannot deliver current under load and needs further capacity testing or replacement",
+        "The battery is fully charged and healthy, so the cranking drop is normal and not a concern",
+        "The starter is drawing too little current",
+        "The alternator is faulty"
+      ],
+      "explanation": "A healthy battery stays above roughly 9.6 V while cranking. A big drop under load means low capacity or high internal resistance, so perform a load or capacitance test.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a6-002",
+      "q": "According to Ohm's law, if voltage stays the same and resistance doubles, current will:",
+      "choices": [
+        "Drop to zero because the circuit becomes open at twice the resistance",
+        "Be cut in half",
+        "Stay the same",
+        "Double"
+      ],
+      "explanation": "Current equals voltage divided by resistance (I = V/R). Doubling R with the same V halves the current. This is why a corroded connection dims a lamp instead of just warming the wire.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a6-003",
+      "q": "A voltage drop test across a headlight's ground wire reads 1.8 volts with the light on. What does this tell you?",
+      "choices": [
+        "The ground is good",
+        "The bulb is drawing too much current and the ground wire is still healthy and clean",
+        "The ground path has excessive resistance and must be cleaned or repaired",
+        "The battery is weak"
+      ],
+      "explanation": "A good ground drops only a few tenths of a volt. A 1.8 V drop means much of the system voltage is being lost in the ground path, so the lamp gets less voltage and runs dim.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a6-004",
+      "q": "Why is a voltage drop test preferred over a resistance check on a high-current cable?",
+      "choices": [
+        "It tests the insulation only, which does not require any load on the circuit",
+        "It is faster to hook up",
+        "It requires no meter",
+        "It measures resistance under actual operating current, revealing problems an ohmmeter misses"
+      ],
+      "explanation": "An ohmmeter uses a tiny test current, so a cable with one good strand can read fine yet fail under load. Voltage drop testing with the circuit working shows the real-world loss.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a6-005",
+      "q": "Charging voltage at the battery is 16.2 volts with the engine running. The most likely cause is:",
+      "choices": [
+        "A faulty voltage regulator (often built into the alternator or PCM-controlled circuit)",
+        "A slipping drive belt, which would lower the charging voltage and not raise it",
+        "A weak battery",
+        "A corroded negative battery terminal"
+      ],
+      "explanation": "Normal charging voltage is about 13.5 to 14.8 V. Sustained overvoltage overcharges and damages the battery and electronics; the regulator is not limiting alternator output.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a6-006",
+      "q": "A slow-crank condition with normal battery and starter tests leads you to check the positive battery cable. What test confirms a bad cable?",
+      "choices": [
+        "Cold resistance with the battery disconnected only",
+        "Voltage drop across the cable while cranking",
+        "Cable insulation color",
+        "Ammeter clamp at rest"
+      ],
+      "explanation": "Measure the voltage drop from the battery post to the starter terminal while cranking; more than about 0.5 V across the positive side (including connections) means excessive resistance in that path.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a6-007",
+      "q": "A starter clicks once but does not crank, and battery and cable tests are good. What is the most likely cause?",
+      "choices": [
+        "A blown headlamp fuse, which would also stop the starter relay from clicking",
+        "A bad ignition coil",
+        "A failed starter solenoid contact or worn starter",
+        "A faulty fuel pump relay"
+      ],
+      "explanation": "A single loud click means the solenoid pulls in but the main contacts cannot pass current to the motor, or the motor itself has failed. Verify full battery voltage at the starter main terminal before condemning it.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a6-008",
+      "q": "What does a diode inside an alternator do?",
+      "choices": [
+        "Stores charge for starting and releases it into the field coil at idle speed",
+        "Regulates fuel pressure",
+        "Amplifies the field current",
+        "Converts AC produced by the stator into DC for the vehicle"
+      ],
+      "explanation": "The stator generates three-phase AC. The diode rectifier bridge converts it to DC. A failed diode causes a low output with an AC ripple that can create a whine in the audio system and a dim charge lamp pattern.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a6-009",
+      "q": "A parasitic draw test shows 350 milliamps with everything off and the vehicle asleep. This reading is:",
+      "choices": [
+        "Excessive; locate the draw by pulling fuses one at a time while watching the meter",
+        "Normal for any vehicle, since modules always draw a few hundred milliamps while asleep",
+        "Proof the alternator is bad",
+        "A sign of low battery voltage"
+      ],
+      "explanation": "Most vehicles should settle below roughly 50 milliamps after modules go to sleep. A higher draw kills the battery overnight; pull fuses one at a time until the draw drops to find the circuit.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a6-010",
+      "q": "A blower motor works on high speed only. The most likely cause is:",
+      "choices": [
+        "A bad blower motor, which would not run on any of the speeds at all",
+        "A failed blower motor resistor block (or blower control module)",
+        "A blown main fuse",
+        "A faulty ignition switch"
+      ],
+      "explanation": "High speed usually bypasses the resistor block with its own circuit, so the motor runs. Lower speeds route through the resistors; when the block fails, only high works.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a6-011",
+      "q": "A turn signal blinks much faster than normal on one side. This most often indicates:",
+      "choices": [
+        "A short to power",
+        "A failing flasher module on the side that blinks faster, which would affect both sides",
+        "A burned-out bulb on that side reducing circuit load",
+        "Low battery voltage"
+      ],
+      "explanation": "Fast blinking is a designed warning: less filament load changes the flasher timing. Check all the bulbs on that side, including the side marker, before condemning the flasher.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a6-012",
+      "q": "When testing a suspected open in a wire with a multimeter, the preferred method is to:",
+      "choices": [
+        "Replace the harness",
+        "Cut the wire and check each piece with an ohmmeter, then splice the harness back together",
+        "Spray contact cleaner and retest only",
+        "Backprobe each end of the circuit and check for continuity or voltage drop with the circuit loaded"
+      ],
+      "explanation": "Load the circuit and measure voltage drop section by section, or check continuity with power off. Piercing insulation creates future corrosion points; backprobe connectors instead.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a6-013",
+      "q": "The battery warning lamp stays on with the engine running and system voltage measures 12.1 volts at the battery. This means:",
+      "choices": [
+        "The alternator is not charging; test its output, belt and control circuit",
+        "The battery is overcharged",
+        "The system is normal",
+        "The starter is drawing current"
+      ],
+      "explanation": "A running engine should show 13.5-14.8 V at the battery. 12.1 V means the vehicle is running off the battery alone: check the belt, alternator output wire, fusible link and regulator control.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a6-014",
+      "q": "A customer complains the battery goes dead after two days parked. After confirming a draw, the draw disappears when the trunk light fuse is pulled. The next step is to:",
+      "choices": [
+        "Reprogram the body module",
+        "Inspect the trunk lamp switch and circuit for a switch that keeps the lamp on",
+        "Install a larger battery",
+        "Replace the alternator"
+      ],
+      "explanation": "Fuse isolation found the circuit; now find the cause within it, commonly a lamp switch stuck on. Classic examples are trunk or glovebox lamps that stay lit with the lid closed.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a6-015",
+      "q": "Ohm's law states that:",
+      "choices": [
+        "Resistance equals voltage times current",
+        "Current equals voltage times resistance",
+        "Voltage equals current times resistance",
+        "Power equals resistance"
+      ],
+      "answer": 2,
+      "explanation": "Ohm's law states V = I x R: voltage equals current times resistance.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-016",
+      "q": "What is the unit of electrical resistance?",
+      "choices": [
+        "Amp",
+        "Volt",
+        "Watt",
+        "Ohm"
+      ],
+      "answer": 3,
+      "explanation": "Measured with an ohmmeter on a de-energized circuit.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-017",
+      "q": "How is a voltmeter connected to a circuit?",
+      "choices": [
+        "In parallel",
+        "Not at all",
+        "In series",
+        "Across the battery only"
+      ],
+      "answer": 0,
+      "explanation": "Parallel connection measures voltage drop.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-018",
+      "q": "How is an ammeter connected?",
+      "choices": [
+        "In parallel",
+        "In series",
+        "Across the load",
+        "Not needed"
+      ],
+      "answer": 1,
+      "explanation": "An ammeter connects in series so all the circuit current passes through it.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-019",
+      "q": "What is a normal battery voltage with the engine off?",
+      "choices": [
+        "9",
+        "14.4",
+        "About 12.6 volts",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Charging voltage is about 13.5 to 14.8 volts.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-020",
+      "q": "What indicates an open circuit?",
+      "choices": [
+        "Zero resistance",
+        "Low voltage drop",
+        "High current",
+        "Infinite resistance or no current"
+      ],
+      "answer": 3,
+      "explanation": "An open circuit shows infinite resistance and no current flow; the current path is broken.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-021",
+      "q": "What does a short to ground typically cause?",
+      "choices": [
+        "A blown fuse",
+        "No current",
+        "Higher resistance",
+        "Low amperage"
+      ],
+      "answer": 0,
+      "explanation": "Current surges through the low-resistance path.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-022",
+      "q": "What is a voltage drop test used to find?",
+      "choices": [
+        "Battery capacity",
+        "Unwanted resistance in a circuit",
+        "Compression",
+        "Vacuum"
+      ],
+      "answer": 1,
+      "explanation": "Measure across connections while operating.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-023",
+      "q": "Which wire gauge is thicker?",
+      "choices": [
+        "Same",
+        "Higher number",
+        "Lower gauge number",
+        "Depends on color"
+      ],
+      "answer": 2,
+      "explanation": "A 10 gauge wire is thicker than 16 gauge.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-024",
+      "q": "What does a relay do?",
+      "choices": [
+        "Stores power",
+        "Generates",
+        "Reduces voltage",
+        "Uses a small current to control a larger current"
+      ],
+      "answer": 3,
+      "explanation": "A relay uses a small current to switch a larger current; it is an electrically operated switch.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-025",
+      "q": "What is the purpose of a fuse?",
+      "choices": [
+        "Protects a circuit from overcurrent",
+        "Boosts voltage",
+        "Stores charge",
+        "Sends signals"
+      ],
+      "answer": 0,
+      "explanation": "It opens when current exceeds its rating.",
+      "source": "Halderman, Automotive Electricity and Electronics, 7th ed."
+    },
+    {
+      "id": "a6-026",
+      "q": "A technician measures a voltage drop of 0.9 V across a ground cable while the starter is cranking. What does that indicate?",
+      "choices": [
+        "Excess resistance in the ground cable or its connections, since the limit is typically about 0.2 V",
+        "A healthy cable, since a drop of about one volt is the normal value for any starter circuit under normal operating conditions",
+        "A fully charged battery that is supplying more current than the starter circuit requires in typical shop practice",
+        "A shorted starter solenoid winding that is raising the current through the battery cable for this symptom pattern"
+      ],
+      "explanation": "Voltage drop testing finds resistance under load. A ground path should lose only a few tenths of a volt, so 0.9 V shows a bad cable or corroded connection.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
+      "answer": 0
+    },
+    {
+      "id": "a6-027",
+      "q": "Which tool setting should be used to measure current in a circuit with a digital multimeter?",
+      "choices": [
+        "Connect the meter in parallel across the load with the leads in the voltage jacks in typical shop practice",
+        "Connect the meter in series with the load, with the leads in the amperage jacks and the correct range",
+        "Touch the leads to the battery terminals with the circuit disconnected from the load for this symptom pattern",
+        "Place the meter on the ohms range and connect it across the powered load during a routine inspection in this kind of repair"
+      ],
+      "explanation": "Current flows through the circuit, so the meter must be part of the path. A parallel connection on an amp range can blow the meter fuse.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
+      "answer": 1
+    },
+    {
+      "id": "a6-028",
+      "q": "A circuit blows its fuse immediately when it is replaced, with all loads switched off. What is the most likely fault?",
+      "choices": [
+        "An open circuit in the wiring between the load and ground for this symptom pattern",
+        "High resistance at a connector located after the load in the circuit",
+        "A short to ground in the wiring between the fuse and the load",
+        "A weak battery that cannot supply the full current the circuit is designed for"
+      ],
+      "explanation": "A fuse that blows on its own means current is far above the rating. A short to ground gives a low-resistance path that draws that current, while open or high resistance reduces current.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
+      "answer": 2
+    },
+    {
+      "id": "a6-029",
+      "q": "A battery shows 12.6 V at rest and charging voltage at 1500 RPM reads 12.4 V with loads on. What does this indicate?",
+      "choices": [
+        "A normal charging system, since the voltage at a charging battery should stay under the rested value",
+        "A battery that is overcharged and needs to be replaced because of excess voltage in this kind of repair",
+        "A good alternator whose output is just under the regulator set point for all loads on most late-model vehicles",
+        "The charging system is not producing enough output to cover the loads, so it needs further testing"
+      ],
+      "explanation": "A running system should show a voltage clearly above battery rest voltage, usually about 13.5 to 14.8 V. A value below rest voltage means the battery is discharging.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A6 task list; ase.com",
+      "answer": 3
+    }
+  ]
 }

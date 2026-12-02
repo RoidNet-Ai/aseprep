@@ -1,394 +1,394 @@
 {
- "questions": [
-  {
-   "id": "a3-001",
-   "q": "A manual transmission jumps out of gear under load. What is the most likely internal cause?",
-   "choices": [
-    "Worn synchronizer hub splines, shift fork or gear engagement teeth",
-    "Low transmission oil, a worn clutch disc and a damaged input shaft pilot bearing",
-    "A worn clutch disc",
-    "A faulty speedometer gear"
-   ],
-   "explanation": "Jumping out of gear points to worn engagement teeth, a bent or worn shift fork, or worn bearings letting the mainshaft move. Low oil causes noise and hard shifting, not gear pop-out.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a3-002",
-   "q": "Grinding when shifting into one gear only, which disappears if you shift slowly after pausing in neutral, most often indicates:",
-   "choices": [
-    "A slipping clutch",
-    "A worn synchronizer for that gear",
-    "A broken motor mount that lets the engine shift when the clutch is released",
-    "Low hydraulic clutch fluid"
-   ],
-   "explanation": "A worn synchronizer blocker ring cannot match gear speeds quickly, so a fast shift grinds while a slow shift lets speeds equalize. A dragging clutch would grind in all gears, especially reverse.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a3-003",
-   "q": "What is the purpose of the clutch pilot bearing or bushing?",
-   "choices": [
-    "Dampen torsional vibration",
-    "Hold the clutch disc against the flywheel",
-    "Support the front of the transmission input shaft in the end of the crankshaft",
-    "Release the clutch when the pedal is pressed by pushing on the pressure plate fingers"
-   ],
-   "explanation": "The pilot bearing centers and supports the tip of the input shaft in the crankshaft. A failed pilot bearing causes noise when the clutch is disengaged and can cause hard shifting.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a3-004",
-   "q": "Clutch chatter (shudder) on engagement is most commonly caused by:",
-   "choices": [
-    "A worn pilot bearing only, with no oil on the disc and a flat pressure plate",
-    "A weak clutch return spring",
-    "Too much pedal free play",
-    "Oil or grease on the disc facings, or a warped pressure plate"
-   ],
-   "explanation": "Contaminated facings, a warped or hot-spotted pressure plate or flywheel, or loose engine/transmission mounts let the clutch grab and release alternately, producing chatter.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a3-005",
-   "q": "A clutch that slips under load, with correct pedal free play, most likely has:",
-   "choices": [
-    "Worn disc facings or a weak pressure plate",
-    "A stretched clutch cable that leaves the release bearing pushing on the fingers",
-    "A misadjusted pedal stop",
-    "Air in the hydraulic release system"
-   ],
-   "explanation": "Slippage under load with proper free play means the clamping force is gone: worn facings, glazed surfaces or weak pressure plate springs. Air in the hydraulics causes poor release, not slip.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a3-006",
-   "q": "A growling or rumbling noise from a rear-wheel-drive vehicle that changes pitch between acceleration and deceleration at steady speeds most likely comes from:",
-   "choices": [
-    "Universal joint binding that only shows up on very tight, slow turns",
-    "Ring and pinion gear wear or incorrect setup in the differential",
-    "A worn clutch release bearing",
-    "Worn wheel bearings only"
-   ],
-   "explanation": "Ring and pinion noise changes with torque direction: louder on acceleration (drive side of the teeth) versus coast (coast side). Wheel bearing noise changes with vehicle speed and cornering load instead.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a3-007",
-   "q": "A clunk heard when shifting from drive to reverse on a rear-wheel-drive vehicle most often indicates:",
-   "choices": [
-    "A cracked flexplate on an automatic that rattles when the engine is cold",
-    "Worn sway bar bushings",
-    "Worn universal joints or excessive differential backlash",
-    "A slipping torque converter"
-   ],
-   "explanation": "A clunk on engagement or on throttle tip-in comes from slack in the driveline: worn U-joints, excessive ring and pinion backlash or worn axle splines.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a3-008",
-   "q": "What does a double-cardan (constant velocity) U-joint arrangement reduce?",
-   "choices": [
-    "Driveline weight",
-    "The need for a center support bearing",
-    "Differential backlash, by making the ring and pinion mesh more tightly",
-    "Speed fluctuation and vibration caused by operating angles"
-   ],
-   "explanation": "A single U-joint operating at an angle speeds up and slows down twice per revolution. Pairing two joints in a double-cardan arrangement cancels the fluctuation, smoothing the driveshaft.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a3-009",
-   "q": "Vibration that is speed-related and disappears when the vehicle is run in neutral at the same engine RPM most likely comes from:",
-   "choices": [
-    "The driveshaft, tires or axle components, not the engine",
-    "The engine harmonic balancer, which would still vibrate in neutral at the same RPM",
-    "The clutch disc",
-    "Engine misfire"
-   ],
-   "explanation": "If the vibration follows road speed but not engine speed, the source is in the driveline downstream of the transmission: driveshaft balance or angles, tires, or axle parts.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a3-010",
-   "q": "A humming noise from the front of a front-wheel-drive car that gets louder when turning left most likely indicates:",
-   "choices": [
-    "Tire cupping on the front tires, which is louder turning left and is rhythmic",
-    "A worn right-front wheel bearing",
-    "A bad inner CV joint",
-    "A worn left-front wheel bearing"
-   ],
-   "explanation": "Turning left loads the right side, so a right-side bearing gets louder. CV joints click or clunk on turns rather than hum.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a3-011",
-   "q": "Clicking or popping from the front of a front-wheel-drive car during tight, slow turns most often indicates:",
-   "choices": [
-    "Brake pad wear indicators that scrape the rotors during slow tight turns",
-    "Worn strut bearings",
-    "Worn outer CV (constant velocity) joints",
-    "Loose lug nuts"
-   ],
-   "explanation": "Outer CV joints click rhythmically on turns, especially under acceleration. Inner joints more often clunk on take-off or vibrate under load.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a3-012",
-   "q": "A hydraulic clutch system with a pedal that slowly sinks to the floor while held, with no external leak, most likely has:",
-   "choices": [
-    "A broken diaphragm spring in the pressure plate, which would also cause slipping",
-    "A worn clutch fork",
-    "A slipping disc",
-    "An internal leak past the master cylinder seals"
-   ],
-   "explanation": "Pedal fade under steady pressure with no fluid loss outside means fluid is bypassing the master cylinder piston seals internally. Replace or rebuild the master cylinder.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a3-013",
-   "q": "What is the correct method to check manual transmission oil level on most vehicles?",
-   "choices": [
-    "Remove the side filler plug; oil should be at or just below the bottom of the filler hole",
-    "Read the dipstick with the engine running and the vehicle level on a lift, wiping the stick first for accuracy",
-    "Check the overflow bottle level",
-    "Drain and measure the oil"
-   ],
-   "explanation": "Manual transmissions are checked through the filler plug with the vehicle level; correct level is at the bottom edge of the filler hole. Overfilling can cause foaming and leaks.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a3-014",
-   "q": "Hard shifting into ALL forward gears with the engine running, while the transmission shifts easily with the engine off, most likely indicates:",
-   "choices": [
-    "Worn synchronizers in every gear at the same time, which is very unlikely to occur",
-    "The clutch is not releasing fully",
-    "Low transmission oil",
-    "A bent shift rail"
-   ],
-   "explanation": "If the clutch drags, the input shaft keeps spinning, so every synchronized shift fights it. With the engine off there is no drag and shifts are easy. Check release system adjustment and hydraulics.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a3-015",
-   "q": "What is the purpose of the clutch?",
-   "choices": [
-    "Cools the engine by moving air through the bell housing and over the flywheel",
-    "Increases torque",
-    "Connects and disconnects engine power to the transmission",
-    "Stores fluid"
-   ],
-   "answer": 2,
-   "explanation": "The clutch disc is clamped by the pressure plate against the flywheel.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-016",
-   "q": "A clutch that slips under load most likely has:",
-   "choices": [
-    "A bad release bearing, which only makes noise and never causes the disc to slip",
-    "Low tire pressure",
-    "A bad axle",
-    "A worn disc or weak pressure plate"
-   ],
-   "answer": 3,
-   "explanation": "Slipping means insufficient clamping force.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-017",
-   "q": "What is the function of the differential?",
-   "choices": [
-    "Allows drive wheels to rotate at different speeds in turns",
-    "Brakes the wheels evenly during stops and prevents the vehicle from skidding on ice",
-    "Adds gears",
-    "Cools"
-   ],
-   "answer": 0,
-   "explanation": "The outer wheel travels farther.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-018",
-   "q": "A clicking noise in turns from a front-wheel-drive car usually indicates:",
-   "choices": [
-    "A bad strut mount that clicks when turning the wheel at slow speed on dry pavement",
-    "A worn outer CV joint",
-    "Bad tire",
-    "Worn brakes"
-   ],
-   "answer": 1,
-   "explanation": "Outer CV joints click when worn.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-019",
-   "q": "What does a limited-slip differential do?",
-   "choices": [
-    "Locks the brakes on the wheel that is slipping so the car can pull ahead",
-    "Increases rpm",
-    "Sends torque to the wheel with traction",
-    "Disconnects wheels"
-   ],
-   "answer": 2,
-   "explanation": "It limits wheel spin.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-020",
-   "q": "What fluid is typically used in a manual transmission?",
-   "choices": [
-    "Brake fluid",
-    "Power steering fluid only, because the gear case shares its sump with the steering rack",
-    "Coolant",
-    "Gear oil or manual transmission fluid per specification"
-   ],
-   "answer": 3,
-   "explanation": "Follow the manufacturer's specification.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-021",
-   "q": "Which tool is used to measure ring gear backlash?",
-   "choices": [
-    "Dial indicator",
-    "Feeler gauge placed between the ring gear and pinion at each of the four points",
-    "Torque wrench",
-    "Micrometer"
-   ],
-   "answer": 0,
-   "explanation": "Backlash is measured at several points.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-022",
-   "q": "Hard shifting into gear when cold may indicate:",
-   "choices": [
-    "A bad spark plug that misfires while the engine is warming up after startup",
-    "Wrong or low fluid or a worn synchronizer",
-    "Worn tire",
-    "Bad coolant"
-   ],
-   "answer": 1,
-   "explanation": "Check fluid and clutch release.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-023",
-   "q": "What is the purpose of a synchronizer?",
-   "choices": [
-    "Cools the gears and the shaft by spraying oil across the case",
-    "Increases torque",
-    "Matches gear speeds for smooth shifts",
-    "Locks"
-   ],
-   "answer": 2,
-   "explanation": "Blocker rings equalize speed.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-024",
-   "q": "What does a transfer case do?",
-   "choices": [
-    "Cools the transmission fluid during towing and while crawling off road",
-    "Brakes",
-    "Stores",
-    "Splits power between front and rear axles"
-   ],
-   "answer": 3,
-   "explanation": "Used in 4WD vehicles.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-025",
-   "q": "What is the purpose of a flywheel?",
-   "choices": [
-    "Provides inertia and a friction surface for the clutch",
-    "Cools the engine through the ring gear teeth and the housing vents",
-    "Adds fuel",
-    "Controls timing"
-   ],
-   "answer": 0,
-   "explanation": "It also carries the ring gear for the starter.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-026",
-   "q": "What does a rear-wheel-drive pinion gear mesh with?",
-   "choices": [
-    "Sun gear",
-    "Ring gear",
-    "Transfer case",
-    "Flywheel"
-   ],
-   "answer": 1,
-   "explanation": "The ring and pinion set changes power direction and ratio.",
-   "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
-  },
-  {
-   "id": "a3-027",
-   "q": "A rear-wheel-drive vehicle has a vibration that increases with road speed and is not affected by engine speed in neutral. Which should be checked first?",
-   "choices": [
-    "Driveshaft balance, universal joint condition and runout, and the working angles of the joints",
-    "Clutch disc wear and the condition of the throwout bearing for a worn pilot bush under normal operating conditions",
-    "Transmission fluid level and any air trapped in the hydraulic clutch line in typical shop practice",
-    "Engine mount condition because mount wear changes only when engine speed changes for this symptom pattern"
-   ],
-   "explanation": "Speed-related vibration that follows road speed points to rotating driveline parts such as a bent or unbalanced shaft or worn U-joints.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
-   "answer": 0
-  },
-  {
-   "id": "a3-028",
-   "q": "What is the purpose of the differential in a drive axle?",
-   "choices": [
-    "It increases engine torque by shifting the power flow into the next gear automatically in typical shop practice",
-    "It lets the drive wheels turn at different speeds in a turn while still delivering torque to both",
-    "It holds both drive wheels at the same speed at all times to keep them from slipping for this symptom pattern",
-    "It disconnects the driveshaft from the wheels while the vehicle coasts down a long hill during a routine inspection"
-   ],
-   "explanation": "In a turn the outer wheel travels farther than the inner one. The differential lets them rotate at different speeds while splitting torque.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
-   "answer": 1
-  },
-  {
-   "id": "a3-029",
-   "q": "A clicking noise from the front of a front-wheel-drive car that appears only in tight turns most likely comes from:",
-   "choices": [
-    "A worn center support bearing located under the middle of a long driveshaft in a rear-drive car",
-    "A low level of fluid in the clutch master cylinder reservoir under the hood during a routine inspection",
-    "A worn outer constant velocity joint, usually from a torn boot that let grease out and dirt in",
-    "A loose exhaust hanger rubbing the body whenever the car body rolls in a turn in this kind of repair"
-   ],
-   "explanation": "Outer CV joints work at the largest angle when turning, so wear shows as clicking in tight turns. A torn boot is the usual cause.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
-   "answer": 2
-  },
-  {
-   "id": "a3-030",
-   "q": "A clutch pedal feels spongy and the clutch does not fully release. Fluid level is full. What is the most likely cause?",
-   "choices": [
-    "A pressure plate that is too strong, which makes the pedal harder but does not change travel during a routine inspection",
-    "A worn pilot bearing that only causes a squeal when the pedal is fully pressed down in this kind of repair",
-    "A worn flywheel ring gear that affects starter engagement but not clutch release on most late-model vehicles",
-    "Air in the hydraulic system or a leaking master or slave cylinder that prevents full release travel"
-   ],
-   "explanation": "A spongy pedal with poor release points to air or an internal leak in the hydraulic circuit. Bleed or replace the leaking component.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
-   "answer": 3
-  }
- ]
+  "questions": [
+    {
+      "id": "a3-001",
+      "q": "A manual transmission jumps out of gear under load. What is the most likely internal cause?",
+      "choices": [
+        "Worn synchronizer hub splines, shift fork or gear engagement teeth",
+        "Low transmission oil, a worn clutch disc and a damaged input shaft pilot bearing",
+        "A worn clutch disc",
+        "A faulty speedometer gear"
+      ],
+      "explanation": "Jumping out of gear points to worn engagement teeth, a bent or worn shift fork, or worn bearings letting the mainshaft move. Low oil causes noise and hard shifting, not gear pop-out.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a3-002",
+      "q": "Grinding when shifting into one gear only, which disappears if you shift slowly after pausing in neutral, most often indicates:",
+      "choices": [
+        "A slipping clutch",
+        "A worn synchronizer for that gear",
+        "A broken motor mount that lets the engine shift when the clutch is released",
+        "Low hydraulic clutch fluid"
+      ],
+      "explanation": "A worn synchronizer blocker ring cannot match gear speeds quickly, so a fast shift grinds while a slow shift lets speeds equalize. A dragging clutch would grind in all gears, especially reverse.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a3-003",
+      "q": "What is the purpose of the clutch pilot bearing or bushing?",
+      "choices": [
+        "Dampen torsional vibration",
+        "Hold the clutch disc against the flywheel",
+        "Support the front of the transmission input shaft in the end of the crankshaft",
+        "Release the clutch when the pedal is pressed by pushing on the pressure plate fingers"
+      ],
+      "explanation": "The pilot bearing centers and supports the tip of the input shaft in the crankshaft. A failed pilot bearing causes noise when the clutch is disengaged and can cause hard shifting.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a3-004",
+      "q": "Clutch chatter (shudder) on engagement is most commonly caused by:",
+      "choices": [
+        "A worn pilot bearing only, with no oil on the disc and a flat pressure plate",
+        "A weak clutch return spring",
+        "Too much pedal free play",
+        "Oil or grease on the disc facings, or a warped pressure plate"
+      ],
+      "explanation": "Contaminated facings, a warped or hot-spotted pressure plate or flywheel, or loose engine/transmission mounts let the clutch grab and release alternately, producing chatter.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a3-005",
+      "q": "A clutch that slips under load, with correct pedal free play, most likely has:",
+      "choices": [
+        "Worn disc facings or a weak pressure plate",
+        "A stretched clutch cable that leaves the release bearing pushing on the fingers",
+        "A misadjusted pedal stop",
+        "Air in the hydraulic release system"
+      ],
+      "explanation": "Slippage under load with proper free play means the clamping force is gone: worn facings, glazed surfaces or weak pressure plate springs. Air in the hydraulics causes poor release, not slip.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a3-006",
+      "q": "A growling or rumbling noise from a rear-wheel-drive vehicle that changes pitch between acceleration and deceleration at steady speeds most likely comes from:",
+      "choices": [
+        "Universal joint binding that only shows up on very tight, slow turns",
+        "Ring and pinion gear wear or incorrect setup in the differential",
+        "A worn clutch release bearing",
+        "Worn wheel bearings only"
+      ],
+      "explanation": "Ring and pinion noise changes with torque direction: louder on acceleration (drive side of the teeth) versus coast (coast side). Wheel bearing noise changes with vehicle speed and cornering load instead.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a3-007",
+      "q": "A clunk heard when shifting from drive to reverse on a rear-wheel-drive vehicle most often indicates:",
+      "choices": [
+        "A cracked flexplate on an automatic that rattles when the engine is cold",
+        "Worn sway bar bushings",
+        "Worn universal joints or excessive differential backlash",
+        "A slipping torque converter"
+      ],
+      "explanation": "A clunk on engagement or on throttle tip-in comes from slack in the driveline: worn U-joints, excessive ring and pinion backlash or worn axle splines.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a3-008",
+      "q": "What does a double-cardan (constant velocity) U-joint arrangement reduce?",
+      "choices": [
+        "Driveline weight",
+        "The need for a center support bearing",
+        "Differential backlash, by making the ring and pinion mesh more tightly",
+        "Speed fluctuation and vibration caused by operating angles"
+      ],
+      "explanation": "A single U-joint operating at an angle speeds up and slows down twice per revolution. Pairing two joints in a double-cardan arrangement cancels the fluctuation, smoothing the driveshaft.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a3-009",
+      "q": "Vibration that is speed-related and disappears when the vehicle is run in neutral at the same engine RPM most likely comes from:",
+      "choices": [
+        "The driveshaft, tires or axle components, not the engine",
+        "The engine harmonic balancer, which would still vibrate in neutral at the same RPM",
+        "The clutch disc",
+        "Engine misfire"
+      ],
+      "explanation": "If the vibration follows road speed but not engine speed, the source is in the driveline downstream of the transmission: driveshaft balance or angles, tires, or axle parts.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a3-010",
+      "q": "A humming noise from the front of a front-wheel-drive car that gets louder when turning left most likely indicates:",
+      "choices": [
+        "Tire cupping on the front tires, which is louder turning left and is rhythmic",
+        "A worn right-front wheel bearing",
+        "A bad inner CV joint",
+        "A worn left-front wheel bearing"
+      ],
+      "explanation": "Turning left loads the right side, so a right-side bearing gets louder. CV joints click or clunk on turns rather than hum.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a3-011",
+      "q": "Clicking or popping from the front of a front-wheel-drive car during tight, slow turns most often indicates:",
+      "choices": [
+        "Brake pad wear indicators that scrape the rotors during slow tight turns",
+        "Worn strut bearings",
+        "Worn outer CV (constant velocity) joints",
+        "Loose lug nuts"
+      ],
+      "explanation": "Outer CV joints click rhythmically on turns, especially under acceleration. Inner joints more often clunk on take-off or vibrate under load.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a3-012",
+      "q": "A hydraulic clutch system with a pedal that slowly sinks to the floor while held, with no external leak, most likely has:",
+      "choices": [
+        "A broken diaphragm spring in the pressure plate, which would also cause slipping",
+        "A worn clutch fork",
+        "A slipping disc",
+        "An internal leak past the master cylinder seals"
+      ],
+      "explanation": "Pedal fade under steady pressure with no fluid loss outside means fluid is bypassing the master cylinder piston seals internally. Replace or rebuild the master cylinder.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a3-013",
+      "q": "What is the correct method to check manual transmission oil level on most vehicles?",
+      "choices": [
+        "Remove the side filler plug; oil should be at or just below the bottom of the filler hole",
+        "Read the dipstick with the engine running and the vehicle level on a lift, wiping the stick first for accuracy",
+        "Check the overflow bottle level",
+        "Drain and measure the oil"
+      ],
+      "explanation": "Manual transmissions are checked through the filler plug with the vehicle level; correct level is at the bottom edge of the filler hole. Overfilling can cause foaming and leaks.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a3-014",
+      "q": "Hard shifting into ALL forward gears with the engine running, while the transmission shifts easily with the engine off, most likely indicates:",
+      "choices": [
+        "Worn synchronizers in every gear at the same time, which is very unlikely to occur",
+        "The clutch is not releasing fully",
+        "Low transmission oil",
+        "A bent shift rail"
+      ],
+      "explanation": "If the clutch drags, the input shaft keeps spinning, so every synchronized shift fights it. With the engine off there is no drag and shifts are easy. Check release system adjustment and hydraulics.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a3-015",
+      "q": "What is the purpose of the clutch?",
+      "choices": [
+        "Cools the engine by moving air through the bell housing and over the flywheel",
+        "Increases torque",
+        "Connects and disconnects engine power to the transmission",
+        "Stores fluid"
+      ],
+      "answer": 2,
+      "explanation": "The clutch disc is clamped by the pressure plate against the flywheel.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-016",
+      "q": "A clutch that slips under load most likely has:",
+      "choices": [
+        "A bad release bearing, which only makes noise and never causes the disc to slip",
+        "Low tire pressure",
+        "A bad axle",
+        "A worn disc or weak pressure plate"
+      ],
+      "answer": 3,
+      "explanation": "Slipping means insufficient clamping force.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-017",
+      "q": "What is the function of the differential?",
+      "choices": [
+        "Allows drive wheels to rotate at different speeds in turns",
+        "Brakes the wheels evenly during stops and prevents the vehicle from skidding on ice",
+        "Adds gears",
+        "Cools"
+      ],
+      "answer": 0,
+      "explanation": "The differential lets the drive wheels rotate at different speeds because the outer wheel travels farther in a turn.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-018",
+      "q": "A clicking noise in turns from a front-wheel-drive car usually indicates:",
+      "choices": [
+        "A bad strut mount that clicks when turning the wheel at slow speed on dry pavement",
+        "A worn outer CV joint",
+        "Bad tire",
+        "Worn brakes"
+      ],
+      "answer": 1,
+      "explanation": "A clicking noise in turns on a front-wheel-drive car usually indicates a worn outer CV joint.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-019",
+      "q": "What does a limited-slip differential do?",
+      "choices": [
+        "Locks the brakes on the wheel that is slipping so the car can pull ahead",
+        "Increases rpm",
+        "Sends torque to the wheel with traction",
+        "Disconnects wheels"
+      ],
+      "answer": 2,
+      "explanation": "A limited-slip differential sends torque to the wheel with traction, limiting spin of the slipping wheel.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-020",
+      "q": "What fluid is typically used in a manual transmission?",
+      "choices": [
+        "Brake fluid",
+        "Power steering fluid only, because the gear case shares its sump with the steering rack",
+        "Coolant",
+        "Gear oil or manual transmission fluid per specification"
+      ],
+      "answer": 3,
+      "explanation": "Follow the manufacturer's specification.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-021",
+      "q": "Which tool is used to measure ring gear backlash?",
+      "choices": [
+        "Dial indicator",
+        "Feeler gauge placed between the ring gear and pinion at each of the four points",
+        "Torque wrench",
+        "Micrometer"
+      ],
+      "answer": 0,
+      "explanation": "Ring gear backlash is measured with a dial indicator at several points around the gear.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-022",
+      "q": "Hard shifting into gear when cold may indicate:",
+      "choices": [
+        "A bad spark plug that misfires while the engine is warming up after startup",
+        "Wrong or low fluid or a worn synchronizer",
+        "Worn tire",
+        "Bad coolant"
+      ],
+      "answer": 1,
+      "explanation": "Hard shifting when cold may mean wrong or low fluid or a worn synchronizer; check fluid and clutch release first.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-023",
+      "q": "What is the purpose of a synchronizer?",
+      "choices": [
+        "Cools the gears and the shaft by spraying oil across the case",
+        "Increases torque",
+        "Matches gear speeds for smooth shifts",
+        "Locks"
+      ],
+      "answer": 2,
+      "explanation": "A synchronizer's blocker rings equalize gear and shaft speeds so shifts engage smoothly without grinding.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-024",
+      "q": "What does a transfer case do?",
+      "choices": [
+        "Cools the transmission fluid during towing and while crawling off road",
+        "Brakes",
+        "Stores",
+        "Splits power between front and rear axles"
+      ],
+      "answer": 3,
+      "explanation": "The transfer case splits power between the front and rear axles on four-wheel-drive vehicles.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-025",
+      "q": "What is the purpose of a flywheel?",
+      "choices": [
+        "Provides inertia and a friction surface for the clutch",
+        "Cools the engine through the ring gear teeth and the housing vents",
+        "Adds fuel",
+        "Controls timing"
+      ],
+      "answer": 0,
+      "explanation": "It also carries the ring gear for the starter.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-026",
+      "q": "What does a rear-wheel-drive pinion gear mesh with?",
+      "choices": [
+        "Sun gear",
+        "Ring gear",
+        "Transfer case",
+        "Flywheel"
+      ],
+      "answer": 1,
+      "explanation": "The ring and pinion set changes power direction and ratio.",
+      "source": "Erjavec & Thompson, Automotive Technology: A Systems Approach, 7th ed."
+    },
+    {
+      "id": "a3-027",
+      "q": "A rear-wheel-drive vehicle has a vibration that increases with road speed and is not affected by engine speed in neutral. Which should be checked first?",
+      "choices": [
+        "Driveshaft balance, universal joint condition and runout, and the working angles of the joints",
+        "Clutch disc wear and the condition of the throwout bearing for a worn pilot bush under normal operating conditions",
+        "Transmission fluid level and any air trapped in the hydraulic clutch line in typical shop practice",
+        "Engine mount condition because mount wear changes only when engine speed changes for this symptom pattern"
+      ],
+      "explanation": "Speed-related vibration that follows road speed points to rotating driveline parts such as a bent or unbalanced shaft or worn U-joints.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
+      "answer": 0
+    },
+    {
+      "id": "a3-028",
+      "q": "What is the purpose of the differential in a drive axle?",
+      "choices": [
+        "It increases engine torque by shifting the power flow into the next gear automatically in typical shop practice",
+        "It lets the drive wheels turn at different speeds in a turn while still delivering torque to both",
+        "It holds both drive wheels at the same speed at all times to keep them from slipping for this symptom pattern",
+        "It disconnects the driveshaft from the wheels while the vehicle coasts down a long hill during a routine inspection"
+      ],
+      "explanation": "In a turn the outer wheel travels farther than the inner one. The differential lets them rotate at different speeds while splitting torque.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
+      "answer": 1
+    },
+    {
+      "id": "a3-029",
+      "q": "A clicking noise from the front of a front-wheel-drive car that appears only in tight turns most likely comes from:",
+      "choices": [
+        "A worn center support bearing located under the middle of a long driveshaft in a rear-drive car",
+        "A low level of fluid in the clutch master cylinder reservoir under the hood during a routine inspection",
+        "A worn outer constant velocity joint, usually from a torn boot that let grease out and dirt in",
+        "A loose exhaust hanger rubbing the body whenever the car body rolls in a turn in this kind of repair"
+      ],
+      "explanation": "Outer CV joints work at the largest angle when turning, so wear shows as clicking in tight turns. A torn boot is the usual cause.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
+      "answer": 2
+    },
+    {
+      "id": "a3-030",
+      "q": "A clutch pedal feels spongy and the clutch does not fully release. Fluid level is full. What is the most likely cause?",
+      "choices": [
+        "A pressure plate that is too strong, which makes the pedal harder but does not change travel during a routine inspection",
+        "A worn pilot bearing that only causes a squeal when the pedal is fully pressed down in this kind of repair",
+        "A worn flywheel ring gear that affects starter engagement but not clutch release on most late-model vehicles",
+        "Air in the hydraulic system or a leaking master or slave cylinder that prevents full release travel"
+      ],
+      "explanation": "A spongy pedal with poor release points to air or an internal leak in the hydraulic circuit. Bleed or replace the leaking component.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A3 task list; ase.com",
+      "answer": 3
+    }
+  ]
 }

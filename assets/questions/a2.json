@@ -1,381 +1,381 @@
 {
- "questions": [
-  {
-   "id": "a2-001",
-   "q": "An automatic transmission slips in all forward gears but works normally in reverse. Fluid level and condition are good. What is the most likely cause?",
-   "choices": [
-    "Low line pressure from a worn pump or stuck pressure regulator valve",
-    "A failed reverse clutch pack and a worn reverse band servo apply piston, causing slip in drive only",
-    "A bad torque converter sprag",
-    "A faulty speed sensor"
-   ],
-   "explanation": "Slipping in all forward ranges with good fluid points to insufficient line pressure applying the forward clutches. A pressure test confirms whether pump output or the regulator valve is at fault.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a2-002",
-   "q": "What is the purpose of the torque converter's stator?",
-   "choices": [
-    "Cool the transmission fluid by sending it through the radiator cooler lines and the external cooler circuit",
-    "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
-    "Lock the turbine to the impeller at cruise",
-    "Drive the transmission oil pump directly"
-   ],
-   "explanation": "The stator, mounted on a one-way clutch, redirects fluid leaving the turbine so it strikes the impeller blades in the helpful direction, multiplying torque at low speed.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a2-003",
-   "q": "Transmission fluid that is dark brown or black and smells burnt indicates:",
-   "choices": [
-    "Water contamination from a leaking cooler, which turns the fluid milky pink",
-    "Normal fluid condition",
-    "Overheating or slipping clutches, requiring further diagnosis",
-    "The wrong fluid type"
-   ],
-   "explanation": "Burnt-smelling dark fluid signals excessive heat, usually from slipping clutch packs or a restricted cooler flow. Simply changing the fluid without finding the cause invites a repeat failure.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a2-004",
-   "q": "A vehicle will not move in any range, forward or reverse, and line pressure is zero. What should be checked first?",
-   "choices": [
-    "Throttle valve cable adjustment and the kickdown cable at the carburetor linkage",
-    "Valve body gaskets",
-    "Shift solenoid resistance",
-    "Torque converter engagement with the pump drive and pump drive mechanism"
-   ],
-   "explanation": "Zero line pressure with no movement in any range means the pump is not producing pressure: first verify the converter hub is driving the pump and the pump itself has not failed.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a2-005",
-   "q": "What does a stall test measure?",
-   "choices": [
-    "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open",
-    "Idle speed in park with the engine warm and the transmission in neutral, with the throttle held closed",
-    "Converter lockup engagement speed",
-    "Line pressure at cruise"
-   ],
-   "explanation": "A stall test checks the converter, engine power and holding ability of the clutches. Stall speed far below specification suggests a slipping converter one-way clutch or low engine power; far above suggests slipping transmission clutches.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a2-006",
-   "q": "Delayed or harsh engagement when shifting from park into drive, with normal operation otherwise, is most often caused by:",
-   "choices": [
-    "A misadjusted parking pawl that drags on the output shaft ratchet gear teeth",
-    "Incorrect line pressure or worn forward clutch seals",
-    "A failing torque converter clutch",
-    "Low differential fluid"
-   ],
-   "explanation": "Engagement quality is controlled by line pressure and the sealing of the applying clutch. Harsh engagement can come from excessive pressure; delayed, soft engagement from low pressure or leaking seals.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a2-007",
-   "q": "In an electronically controlled transmission, what is the primary job of shift solenoids?",
-   "choices": [
-    "Sense vehicle speed",
-    "Regulate engine idle speed through the idle air control motor and the throttle body",
-    "Direct hydraulic pressure to apply and release clutches and bands for gear changes",
-    "Cool the valve body"
-   ],
-   "explanation": "The TCM energizes shift solenoids in specific combinations; each solenoid routes oil to stroke shift valves, applying the clutches or bands for the commanded gear.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a2-008",
-   "q": "A transmission shudders only during torque converter clutch (TCC) lockup. The fluid is correct and clean. Which repair is most likely?",
-   "choices": [
-    "Replace the output speed sensor",
-    "Overhaul the entire transmission, since shudder always means worn internal clutch packs",
-    "Adjust the throttle position sensor",
-    "Replace or service the torque converter clutch friction material / converter"
-   ],
-   "explanation": "Shudder isolated to lockup is a classic TCC problem: glazed or worn converter clutch friction material, or degraded fluid friction characteristics, causes the clutch to grab and release.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a2-009",
-   "q": "Before replacing an electronically shifted transmission for no movement, which electrical check is most important?",
-   "choices": [
-    "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
-    "Check the alternator output ripple with a scope and the battery state of charge before looking at any transmission data",
-    "Test the ignition coil resistance",
-    "Verify brake light switch operation only"
-   ],
-   "explanation": "A dead TCM or a stored code putting the transmission in fail-safe (limp) mode can mimic total mechanical failure. Always scan for codes and verify power and grounds first.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a2-010",
-   "q": "What is the function of a band in an automatic transmission?",
-   "choices": [
-    "Vent the case to relieve internal pressure when the fluid heats up",
-    "Hold a rotating drum stationary when applied by a servo",
-    "Control governor pressure",
-    "Connect the pump to the converter"
-   ],
-   "explanation": "A band is a friction-lined strap tightened around a drum by a servo to hold a planetary member stationary. Band adjustment or servo sealing affects the shifts that use it.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a2-011",
-   "q": "Which planetary gearset condition produces a reduction (low) gear?",
-   "choices": [
-    "All members rotate together as a unit",
-    "The sun gear is driven at engine speed with no member held to the case, so the gearset turns as a single unit",
-    "One member is held and the gearset multiplies torque through a large speed difference",
-    "The ring gear is disconnected from the output"
-   ],
-   "explanation": "Holding one member while driving another forces the third member to rotate more slowly with multiplied torque, giving reduction. When two members are locked together the set rotates 1:1 (direct drive).",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 2
-  },
-  {
-   "id": "a2-012",
-   "q": "Foamy, aerated transmission fluid on the dipstick most often results from:",
-   "choices": [
-    "A plugged vent only in cold weather, when moisture freezes in the breather tube",
-    "Normal warm-up",
-    "Using a fluid with friction modifiers",
-    "Fluid level too high or too low, drawing air into the pump"
-   ],
-   "explanation": "Overfilling lets rotating parts whip air into the fluid; low fluid lets the pickup suck air. Aerated fluid cannot hold line pressure and causes slipping and erratic shifting.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 3
-  },
-  {
-   "id": "a2-013",
-   "q": "A transmission that shifts late and harshly at light throttle, with a disconnected or misadjusted throttle-valve (TV) cable, is showing that the TV cable controls:",
-   "choices": [
-    "Throttle-pressure-based line pressure and shift timing",
-    "Converter lockup only, and has no effect on the line pressure or shift timing",
-    "Reverse engagement",
-    "The neutral safety switch"
-   ],
-   "explanation": "On hydraulically controlled units, TV cable position raises or lowers throttle pressure with engine load. A slack cable causes early, soft shifts; a tight cable causes late, harsh shifts and can burn clutches.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 0
-  },
-  {
-   "id": "a2-014",
-   "q": "After a transmission overhaul, what is the correct procedure before road testing?",
-   "choices": [
-    "Disable the TCM to protect new clutches",
-    "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
-    "Immediately perform repeated wide-open-throttle runs to seat the new friction material quickly and burn in the clutches",
-    "Fill with any universal ATF"
-   ],
-   "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
-   "answer": 1
-  },
-  {
-   "id": "a2-015",
-   "q": "Which component allows the engine to idle while the vehicle is stopped in gear?",
-   "choices": [
-    "Valve body and its separator plate",
-    "Clutch pack",
-    "Torque converter",
-    "Governor"
-   ],
-   "answer": 2,
-   "explanation": "The fluid coupling slips at idle.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-016",
-   "q": "What is the purpose of the torque converter clutch?",
-   "choices": [
-    "Increases stall speed so that the vehicle accelerates harder from a stop",
-    "Cools fluid",
-    "Lubricates",
-    "Locks the turbine to the impeller to reduce slip"
-   ],
-   "answer": 3,
-   "explanation": "Lockup improves fuel economy at cruise.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-017",
-   "q": "Burnt smell and dark ATF indicates:",
-   "choices": [
-    "Overheated fluid and possible clutch wear",
-    "New fluid that has just been added and has not yet been circulated by the pump",
-    "Normal fluid",
-    "Low pressure only"
-   ],
-   "answer": 0,
-   "explanation": "Inspect the fluid for color, odor and debris.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-018",
-   "q": "How should ATF level typically be checked?",
-   "choices": [
-    "With the engine off and cold, in neutral on level ground, using the dipstick without wiping it first",
-    "With the engine running, at operating temperature, in Park or per manufacturer",
-    "In drive on a lift always",
-    "With the cap on"
-   ],
-   "answer": 1,
-   "explanation": "Always follow the manufacturer procedure.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-019",
-   "q": "What is the function of the valve body?",
-   "choices": [
-    "Cools the fluid before it returns to the pan through the cooler and the lines",
-    "Stores fluid",
-    "Directs hydraulic fluid to apply clutches and bands",
-    "Filters air"
-   ],
-   "answer": 2,
-   "explanation": "Solenoids and valves route pressure for shifts.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-020",
-   "q": "A transmission slips in all gears. The most likely cause is:",
-   "choices": [
-    "A bad O2 sensor on the exhaust that affects fuel trim only",
-    "Worn tire",
-    "Weak battery",
-    "Low fluid level or low line pressure"
-   ],
-   "answer": 3,
-   "explanation": "Check fluid first.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-021",
-   "q": "What does a P0700 DTC mean?",
-   "choices": [
-    "Transmission control system request",
-    "Misfire detected on one cylinder during acceleration",
-    "O2 sensor",
-    "EVAP leak"
-   ],
-   "answer": 0,
-   "explanation": "It signals the TCM set a fault and requests the MIL.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-022",
-   "q": "What does a stall test check?",
-   "choices": [
-    "Brake wear and pad thickness limits and the rotor runout",
-    "Torque converter and clutch holding ability",
-    "Fuel pressure",
-    "Engine timing"
-   ],
-   "answer": 1,
-   "explanation": "It should be done briefly to avoid overheating.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-023",
-   "q": "What is the purpose of the one-way clutch in a transmission?",
-   "choices": [
-    "Increases pressure in the clutch circuit during upshifts and downshifts",
-    "Rotates both ways",
-    "Allows rotation in one direction only",
-    "Cools"
-   ],
-   "answer": 2,
-   "explanation": "Also called sprag.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-024",
-   "q": "What does the TCM control?",
-   "choices": [
-    "Cooling fan speed, radiator flow and the thermostat opening",
-    "Fuel injection",
-    "Brake pressure",
-    "Shift timing and torque converter lockup"
-   ],
-   "answer": 3,
-   "explanation": "It uses sensor inputs and solenoids.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-025",
-   "q": "What is the purpose of the transmission cooler?",
-   "choices": [
-    "Removes heat from ATF",
-    "Heats fluid to speed warm-up",
-    "Filters fluid",
-    "Adds pressure"
-   ],
-   "answer": 0,
-   "explanation": "Heat is the main enemy of ATF and clutches.",
-   "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
-  },
-  {
-   "id": "a2-026",
-   "q": "A vehicle with an automatic transmission has a delayed engagement into drive and reverse after sitting overnight, but works well when warm. What is the most likely cause?",
-   "choices": [
-    "A drain-back problem from worn seals, a faulty anti-drain-back valve or a leaking pump bushing",
-    "A faulty vehicle speed sensor that sends a false signal to the transmission control module for this symptom pattern",
-    "A worn rear engine mount that lets the driveline move forward during shifts during a routine inspection",
-    "A torque converter clutch solenoid that is stuck on and locks the converter too early in this kind of repair"
-   ],
-   "explanation": "Fluid draining back from the circuits overnight delays clutch apply until the pump refills them. Worn seals, a bad check valve or pump bushing wear are typical causes.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
-   "answer": 0
-  },
-  {
-   "id": "a2-027",
-   "q": "What does a shudder at 40-50 mph that feels like rolling over rumble strips, with a torque converter clutch that applies, most often point to?",
-   "choices": [
-    "A leaking rear main seal that lets engine oil reach the clutch plates in the flywheel during a routine inspection",
-    "Torque converter clutch slip from contaminated or worn fluid, or a failing converter clutch lining",
-    "A shorted reverse light switch that sends a false gear signal to the control module in this kind of repair",
-    "A low coolant level in the radiator that starves the transmission oil cooler of flow on most late-model vehicles"
-   ],
-   "explanation": "A converter clutch that applies and slips intermittently causes a shudder. Fluid condition is the first check, then the converter clutch itself.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
-   "answer": 1
-  },
-  {
-   "id": "a2-028",
-   "q": "When checking transmission fluid on most vehicles with a dipstick, which procedure is correct?",
-   "choices": [
-    "Turn the engine off for ten minutes, then read the cold marks on a vehicle parked on a slope in this kind of repair on most late-model vehicles",
-    "Fill to the top mark with the engine off and then add one more quart to guard against loss on most late-model vehicles under normal operating conditions",
-    "Warm the transmission to operating temperature, level ground, in the range the manufacturer specifies, and read the hot marks",
-    "Read the level with the engine at high idle and the transmission in neutral on any surface under normal operating conditions in typical shop practice"
-   ],
-   "explanation": "Fluid expands with heat, so the level is read at operating temperature on level ground in the position the manufacturer lists. Overfilling causes foaming and pressure loss.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
-   "answer": 2
-  },
-  {
-   "id": "a2-029",
-   "q": "A transmission control module sets a gear ratio error code for third gear. Which is the best next step?",
-   "choices": [
-    "Replace the transmission control module first because ratio codes always come from internal software faults on most late-model vehicles",
-    "Clear the code and road test again, then return the car without any further inspection or testing under normal operating conditions",
-    "Replace the valve body at once since ratio errors can only be caused by worn valve bores in typical shop practice",
-    "Check fluid level and condition, then test line pressure and the shift solenoid circuits before replacing parts"
-   ],
-   "explanation": "A ratio code shows the slip between input and output speed. Verify the basics and measure pressure and solenoid operation before spending on parts.",
-   "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
-   "answer": 3
-  }
- ]
+  "questions": [
+    {
+      "id": "a2-001",
+      "q": "An automatic transmission slips in all forward gears but works normally in reverse. Fluid level and condition are good. What is the most likely cause?",
+      "choices": [
+        "Low line pressure from a worn pump or stuck pressure regulator valve",
+        "A failed reverse clutch pack and a worn reverse band servo apply piston, causing slip in drive only",
+        "A bad torque converter sprag",
+        "A faulty speed sensor"
+      ],
+      "explanation": "Slipping in all forward ranges with good fluid points to insufficient line pressure applying the forward clutches. A pressure test confirms whether pump output or the regulator valve is at fault.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a2-002",
+      "q": "What is the purpose of the torque converter's stator?",
+      "choices": [
+        "Cool the transmission fluid by sending it through the radiator cooler lines and the external cooler circuit",
+        "Redirect fluid returning from the turbine so it assists the impeller, multiplying torque",
+        "Lock the turbine to the impeller at cruise",
+        "Drive the transmission oil pump directly"
+      ],
+      "explanation": "The stator, mounted on a one-way clutch, redirects fluid leaving the turbine so it strikes the impeller blades in the helpful direction, multiplying torque at low speed.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a2-003",
+      "q": "Transmission fluid that is dark brown or black and smells burnt indicates:",
+      "choices": [
+        "Water contamination from a leaking cooler, which turns the fluid milky pink",
+        "Normal fluid condition",
+        "Overheating or slipping clutches, requiring further diagnosis",
+        "The wrong fluid type"
+      ],
+      "explanation": "Burnt-smelling dark fluid signals excessive heat, usually from slipping clutch packs or a restricted cooler flow. Simply changing the fluid without finding the cause invites a repeat failure.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a2-004",
+      "q": "A vehicle will not move in any range, forward or reverse, and line pressure is zero. What should be checked first?",
+      "choices": [
+        "Throttle valve cable adjustment and the kickdown cable at the carburetor linkage",
+        "Valve body gaskets",
+        "Shift solenoid resistance",
+        "Torque converter engagement with the pump drive and pump drive mechanism"
+      ],
+      "explanation": "Zero line pressure with no movement in any range means the pump is not producing pressure: first verify the converter hub is driving the pump and the pump itself has not failed.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a2-005",
+      "q": "What does a stall test measure?",
+      "choices": [
+        "Maximum engine RPM with the transmission in gear, brakes applied and throttle wide open",
+        "Idle speed in park with the engine warm and the transmission in neutral, with the throttle held closed",
+        "Converter lockup engagement speed",
+        "Line pressure at cruise"
+      ],
+      "explanation": "A stall test checks the converter, engine power and holding ability of the clutches. Stall speed far below specification suggests a slipping converter one-way clutch or low engine power; far above suggests slipping transmission clutches.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a2-006",
+      "q": "Delayed or harsh engagement when shifting from park into drive, with normal operation otherwise, is most often caused by:",
+      "choices": [
+        "A misadjusted parking pawl that drags on the output shaft ratchet gear teeth",
+        "Incorrect line pressure or worn forward clutch seals",
+        "A failing torque converter clutch",
+        "Low differential fluid"
+      ],
+      "explanation": "Engagement quality is controlled by line pressure and the sealing of the applying clutch. Harsh engagement can come from excessive pressure; delayed, soft engagement from low pressure or leaking seals.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a2-007",
+      "q": "In an electronically controlled transmission, what is the primary job of shift solenoids?",
+      "choices": [
+        "Sense vehicle speed",
+        "Regulate engine idle speed through the idle air control motor and the throttle body",
+        "Direct hydraulic pressure to apply and release clutches and bands for gear changes",
+        "Cool the valve body"
+      ],
+      "explanation": "The TCM energizes shift solenoids in specific combinations; each solenoid routes oil to stroke shift valves, applying the clutches or bands for the commanded gear.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a2-008",
+      "q": "A transmission shudders only during torque converter clutch (TCC) lockup. The fluid is correct and clean. Which repair is most likely?",
+      "choices": [
+        "Replace the output speed sensor",
+        "Overhaul the entire transmission, since shudder always means worn internal clutch packs",
+        "Adjust the throttle position sensor",
+        "Replace or service the torque converter clutch friction material / converter"
+      ],
+      "explanation": "Shudder isolated to lockup is a classic TCC problem: glazed or worn converter clutch friction material, or degraded fluid friction characteristics, causes the clutch to grab and release.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a2-009",
+      "q": "Before replacing an electronically shifted transmission for no movement, which electrical check is most important?",
+      "choices": [
+        "Verify the TCM is receiving power and ground and check for stored diagnostic trouble codes",
+        "Check the alternator output ripple with a scope and the battery state of charge before looking at any transmission data",
+        "Test the ignition coil resistance",
+        "Verify brake light switch operation only"
+      ],
+      "explanation": "A dead TCM or a stored code putting the transmission in fail-safe (limp) mode can mimic total mechanical failure. Always scan for codes and verify power and grounds first.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a2-010",
+      "q": "What is the function of a band in an automatic transmission?",
+      "choices": [
+        "Vent the case to relieve internal pressure when the fluid heats up",
+        "Hold a rotating drum stationary when applied by a servo",
+        "Control governor pressure",
+        "Connect the pump to the converter"
+      ],
+      "explanation": "A band is a friction-lined strap tightened around a drum by a servo to hold a planetary member stationary. Band adjustment or servo sealing affects the shifts that use it.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a2-011",
+      "q": "Which planetary gearset condition produces a reduction (low) gear?",
+      "choices": [
+        "All members rotate together as a unit",
+        "The sun gear is driven at engine speed with no member held to the case, so the gearset turns as a single unit",
+        "One member is held and the gearset multiplies torque through a large speed difference",
+        "The ring gear is disconnected from the output"
+      ],
+      "explanation": "Holding one member while driving another forces the third member to rotate more slowly with multiplied torque, giving reduction. When two members are locked together the set rotates 1:1 (direct drive).",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 2
+    },
+    {
+      "id": "a2-012",
+      "q": "Foamy, aerated transmission fluid on the dipstick most often results from:",
+      "choices": [
+        "A plugged vent only in cold weather, when moisture freezes in the breather tube",
+        "Normal warm-up",
+        "Using a fluid with friction modifiers",
+        "Fluid level too high or too low, drawing air into the pump"
+      ],
+      "explanation": "Overfilling lets rotating parts whip air into the fluid; low fluid lets the pickup suck air. Aerated fluid cannot hold line pressure and causes slipping and erratic shifting.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 3
+    },
+    {
+      "id": "a2-013",
+      "q": "A transmission that shifts late and harshly at light throttle, with a disconnected or misadjusted throttle-valve (TV) cable, is showing that the TV cable controls:",
+      "choices": [
+        "Throttle-pressure-based line pressure and shift timing",
+        "Converter lockup only, and has no effect on the line pressure or shift timing",
+        "Reverse engagement",
+        "The neutral safety switch"
+      ],
+      "explanation": "On hydraulically controlled units, TV cable position raises or lowers throttle pressure with engine load. A slack cable causes early, soft shifts; a tight cable causes late, harsh shifts and can burn clutches.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 0
+    },
+    {
+      "id": "a2-014",
+      "q": "After a transmission overhaul, what is the correct procedure before road testing?",
+      "choices": [
+        "Disable the TCM to protect new clutches",
+        "Verify fluid level and type, check for leaks, confirm line pressure and relearn/clear adaptations as specified",
+        "Immediately perform repeated wide-open-throttle runs to seat the new friction material quickly and burn in the clutches",
+        "Fill with any universal ATF"
+      ],
+      "explanation": "Post-repair checks: correct fluid and level, leak inspection, line pressure verification and performing any required TCM relearn or adaptation reset. Skipping these risks damaging the new build.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed.",
+      "answer": 1
+    },
+    {
+      "id": "a2-015",
+      "q": "Which component allows the engine to idle while the vehicle is stopped in gear?",
+      "choices": [
+        "Valve body and its separator plate",
+        "Clutch pack",
+        "Torque converter",
+        "Governor"
+      ],
+      "answer": 2,
+      "explanation": "The torque converter's fluid coupling slips at idle, so the engine can run while the vehicle is stopped in gear.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-016",
+      "q": "What is the purpose of the torque converter clutch?",
+      "choices": [
+        "Increases stall speed so that the vehicle accelerates harder from a stop",
+        "Cools fluid",
+        "Lubricates",
+        "Locks the turbine to the impeller to reduce slip"
+      ],
+      "answer": 3,
+      "explanation": "The torque converter clutch locks the turbine to the impeller at cruise, cutting slip to improve fuel economy.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-017",
+      "q": "Burnt smell and dark ATF indicates:",
+      "choices": [
+        "Overheated fluid and possible clutch wear",
+        "New fluid that has just been added and has not yet been circulated by the pump",
+        "Normal fluid",
+        "Low pressure only"
+      ],
+      "answer": 0,
+      "explanation": "Inspect the fluid for color, odor and debris.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-018",
+      "q": "How should ATF level typically be checked?",
+      "choices": [
+        "With the engine off and cold, in neutral on level ground, using the dipstick without wiping it first",
+        "With the engine running, at operating temperature, in Park or per manufacturer",
+        "In drive on a lift always",
+        "With the cap on"
+      ],
+      "answer": 1,
+      "explanation": "Always follow the manufacturer procedure.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-019",
+      "q": "What is the function of the valve body?",
+      "choices": [
+        "Cools the fluid before it returns to the pan through the cooler and the lines",
+        "Stores fluid",
+        "Directs hydraulic fluid to apply clutches and bands",
+        "Filters air"
+      ],
+      "answer": 2,
+      "explanation": "Solenoids and valves route pressure for shifts.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-020",
+      "q": "A transmission slips in all gears. The most likely cause is:",
+      "choices": [
+        "A bad O2 sensor on the exhaust that affects fuel trim only",
+        "Worn tire",
+        "Weak battery",
+        "Low fluid level or low line pressure"
+      ],
+      "answer": 3,
+      "explanation": "Slipping in all gears points to low fluid level or low line pressure; always check the fluid first.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-021",
+      "q": "What does a P0700 DTC mean?",
+      "choices": [
+        "Transmission control system request",
+        "Misfire detected on one cylinder during acceleration",
+        "O2 sensor",
+        "EVAP leak"
+      ],
+      "answer": 0,
+      "explanation": "It signals the TCM set a fault and requests the MIL.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-022",
+      "q": "What does a stall test check?",
+      "choices": [
+        "Brake wear and pad thickness limits and the rotor runout",
+        "Torque converter and clutch holding ability",
+        "Fuel pressure",
+        "Engine timing"
+      ],
+      "answer": 1,
+      "explanation": "It should be done briefly to avoid overheating.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-023",
+      "q": "What is the purpose of the one-way clutch in a transmission?",
+      "choices": [
+        "Increases pressure in the clutch circuit during upshifts and downshifts",
+        "Rotates both ways",
+        "Allows rotation in one direction only",
+        "Cools"
+      ],
+      "answer": 2,
+      "explanation": "The one-way clutch (sprag) allows rotation in one direction only, holding a member against reverse rotation.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-024",
+      "q": "What does the TCM control?",
+      "choices": [
+        "Cooling fan speed, radiator flow and the thermostat opening",
+        "Fuel injection",
+        "Brake pressure",
+        "Shift timing and torque converter lockup"
+      ],
+      "answer": 3,
+      "explanation": "The TCM controls shift timing and torque converter lockup using sensor inputs and shift solenoids.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-025",
+      "q": "What is the purpose of the transmission cooler?",
+      "choices": [
+        "Removes heat from ATF",
+        "Heats fluid to speed warm-up",
+        "Filters fluid",
+        "Adds pressure"
+      ],
+      "answer": 0,
+      "explanation": "Heat is the main enemy of ATF and clutches.",
+      "source": "Birch & Rockwood, Automatic Transmissions and Transaxles, 8th ed."
+    },
+    {
+      "id": "a2-026",
+      "q": "A vehicle with an automatic transmission has a delayed engagement into drive and reverse after sitting overnight, but works well when warm. What is the most likely cause?",
+      "choices": [
+        "A drain-back problem from worn seals, a faulty anti-drain-back valve or a leaking pump bushing",
+        "A faulty vehicle speed sensor that sends a false signal to the transmission control module for this symptom pattern",
+        "A worn rear engine mount that lets the driveline move forward during shifts during a routine inspection",
+        "A torque converter clutch solenoid that is stuck on and locks the converter too early in this kind of repair"
+      ],
+      "explanation": "Fluid draining back from the circuits overnight delays clutch apply until the pump refills them. Worn seals, a bad check valve or pump bushing wear are typical causes.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
+      "answer": 0
+    },
+    {
+      "id": "a2-027",
+      "q": "What does a shudder at 40-50 mph that feels like rolling over rumble strips, with a torque converter clutch that applies, most often point to?",
+      "choices": [
+        "A leaking rear main seal that lets engine oil reach the clutch plates in the flywheel during a routine inspection",
+        "Torque converter clutch slip from contaminated or worn fluid, or a failing converter clutch lining",
+        "A shorted reverse light switch that sends a false gear signal to the control module in this kind of repair",
+        "A low coolant level in the radiator that starves the transmission oil cooler of flow on most late-model vehicles"
+      ],
+      "explanation": "A converter clutch that applies and slips intermittently causes a shudder. Fluid condition is the first check, then the converter clutch itself.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
+      "answer": 1
+    },
+    {
+      "id": "a2-028",
+      "q": "When checking transmission fluid on most vehicles with a dipstick, which procedure is correct?",
+      "choices": [
+        "Turn the engine off for ten minutes, then read the cold marks on a vehicle parked on a slope in this kind of repair on most late-model vehicles",
+        "Fill to the top mark with the engine off and then add one more quart to guard against loss on most late-model vehicles under normal operating conditions",
+        "Warm the transmission to operating temperature, level ground, in the range the manufacturer specifies, and read the hot marks",
+        "Read the level with the engine at high idle and the transmission in neutral on any surface under normal operating conditions in typical shop practice"
+      ],
+      "explanation": "Fluid expands with heat, so the level is read at operating temperature on level ground in the position the manufacturer lists. Overfilling causes foaming and pressure loss.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
+      "answer": 2
+    },
+    {
+      "id": "a2-029",
+      "q": "A transmission control module sets a gear ratio error code for third gear. Which is the best next step?",
+      "choices": [
+        "Replace the transmission control module first because ratio codes always come from internal software faults on most late-model vehicles",
+        "Clear the code and road test again, then return the car without any further inspection or testing under normal operating conditions",
+        "Replace the valve body at once since ratio errors can only be caused by worn valve bores in typical shop practice",
+        "Check fluid level and condition, then test line pressure and the shift solenoid circuits before replacing parts"
+      ],
+      "explanation": "A ratio code shows the slip between input and output speed. Verify the basics and measure pressure and solenoid operation before spending on parts.",
+      "source": "ASE Official Study Guide, Automobile Tests (A1-A9), A2 task list; ase.com",
+      "answer": 3
+    }
+  ]
 }
