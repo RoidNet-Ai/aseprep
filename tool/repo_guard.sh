@@ -3,7 +3,11 @@ set -uo pipefail
 repo=${1:-.}
 cd "$repo" || exit 1
 fail=0
-for f in lib pubspec.yaml android ios; do [ -e "$f" ] || { echo "GUARD FAIL: missing $f"; fail=1; }; done
+# A repo without ios/ is not broken: several apps in this family ship Android only, and seven of them
+# went red here for a shape fact rather than a defect. The leg says so and moves on - a guard red for
+# the wrong reason hides the failures that matter.
+for f in lib pubspec.yaml android; do [ -e "$f" ] || { echo "GUARD FAIL: missing $f"; fail=1; }; done
+if [ -e ios ]; then :; else echo "ios leg: NOT APPLICABLE (no ios/ directory in this repo)"; fi
 # A feature that is being removed has to delete files, so a deletion is allowed when a person has
 # written the exact paths into the commit message on a DELETE-OK: line. An accident cannot type that
 # line, and a wrong path cannot satisfy it because every staged path has to be named exactly. Two
